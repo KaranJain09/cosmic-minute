@@ -1,0 +1,228 @@
+{
+  "episode_number": 21,
+  "series_title": "Cosmic Minute",
+  "title": "Dhoop Ek Lakh Saal Purani Hai",
+  "slug": "sunlight-is-old",
+  "topic": "Evergreen: sunlight takes ~8 minutes to reach Earth but photons random-walk out of the Sun's core for roughly 100,000 years or more (estimates vary; straight path would take ~2-3 seconds).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.futura-sciences.com/en/the-light-touching-you-now-began-its-journey-thousands-of-years-ago-why_37153/",
+    "https://www.pbs.org/video/sunlight-is-way-older-than-you-think-heres-why-whzcwv",
+    "https://www.universetoday.com/articles/what-would-happen-if-the-sun-stopped-part-3-the-photon-traffic-jam"
+  ],
+  "hook": "Aaj ki dhoop ek lakh saal purani hai!",
+  "title_card": "DHOOP KITNI PURANI?",
+  "cliffhanger_question": "Ab batao, tumhe dhoop pasand hai ya chhaon?",
+  "summary": "Evergreen reel: sunlight needs only ~8 minutes to reach Earth, but scientists estimate it spends roughly 100,000 years bouncing out of the Sun's core first, so today's sunshine began in the Stone Age.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Aaj ki dhoop ek lakh saal purani hai!",
+      "speech": "आज की धूप एक लाख साल पुरानी है!",
+      "on_screen_text": "*1 LAKH* SAAL",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun surface solar closeup",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e001245"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Sooraj se Earth tak sirf aath minute lagte hain.",
+      "speech": "सूरज से Earth तक सिर्फ़ आठ मिनट लगते हैं।",
+      "on_screen_text": "SIRF *8 MINUTE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun corona solar eclipse",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Par Sooraj ke andar se nikalna bahut mushkil hai.",
+      "speech": "पर सूरज के अंदर से निकलना बहुत मुश्किल है।",
+      "on_screen_text": "ANDAR *PHANSI* ROSHNI",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun solar flare SDO",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "words"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e000934"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Wahan roshni ka haal Mumbai traffic jaisa hota hai.",
+      "speech": "[laughs] वहाँ रोशनी का हाल Mumbai traffic जैसा होता है।",
+      "on_screen_text": "SOORAJ MEIN *TRAFFIC*",
+      "visual": {
+        "backend": "stock",
+        "query": "mumbai traffic jam",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Har kadam par takrati hai, aur mud jaati hai.",
+      "speech": "हर कदम पर टकराती है, और मुड़ जाती है।",
+      "on_screen_text": "HAR KADAM *TAKRAO*",
+      "visual": {
+        "backend": "nasa",
+        "query": "solar dynamics observatory Sun",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Scientists ke hisaab se, kareeb ek lakh saal lagte hain!",
+      "speech": "Scientists के हिसाब से, करीब एक लाख साल लगते हैं!",
+      "on_screen_text": "KAREEB *1 LAKH* SAAL",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun solar surface",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Seedha jaati toh sirf do teen second lagte!",
+      "speech": "सीधा जाती तो सिर्फ़ दो तीन second लगते!",
+      "on_screen_text": "SEEDHA = *2-3 SECOND*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun full disk",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Rishtedaar bhi shaadi mein itni der se nahi aate!",
+      "speech": "[laughs] रिश्तेदार भी शादी में इतनी देर से नहीं आते!",
+      "on_screen_text": "RISHTEDAAR *LATE*",
+      "visual": {
+        "backend": "stock",
+        "query": "indian wedding guests arriving",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Matlab yeh dhoop Stone Age ke zamane mein bani thi.",
+      "speech": "मतलब ये धूप Stone Age के ज़माने में बनी थी।",
+      "on_screen_text": "*STONE AGE* KI DHOOP",
+      "visual": {
+        "backend": "stock",
+        "query": "sunlight through trees forest",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Tum ek lakh saal purani roshni mein nahaa rahe ho!",
+      "speech": "तुम एक लाख साल पुरानी रोशनी में नहा रहे हो!",
+      "on_screen_text": "PURANI *ROSHNI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sunrise from space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "iss072e487315"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Ab batao, tumhe dhoop pasand hai ya chhaon?",
+      "speech": "अब बताओ, तुम्हें धूप पसंद है या छाँव?",
+      "on_screen_text": "DHOOP YA *CHHAON*?",
+      "visual": {
+        "backend": "stock",
+        "query": "sunbeam beach shade",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Aaj Ki Dhoop Ek Lakh Saal Purani Hai! ☀️ #Shorts",
+    "instagram_caption": "Aaj ki dhoop ek lakh saal purani hai! ☀️\n\nSooraj se Earth tak 8 minute, par andar se nikalne mein lakhon saal jaise lagte hain.\n\nAb batao, tumhe dhoop pasand hai ya chhaon? 👇",
+    "description": "Sooraj ki roshni Earth tak sirf 8 minute mein aati hai, par scientists ke hisaab se Sooraj ke andar se nikalne mein kareeb ek lakh saal lag sakte hain.",
+    "pinned_comment": "Tumhe kya pasand hai: DHOOP ☀️ ya CHHAON 🌳? 👇",
+    "hashtags": [
+      "#sun",
+      "#sunlight",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#science",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi",
+      "#shorts"
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "episode_number": 20,
+  "series_title": "Cosmic Minute",
+  "title": "NASA Ka Yaan Earth Ke Paas Aayega",
+  "slug": "europa-clipper-earth-flyby",
+  "topic": "Event: Europa Clipper's Earth gravity-assist flyby on Dec 3, 2026 (closest approach ~3,200 km above West Africa, ~3:14 pm EST / 20:14 UTC, lower than GPS satellites) before reaching Jupiter's moon Europa in 2030.",
+  "angle": "event",
+  "sources": [
+    "https://keeptrack.space/deep-dive/europa-clipper-earth-gravity-assist",
+    "https://en.wikipedia.org/wiki/List_of_Earth_flybys",
+    "https://en.wikipedia.org/wiki/Europa_Clipper"
+  ],
+  "hook": "Ek NASA yaan Earth ke bahut kareeb aayega!",
+  "title_card": "3 DECEMBER, EARTH PASS",
+  "cliffhanger_question": "Europa ke samundar mein tumhe kya milega: machhli ya aliens?",
+  "summary": "Event reel: NASA's Europa Clipper swings past Earth on 3 December 2026 at about 3,200 km altitude (below GPS satellites) to gain speed for Jupiter's moon Europa, arriving around 2030.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Ek NASA yaan Earth ke bahut kareeb aayega!",
+      "speech": "Ek NASA यान Earth के बहुत करीब आएगा!",
+      "on_screen_text": "*3 DECEMBER*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Europa Clipper spacecraft",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "PIA24321"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Teen December ko Europa Clipper hamare upar se guzrega.",
+      "speech": "तीन December को Europa Clipper हमारे ऊपर से गुज़रेगा।",
+      "on_screen_text": "EUROPA *CLIPPER*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from space spacecraft",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "as4-01-750"
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Manzil hai Jupiter ka chaand Europa, jahan shayad samundar hai.",
+      "speech": "मंज़िल है Jupiter का चाँद Europa, जहाँ शायद समुंदर है।",
+      "on_screen_text": "BARF KE NEECHE *SAMUNDAR*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Europa moon Jupiter icy surface",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Itna door seedha jaane ka fuel kahan, bhai!",
+      "speech": "[laughs] इतना दूर सीधा जाने का fuel कहाँ, भाई!",
+      "on_screen_text": "FUEL *KAM*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Jupiter planet",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        },
+        "nasa_id": "PIA00029"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Toh Earth se dhakka maangna padega, jugaad!",
+      "speech": "[laughs] तो Earth से धक्का माँगना पड़ेगा, जुगाड़!",
+      "on_screen_text": "*DHAKKA* START",
+      "visual": {
+        "backend": "stock",
+        "query": "pushing car breakdown road",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "curious",
+      "narration": "Earth ki gravity usse tez raftaar dilayegi.",
+      "speech": "Earth की gravity उसे तेज़ रफ़्तार दिलाएगी।",
+      "on_screen_text": "GRAVITY *SLINGSHOT*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from space",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "zoom_in"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e000676"
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Sirf teen hazaar do sau kilometre upar, Africa ke oopar.",
+      "speech": "सिर्फ़ तीन हज़ार दो सौ किलोमीटर ऊपर, Africa के ऊपर।",
+      "on_screen_text": "*3,200* KM",
+      "visual": {
+        "backend": "nasa",
+        "query": "Africa from space",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Yaani GPS satellites se bhi kaafi neeche!",
+      "speech": "यानी GPS satellites से भी काफ़ी नीचे!",
+      "on_screen_text": "GPS SE *NEECHE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "satellite orbiting Earth",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Raftaar itni ki Rajdhani Express bhi sharma jaaye!",
+      "speech": "[laughs] रफ़्तार इतनी कि Rajdhani Express भी शर्मा जाए!",
+      "on_screen_text": "RAJDHANI *SHARMA GAYI*",
+      "visual": {
+        "backend": "stock",
+        "query": "fast train speed india",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Phir bhi Jupiter pahunchne mein saade teen saal lagenge.",
+      "speech": "फिर भी Jupiter पहुँचने में साढ़े तीन साल लगेंगे।",
+      "on_screen_text": "SAADE *3 SAAL*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Jupiter Europa spacecraft",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "PIA26431"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Europa ke samundar mein tumhe kya milega: machhli ya aliens?",
+      "speech": "Europa के समुंदर में तुम्हें क्या मिलेगा: मछली या aliens?",
+      "on_screen_text": "MACHHLI YA *ALIENS*?",
+      "visual": {
+        "backend": "stock",
+        "query": "underwater ocean fish",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "NASA Ka Yaan Earth Ke Paas Aa Raha Hai 3 Dec! 🚀 #Shorts",
+    "instagram_caption": "Ek NASA yaan Earth ke bahut kareeb aayega! 🚀\n\n3 December ko Europa Clipper GPS satellites se bhi neeche se guzrega, Jupiter ke liye dhakka lene.\n\nEuropa ke samundar mein tumhe kya milega: machhli ya aliens? 👇",
+    "description": "3 December 2026 ko NASA ka Europa Clipper Earth ke paas se guzrega (kareeb 3,200 km upar) taaki gravity se speed mile aur wo Jupiter ke chaand Europa tak pahunch sake.",
+    "pinned_comment": "Europa ke samundar mein kya hoga: MACHHLI 🐟 ya ALIENS 👽? 👇",
+    "hashtags": [
+      "#europaclipper",
+      "#nasa",
+      "#jupiter",
+      "#europa",
+      "#space",
+      "#astronomy",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi",
+      "#shorts"
+    ]
+  }
+}

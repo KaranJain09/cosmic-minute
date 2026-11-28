@@ -283,10 +283,12 @@
       "cliffhanger_question": "Europa ke samundar mein tumhe kya milega: machhli ya aliens?",
       "summary": "Event reel: NASA's Europa Clipper swings past Earth on 3 December 2026 at about 3,200 km altitude (below GPS satellites) to gain speed for Jupiter's moon Europa, arriving around 2030.",
       "script_file": "scripts/episode_20.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_020_europa-clipper-earth-flyby.mp4",
+      "status": "rendered",
       "angle": "event",
-      "created_at": "2026-11-28T22:30:00+00:00"
+      "created_at": "2026-11-28T22:30:00+00:00",
+      "duration_sec": 37.17,
+      "voice_engine": "edge"
     },
     {
       "episode_number": 21,
@@ -296,10 +298,12 @@
       "cliffhanger_question": "Ab batao, tumhe dhoop pasand hai ya chhaon?",
       "summary": "Evergreen reel: sunlight needs only ~8 minutes to reach Earth, but scientists estimate it spends roughly 100,000 years bouncing out of the Sun's core first, so today's sunshine began in the Stone Age.",
       "script_file": "scripts/episode_21.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_021_sunlight-is-old.mp4",
+      "status": "rendered",
       "angle": "evergreen",
-      "created_at": "2026-11-28T22:30:00+00:00"
+      "created_at": "2026-11-28T22:30:00+00:00",
+      "duration_sec": 32.47,
+      "voice_engine": "edge"
     }
   ]
 }

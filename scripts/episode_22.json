@@ -1,0 +1,231 @@
+{
+  "episode_number": 22,
+  "series_title": "Cosmic Minute",
+  "title": "13 December Ko Aasmaan Se Aag Barsegi",
+  "slug": "geminids-meteor-shower",
+  "topic": "Event: Geminid meteor shower peaks night of Dec 13-14, 2026; up to ~100-150 meteors/hour under dark skies; thin waxing crescent moon sets early evening so skies are dark; best ~2 a.m. local; debris of asteroid 3200 Phaethon.",
+  "angle": "event",
+  "sources": [
+    "https://earthsky.org/astronomy-essentials/earthskys-meteor-shower-guide/",
+    "https://orbitalradar.com/meteor-showers/geminids",
+    "https://www.telescopeadvisor.com/geminid-meteor-shower-2026-telescope-guide/",
+    "https://en.wikipedia.org/wiki/Geminids"
+  ],
+  "hook": "13 December: aasmaan se aag barsegi!",
+  "title_card": "AASMAAN SE AAG",
+  "cliffhanger_question": "Tum raat jaagoge ya razai mein soge?",
+  "summary": "Event reel: the Geminid meteor shower peaks on the night of 13-14 December 2026; dark moonless-ish sky, up to about 100+ meteors an hour, best around 2 a.m.; made of dust from asteroid Phaethon.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "13 December: aasmaan se aag barsegi!",
+      "speech": "13 December: आसमान से आग बरसेगी!",
+      "on_screen_text": "*13 DECEMBER*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Geminid meteor shower night sky",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "NHQ202108100009"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Saal ka sabse tagda meteor shower aa raha hai.",
+      "speech": "[excited] साल का सबसे तगड़ा meteor shower आ रहा है।",
+      "on_screen_text": "SAAL KA *BEST* SHOW",
+      "visual": {
+        "backend": "nasa",
+        "query": "meteor shower sky",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "NHQ202108110001"
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Andhere aasmaan mein ghante mein sau se zyada taare tootenge.",
+      "speech": "अँधेरे आसमान में घंटे में सौ से ज़्यादा तारे टूटेंगे।",
+      "on_screen_text": "*100+* PER HOUR",
+      "visual": {
+        "backend": "nasa",
+        "query": "meteor streak long exposure",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "NHQ202108110003"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Ek asteroid ka chhoda hua malba aasmaan mein jalta hai.",
+      "speech": "एक asteroid का छोड़ा हुआ मलबा आसमान में जलता है।",
+      "on_screen_text": "ASTEROID KA *MALBA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "asteroid",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Chhota sa daana, par jalta hai Diwali ke anaar jaisa!",
+      "speech": "[laughs] छोटा सा दाना, पर जलता है Diwali के अनार जैसा!",
+      "on_screen_text": "DIWALI *ANAAR*",
+      "visual": {
+        "backend": "stock",
+        "query": "fireworks fountain sparks night",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Date yaad rakho: 13 aur 14 December ki raat.",
+      "speech": "Date याद रखो: तेरह और चौदह December की रात।",
+      "on_screen_text": "13-14 *DECEMBER*",
+      "visual": {
+        "backend": "nasa",
+        "query": "night sky stars Milky Way",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Sabse badiya time raat ke do baje ke aas-paas.",
+      "speech": "सबसे बढ़िया time रात के दो बजे के आस-पास।",
+      "on_screen_text": "RAAT KE *2 BAJE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "starry night sky observatory",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "zoom_in"
+        },
+        "nasa_id": "NHQ202508030001"
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Moon bhi patla hai, toh andhera ekdum mast milega.",
+      "speech": "Moon भी पतला है, तो अँधेरा एकदम मस्त मिलेगा।",
+      "on_screen_text": "PATLA *MOON*",
+      "visual": {
+        "backend": "nasa",
+        "query": "crescent moon",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "iss043e039312"
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Na telescope chahiye, na ticket, bas chhat par jao.",
+      "speech": "[laughs] ना telescope चाहिए, ना ticket, बस छत पर जाओ।",
+      "on_screen_text": "BINA *TELESCOPE*",
+      "visual": {
+        "backend": "stock",
+        "query": "friends stargazing night rooftop",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Bas phone door rakho, warna Instagram dekhte reh jaaoge!",
+      "speech": "[sarcastic] बस phone दूर रखो, वरना Instagram देखते रह जाओगे!",
+      "on_screen_text": "PHONE *DOOR*",
+      "visual": {
+        "backend": "stock",
+        "query": "man scrolling phone night bed",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Tum raat jaagoge ya razai mein soge?",
+      "speech": "तुम रात जागोगे या रज़ाई में सोगे?",
+      "on_screen_text": "JAAGOGE YA *SOGE*?",
+      "visual": {
+        "backend": "stock",
+        "query": "sleeping person bed blanket",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "13 December Ko Aasmaan Se Aag Barsegi! ☄️ #Shorts",
+    "instagram_caption": "13 December: aasmaan se aag barsegi! ☄️\n\n13-14 December ki raat Geminids meteor shower peak par hoga, raat ke 2 baje ke aas-paas sabse badiya.\n\nTum raat jaagoge ya razai mein soge? 👇",
+    "description": "Geminid meteor shower 2026 ka peak 13-14 December ki raat hai. Andhere, saaf aasmaan mein ghante mein sau se zyada meteor dikh sakte hain. Na telescope chahiye, bas chhat par jao.",
+    "pinned_comment": "Raat ko JAAGOGE 🌠 ya RAZAI mein SOGE 😴? 👇",
+    "hashtags": [
+      "#geminids",
+      "#meteorshower",
+      "#shootingstars",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

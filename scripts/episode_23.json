@@ -1,0 +1,228 @@
+{
+  "episode_number": 23,
+  "series_title": "Cosmic Minute",
+  "title": "Space Mein Aadmi Lamba Ho Jaata Hai",
+  "slug": "astronauts-taller-in-space",
+  "topic": "Evergreen: in microgravity the spine decompresses and astronauts grow taller, commonly cited up to ~3% (about 5 cm); height returns to normal within months after return; back pain is a known side effect.",
+  "angle": "evergreen",
+  "sources": [
+    "https://scientificamerican.com/article/astronauts-get-taller-in-space",
+    "https://esa.int/kids/en/learn/Life_in_Space/Living_in_space/Growing_in_space",
+    "https://www.asc-csa.gc.ca/eng/activities/fun-experiments/astronauts-taller-in-space.asp"
+  ],
+  "hook": "Space mein aadmi lamba ho jaata hai!",
+  "title_card": "SPACE MEIN LAMBE",
+  "cliffhanger_question": "Lambai lena chahoge, ya pith dard se bachoge?",
+  "summary": "Evergreen reel: without gravity pressing on the spine, astronauts grow up to about 5 cm taller, then shrink back to normal after returning; back pain is the catch.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Space mein aadmi lamba ho jaata hai!",
+      "speech": "Space में आदमी लंबा हो जाता है!",
+      "on_screen_text": "*LAMBE* HO GAYE",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut floating space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "s114e7138"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Scientists ke hisaab se paanch centimetre tak lambai badhti hai.",
+      "speech": "Scientists के हिसाब से पाँच centimetre तक लंबाई बढ़ती है।",
+      "on_screen_text": "*5 CM* TAK",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut ISS microgravity",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Kaise? Koi doodh nahi, koi protein shake nahi.",
+      "speech": "[laughs] कैसे? कोई दूध नहीं, कोई protein shake नहीं।",
+      "on_screen_text": "NA DOODH, NA *SHAKE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut exercise treadmill space station",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Raaz hai gravity, jo hamari reedh ko dabati rehti hai.",
+      "speech": "राज़ है gravity, जो हमारी रीढ़ को दबाती रहती है।",
+      "on_screen_text": "GRAVITY KA *DABAAV*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "words"
+        },
+        "nasa_id": "iss061e064798"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Earth par tum din bhar Monday ke bojh se dabe ho.",
+      "speech": "[sighs] Earth पर तुम दिन भर Monday के बोझ से दबे हो।",
+      "on_screen_text": "MONDAY KA *BOJH*",
+      "visual": {
+        "backend": "stock",
+        "query": "tired office worker desk",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Space mein gravity nahi, toh reedh ki haddiyan khul jaati hain.",
+      "speech": "Space में gravity नहीं, तो रीढ़ की हड्डियाँ खुल जाती हैं।",
+      "on_screen_text": "REEDH *KHUL GAYI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut weightless space shuttle",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Jaise belt dheeli karke buffet mein baithe ho!",
+      "speech": "[laughs] जैसे belt ढीली करके buffet में बैठे हो!",
+      "on_screen_text": "BUFFET *MODE*",
+      "visual": {
+        "backend": "stock",
+        "query": "buffet food plate wedding",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Par wapas Earth aate hi, kuch mahinon mein sab normal.",
+      "speech": "पर वापस Earth आते ही, कुछ महीनों में सब normal।",
+      "on_screen_text": "SAB *NORMAL*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Soyuz capsule landing astronauts return",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "201011260017HQ"
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Aur lambai ke saath pith dard bhi free milta hai!",
+      "speech": "[sarcastic] और लंबाई के साथ पीठ दर्द भी free मिलता है!",
+      "on_screen_text": "PITH DARD *FREE*",
+      "visual": {
+        "backend": "stock",
+        "query": "man back pain",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Wapas aaoge toh rishtedaar bolenge, arre, tum toh chhote nikle!",
+      "speech": "[laughs] वापस आओगे तो रिश्तेदार बोलेंगे, अरे, तुम तो छोटे निकले!",
+      "on_screen_text": "RISHTEDAAR *ROAST*",
+      "visual": {
+        "backend": "stock",
+        "query": "family relatives talking home",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Lambai lena chahoge, ya pith dard se bachoge?",
+      "speech": "लंबाई लेना चाहोगे, या पीठ दर्द से बचोगे?",
+      "on_screen_text": "LAMBAI YA *PITH DARD*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk Earth",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Mein Aadmi Lamba Ho Jaata Hai! 🧑‍🚀 #Shorts",
+    "instagram_caption": "Space mein aadmi lamba ho jaata hai! 🧑‍🚀\n\nGravity ki wajah se reedh dabi rehti hai, space mein wo khul jaati hai. Par pith dard bhi saath aata hai.\n\nLambai lena chahoge, ya pith dard se bachoge? 👇",
+    "description": "Space mein gravity na hone se astronauts ki reedh khul jaati hai aur wo kuch centimetre lambe ho jaate hain. Earth wapas aane par kuch mahinon mein lambai normal ho jaati hai.",
+    "pinned_comment": "LAMBAI 📏 ya PITH DARD 😬? 👇",
+    "hashtags": [
+      "#astronaut",
+      "#iss",
+      "#gravity",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

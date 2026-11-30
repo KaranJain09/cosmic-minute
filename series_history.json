@@ -304,6 +304,32 @@
       "created_at": "2026-11-28T22:30:00+00:00",
       "duration_sec": 32.47,
       "voice_engine": "edge"
+    },
+    {
+      "episode_number": 22,
+      "title": "13 December Ko Aasmaan Se Aag Barsegi",
+      "topic": "Event: Geminid meteor shower peaks night of Dec 13-14, 2026; up to ~100-150 meteors/hour under dark skies; thin waxing crescent moon sets early evening so skies are dark; best ~2 a.m. local; debris of asteroid 3200 Phaethon.",
+      "hook": "13 December: aasmaan se aag barsegi!",
+      "cliffhanger_question": "Tum raat jaagoge ya razai mein soge?",
+      "summary": "Event reel: the Geminid meteor shower peaks on the night of 13-14 December 2026; dark moonless-ish sky, up to about 100+ meteors an hour, best around 2 a.m.; made of dust from asteroid Phaethon.",
+      "angle": "event",
+      "script_file": "scripts/episode_22.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-11-30T22:48:04.493690Z"
+    },
+    {
+      "episode_number": 23,
+      "title": "Space Mein Aadmi Lamba Ho Jaata Hai",
+      "topic": "Evergreen: in microgravity the spine decompresses and astronauts grow taller, commonly cited up to ~3% (about 5 cm); height returns to normal within months after return; back pain is a known side effect.",
+      "hook": "Space mein aadmi lamba ho jaata hai!",
+      "cliffhanger_question": "Lambai lena chahoge, ya pith dard se bachoge?",
+      "summary": "Evergreen reel: without gravity pressing on the spine, astronauts grow up to about 5 cm taller, then shrink back to normal after returning; back pain is the catch.",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_23.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-11-30T22:48:04.493798Z"
     }
   ]
 }

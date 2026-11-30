@@ -314,9 +314,11 @@
       "summary": "Event reel: the Geminid meteor shower peaks on the night of 13-14 December 2026; dark moonless-ish sky, up to about 100+ meteors an hour, best around 2 a.m.; made of dust from asteroid Phaethon.",
       "angle": "event",
       "script_file": "scripts/episode_22.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-11-30T22:48:04.493690Z"
+      "output_file": "upload videos/ep_022_geminids-meteor-shower.mp4",
+      "status": "rendered",
+      "created_at": "2026-11-30T22:48:04.493690Z",
+      "duration_sec": 36.1,
+      "voice_engine": "edge"
     },
     {
       "episode_number": 23,
@@ -327,9 +329,11 @@
       "summary": "Evergreen reel: without gravity pressing on the spine, astronauts grow up to about 5 cm taller, then shrink back to normal after returning; back pain is the catch.",
       "angle": "evergreen",
       "script_file": "scripts/episode_23.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-11-30T22:48:04.493798Z"
+      "output_file": "upload videos/ep_023_astronauts-taller-in-space.mp4",
+      "status": "rendered",
+      "created_at": "2026-11-30T22:48:04.493798Z",
+      "duration_sec": 37.57,
+      "voice_engine": "edge"
     }
   ]
 }

@@ -1,0 +1,228 @@
+{
+  "episode_number": 24,
+  "series_title": "Cosmic Minute",
+  "title": "4 December Subah: Chaand-Venus Ka Triangle",
+  "slug": "moon-venus-spica-triangle",
+  "topic": "Event: before sunrise around Dec 4-5, 2026 a thin waning crescent Moon, bright Venus and the star Spica (Virgo) form a triangle low in the south-east/east sky; no telescope needed.",
+  "angle": "event",
+  "sources": [
+    "https://www.skyatnightmagazine.com/news/venus-morning-star-november-december-2026",
+    "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+  ],
+  "hook": "Chaar December ki subah, aasmaan mein triangle!",
+  "title_card": "SUBAH KA TRIANGLE",
+  "cliffhanger_question": "Kal subah uthoge, ya neend pyaari hai?",
+  "summary": "Event reel: on the mornings of Dec 4-5 a crescent Moon, Venus and Spica make a triangle before sunrise; look south-east, no telescope needed.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Chaar December ki subah, aasmaan mein triangle!",
+      "speech": "चार December की सुबह, आसमान में triangle!",
+      "on_screen_text": "*TRIANGLE* AASMAAN MEIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "crescent Moon Earth horizon",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "iss024e013421"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Chaand, Venus aur ek taara, teeno saath dikhenge.",
+      "speech": "[curious] चाँद, Venus और एक तारा, तीनों साथ दिखेंगे।",
+      "on_screen_text": "CHAAND + VENUS + *TAARA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "crescent moon sky",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Subah sooraj se pehle, South-East aasmaan mein dekho.",
+      "speech": "सुबह सूरज से पहले, South-East आसमान में देखो।",
+      "on_screen_text": "SOORAJ SE *PEHLE*",
+      "visual": {
+        "backend": "stock",
+        "query": "sunrise horizon early morning sky",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Venus itna chamakta hai, telescope ki zarurat hi nahi.",
+      "speech": "[excited] Venus इतना चमकता है, telescope की ज़रूरत ही नहीं।",
+      "on_screen_text": "NO *TELESCOPE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Venus planet",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "PIA00223"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Wo chhota taara Spica hai, Virgo ka sabse chamakdaar.",
+      "speech": "वो छोटा तारा Spica है, Virgo का सबसे चमकदार।",
+      "on_screen_text": "TAARA = *SPICA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "star field night sky stars",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Phone se photo loge, toh sab dhundla aayega.",
+      "speech": "[sighs] Phone से photo लोगे, तो सब धुंधला आएगा।",
+      "on_screen_text": "PHONE PHOTO *DHUNDLA*",
+      "visual": {
+        "backend": "stock",
+        "query": "blurry phone photo night sky",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Alarm lagao, warna Sharma ji ka beta dekh lega.",
+      "speech": "[laughs] Alarm लगाओ, वरना शर्मा जी का बेटा देख लेगा।",
+      "on_screen_text": "SHARMA JI KA *BETA*",
+      "visual": {
+        "backend": "stock",
+        "query": "man waking up alarm clock morning",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Chaand patla hai, diet ke teesre din ke dost jaisa.",
+      "speech": "[laughs] चाँद पतला है, diet के तीसरे दिन के दोस्त जैसा।",
+      "on_screen_text": "PATLA *CHAAND*",
+      "visual": {
+        "backend": "nasa",
+        "query": "thin crescent moon",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Venus sundar dikhta hai, par zehreela hai, toxic ex jaisa!",
+      "speech": "[sarcastic] Venus सुंदर दिखता है, पर ज़हरीला है, toxic ex जैसा!",
+      "on_screen_text": "VENUS = *TOXIC EX*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Venus Magellan radar",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        },
+        "nasa_id": "PIA00110"
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Dekhne mein bas paanch minute, chai se pehle.",
+      "speech": "देखने में बस पाँच minute, चाय से पहले।",
+      "on_screen_text": "BAS *5 MINUTE*",
+      "visual": {
+        "backend": "stock",
+        "query": "cup of chai tea morning",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Kal subah uthoge, ya neend pyaari hai?",
+      "speech": "कल सुबह उठोगे, या नींद प्यारी है?",
+      "on_screen_text": "UTHOGE YA *SOGE*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Venus planet",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "PIA00223"
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Subah Aasmaan Mein Triangle Dikhega! 🌙 #Shorts",
+    "instagram_caption": "Chaar December ki subah, aasmaan mein triangle! 🌙\n\nChaand, Venus aur Spica sooraj se pehle South-East mein dikhenge, bina telescope.\n\nKal subah uthoge, ya neend pyaari hai? 👇",
+    "description": "4-5 December 2026 ki subah, sooraj nikalne se pehle patla chaand, Venus aur taara Spica aasmaan mein triangle banayenge. South-East ki taraf dekho.",
+    "pinned_comment": "UTHOGE ⏰ ya SOGE 😴? 👇",
+    "hashtags": [
+      "#moon",
+      "#venus",
+      "#spica",
+      "#skywatching",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

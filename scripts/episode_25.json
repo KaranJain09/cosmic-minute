@@ -1,0 +1,228 @@
+{
+  "episode_number": 25,
+  "series_title": "Cosmic Minute",
+  "title": "Space Mein Awaaz Kyun Nahi Aati?",
+  "slug": "no-sound-in-space",
+  "topic": "Evergreen: sound needs a medium, space is mostly vacuum so there is no sound; but NASA's Chandra data from the Perseus cluster shows pressure waves in hot gas, a note ~57 octaves below middle C, turned audible by raising the frequency.",
+  "angle": "evergreen",
+  "sources": [
+    "https://science.nasa.gov/science-research/astrophysics/data-sonifications/",
+    "https://chandra.si.edu/sound/perseus.html",
+    "https://nasa.gov/mission_pages/chandra/news/new-nasa-black-hole-sonifications-with-a-remix.html"
+  ],
+  "hook": "Space mein chillaoge, kisi ko sunai nahi dega!",
+  "title_card": "SPACE MEIN SANNATA",
+  "cliffhanger_question": "Black hole ka gaana sunna hai, ya sannata?",
+  "summary": "Evergreen: no sound travels through the vacuum of space, yet black holes make pressure waves in gas that NASA converted to sound.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Space mein chillaoge, kisi ko sunai nahi dega!",
+      "speech": "Space में चिल्लाओगे, किसी को सुनाई नहीं देगा!",
+      "on_screen_text": "*SANNATA* HI SANNATA",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Wajah? Awaaz ko chalne ke liye hawa chahiye.",
+      "speech": "[curious] वजह? आवाज़ को चलने के लिए हवा चाहिए।",
+      "on_screen_text": "AWAAZ KO *HAWA* CHAHIYE",
+      "visual": {
+        "backend": "stock",
+        "query": "person shouting mountain",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Space mein hawa nahi, bas khaali vacuum hai.",
+      "speech": "Space में हवा नहीं, बस खाली vacuum है।",
+      "on_screen_text": "BAS *VACUUM*",
+      "visual": {
+        "backend": "nasa",
+        "query": "deep space stars Hubble",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Isliye movies ke explosions asli mein bilkul silent hote hain.",
+      "speech": "[shocked] इसलिए movies के explosions असली में बिल्कुल silent होते हैं।",
+      "on_screen_text": "EXPLOSION = *MUTE*",
+      "visual": {
+        "backend": "stock",
+        "query": "explosion fire",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Space mein villain ka hasna bhi mute pe chalega.",
+      "speech": "[laughs] Space में villain का हँसना भी mute पे चलेगा।",
+      "on_screen_text": "VILLAIN *MUTE* PE",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut helmet visor",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Par astronauts radio se baat karte hain, signals chalte hain.",
+      "speech": "पर astronauts radio से बात करते हैं, signals चलते हैं।",
+      "on_screen_text": "RADIO *SIGNALS*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut talking radio space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "iss013e38321"
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Ab twist: black hole ke paas gas mein awaaz hai!",
+      "speech": "[shocked] अब twist: black hole के पास gas में आवाज़ है!",
+      "on_screen_text": "*TWIST*!",
+      "visual": {
+        "backend": "nasa",
+        "query": "black hole galaxy cluster Chandra",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "PIA22085"
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "NASA ne Perseus cluster ki lehron ko sunne layak banaya.",
+      "speech": "[curious] NASA ने Perseus cluster की लहरों को सुनने लायक बनाया।",
+      "on_screen_text": "PERSEUS *CLUSTER*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Perseus galaxy cluster Chandra X-ray",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Asli sur sattaavan octaves neeche hai, kaan ke bas ka nahi.",
+      "speech": "असली सुर सत्तावन octaves नीचे है, कान के बस का नहीं।",
+      "on_screen_text": "*57* OCTAVES NEECHE",
+      "visual": {
+        "backend": "nasa",
+        "query": "black hole choir sonification",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "PIA20865"
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Matlab black hole ka gaana, bass ka baap hai!",
+      "speech": "[laughs] मतलब black hole का गाना, bass का बाप है!",
+      "on_screen_text": "BASS KA *BAAP*",
+      "visual": {
+        "backend": "stock",
+        "query": "dj speaker bass party",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Black hole ka gaana sunna hai, ya sannata?",
+      "speech": "ब्लैक होल का गाना सुनना है, या सन्नाटा?",
+      "on_screen_text": "GAANA YA *SANNATA*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "black hole",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Mein Awaaz Kyun Nahi Aati? 🔇 #Shorts",
+    "instagram_caption": "Space mein chillaoge, kisi ko sunai nahi dega! 🔇\n\nVacuum mein awaaz chalti nahi, par NASA ne black hole ki lehron ko gaana bana diya.\n\nBlack hole ka gaana sunna hai, ya sannata? 👇",
+    "description": "Space mein hawa nahi, isliye awaaz nahi chalti. Par Perseus cluster ke gas mein black hole ki pressure waves hain, jinhe NASA ne sunne layak banaya.",
+    "pinned_comment": "GAANA 🎵 ya SANNATA 🤫? 👇",
+    "hashtags": [
+      "#blackhole",
+      "#soundinspace",
+      "#perseus",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

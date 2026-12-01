@@ -334,6 +334,32 @@
       "created_at": "2026-11-30T22:48:04.493798Z",
       "duration_sec": 37.57,
       "voice_engine": "edge"
+    },
+    {
+      "episode_number": 24,
+      "title": "4 December Subah: Chaand-Venus Ka Triangle",
+      "topic": "Event: before sunrise around Dec 4-5, 2026 a thin waning crescent Moon, bright Venus and the star Spica (Virgo) form a triangle low in the south-east/east sky; no telescope needed.",
+      "hook": "Chaar December ki subah, aasmaan mein triangle!",
+      "cliffhanger_question": "Kal subah uthoge, ya neend pyaari hai?",
+      "summary": "Event reel: on the mornings of Dec 4-5 a crescent Moon, Venus and Spica make a triangle before sunrise; look south-east, no telescope needed.",
+      "script_file": "scripts/episode_24.json",
+      "output_file": null,
+      "status": "scripted",
+      "angle": "event",
+      "created_at": "2026-12-01T22:48:28.004057+00:00"
+    },
+    {
+      "episode_number": 25,
+      "title": "Space Mein Awaaz Kyun Nahi Aati?",
+      "topic": "Evergreen: sound needs a medium, space is mostly vacuum so there is no sound; but NASA's Chandra data from the Perseus cluster shows pressure waves in hot gas, a note ~57 octaves below middle C, turned audible by raising the frequency.",
+      "hook": "Space mein chillaoge, kisi ko sunai nahi dega!",
+      "cliffhanger_question": "Black hole ka gaana sunna hai, ya sannata?",
+      "summary": "Evergreen: no sound travels through the vacuum of space, yet black holes make pressure waves in gas that NASA converted to sound.",
+      "script_file": "scripts/episode_25.json",
+      "output_file": null,
+      "status": "scripted",
+      "angle": "evergreen",
+      "created_at": "2026-12-01T22:48:28.004202+00:00"
     }
   ]
 }

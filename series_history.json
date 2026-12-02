@@ -373,10 +373,12 @@
       "cliffhanger_question": "Tum chahte ho jaldi launch, ya safe launch?",
       "summary": "News reel: reports say India's first uncrewed Gaganyaan test flight with robot Vyommitra is unlikely before February 2027; ISRO is putting safety first.",
       "script_file": "scripts/episode_26.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_026_gaganyaan-g1-delay.mp4",
+      "status": "rendered",
       "angle": "news",
-      "created_at": "2026-12-02T22:48:19.225504+00:00"
+      "created_at": "2026-12-02T22:48:19.225504+00:00",
+      "duration_sec": 38.33,
+      "voice_engine": "edge"
     },
     {
       "episode_number": 27,
@@ -386,10 +388,12 @@
       "cliffhanger_question": "Ek baar sungne jaoge, ya darr lagta hai?",
       "summary": "Evergreen: astronauts report spacewalk gear smells like seared steak and hot metal; scientists think carbon compounds from dying stars may be behind it.",
       "script_file": "scripts/episode_27.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_027_space-smells-like-steak.mp4",
+      "status": "rendered",
       "angle": "evergreen",
-      "created_at": "2026-12-02T22:48:19.225504+00:00"
+      "created_at": "2026-12-02T22:48:19.225504+00:00",
+      "duration_sec": 33.3,
+      "voice_engine": "edge"
     }
   ]
 }

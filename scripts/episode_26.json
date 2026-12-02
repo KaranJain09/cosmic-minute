@@ -1,0 +1,230 @@
+{
+  "episode_number": 26,
+  "series_title": "Cosmic Minute",
+  "title": "Gaganyaan Phir Late? Ab Agle Saal",
+  "slug": "gaganyaan-g1-delay",
+  "topic": "News: reports (Nov 21-23, 2026) say ISRO's first uncrewed Gaganyaan flight G1, carrying the humanoid robot Vyommitra, has slipped from December 2026 to no earlier than February 2027; not officially confirmed; ISRO stresses safety checks and simulations.",
+  "angle": "news",
+  "sources": [
+    "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23",
+    "https://www.newsbytesapp.com/news/science/gaganyaan-s-first-uncrewed-launch-pushed-to-february-2027-report/story",
+    "https://indianmasterminds.com/news/gaganyaan-mission-delay-february-2027-252191/"
+  ],
+  "hook": "Gaganyaan December mein nahi, ab agle saal?",
+  "title_card": "GAGANYAAN LATE?",
+  "cliffhanger_question": "Tum chahte ho jaldi launch, ya safe launch?",
+  "summary": "News reel: reports say India's first uncrewed Gaganyaan test flight with robot Vyommitra is unlikely before February 2027; ISRO is putting safety first.",
+  "voice": {},
+  "music": {
+    "file": "assets/music/track.mp3",
+    "volume_db": -20
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Gaganyaan December mein nahi, ab agle saal?",
+      "speech": "[shocked] Gaganyaan December में नहीं, अब अगले साल?",
+      "on_screen_text": "*GAGANYAAN* LATE?",
+      "visual": {
+        "backend": "nasa",
+        "query": "rocket launch night flames",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Reports kehti hain, pehli unmanned udaan February se pehle nahi.",
+      "speech": "[curious] Reports कहती हैं, पहली unmanned उड़ान February से पहले नहीं।",
+      "on_screen_text": "FEBRUARY *2027*",
+      "visual": {
+        "backend": "nasa",
+        "query": "rocket on launch pad",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "ISRO ne abhi pakki date confirm nahi ki hai.",
+      "speech": "ISRO ने अभी पक्की date confirm नहीं की है।",
+      "on_screen_text": "*DATE* CONFIRM NAHI",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from orbit satellite",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Isme koi insaan nahi, bas ek robot hoga.",
+      "speech": "इसमें कोई इंसान नहीं, बस एक robot होगा।",
+      "on_screen_text": "BAS *ROBOT*",
+      "visual": {
+        "backend": "nasa",
+        "query": "humanoid robot astronaut",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Uska naam Vyommitra hai, ek humanoid robot.",
+      "speech": "[excited] उसका नाम Vyommitra है, एक humanoid robot।",
+      "on_screen_text": "*VYOMMITRA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut International Space Station",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Pehle robot jayega, jaise naye restaurant mein dost pehle khayega.",
+      "speech": "[laughs] पहले robot जाएगा, जैसे नए restaurant में दोस्त पहले खाएगा।",
+      "on_screen_text": "DOST PEHLE *KHAYEGA*",
+      "visual": {
+        "backend": "stock",
+        "query": "friend eating food restaurant tasting",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Kyunki rocket mein insaan ho, toh galti ki jagah nahi.",
+      "speech": "क्योंकि rocket में इंसान हो, तो गलती की जगह नहीं।",
+      "on_screen_text": "*GALTI* KI JAGAH NAHI",
+      "visual": {
+        "backend": "nasa",
+        "query": "space shuttle launch",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "S90-48650"
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Isliye ISRO safety tests aur simulations dobara chala raha hai.",
+      "speech": "इसलिए ISRO safety tests और simulations दोबारा चला रहा है।",
+      "on_screen_text": "SAFETY *PEHLE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "engineers mission control room",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Delay se gussa aata hai, par jaldbaazi mehengi padti hai.",
+      "speech": "[sighs] Delay से गुस्सा आता है, पर जल्दबाज़ी महँगी पड़ती है।",
+      "on_screen_text": "JALDBAAZI = *MEHENGI*",
+      "visual": {
+        "backend": "stock",
+        "query": "impatient man waiting looking at watch",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Late aaye, durust aaye, par zinda wapas aaye.",
+      "speech": "[laughs] Late आए, दुरुस्त आए, पर ज़िंदा वापस आए।",
+      "on_screen_text": "*ZINDA* WAPAS",
+      "visual": {
+        "backend": "stock",
+        "query": "happy family cheering welcome home",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Tum chahte ho jaldi launch, ya safe launch?",
+      "speech": "तुम चाहते हो जल्दी launch, या safe launch?",
+      "on_screen_text": "JALDI YA *SAFE*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "rocket launch liftoff",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "KSC-20261013-PH-SPX01_0001"
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Gaganyaan Phir Late? Ab Agle Saal! 🚀 #Shorts",
+    "instagram_caption": "Gaganyaan December mein nahi, ab agle saal? 🚀\n\nReports ke mutabik pehli unmanned udaan, robot Vyommitra ke saath, February 2027 se pehle nahi. ISRO ne official date abhi nahi di.\n\nTum chahte ho jaldi launch, ya safe launch? 👇",
+    "description": "Reports ke mutabik ISRO ki pehli unmanned Gaganyaan flight (G1, robot Vyommitra ke saath) December 2026 se aage khisak kar February 2027 se pehle nahi hogi. Official confirmation abhi baaki hai.",
+    "pinned_comment": "JALDI ⚡ ya SAFE 🛡️? 👇",
+    "hashtags": [
+      "#gaganyaan",
+      "#isro",
+      "#vyommitra",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#india",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

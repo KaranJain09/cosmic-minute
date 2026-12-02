@@ -1,0 +1,208 @@
+{
+  "episode_number": 27,
+  "series_title": "Cosmic Minute",
+  "title": "Space Ki Smell Jali Steak Jaisi",
+  "slug": "space-smells-like-steak",
+  "topic": "Evergreen: astronauts say the smell on suits after a spacewalk is like seared steak, hot metal and welding fumes; vacuum has no smell itself, the odour comes from particles clinging to suits in the airlock; scientists think burnt-like carbon compounds (PAHs) from dying stars may be involved.",
+  "angle": "evergreen",
+  "sources": [],
+  "hook": "Space ki smell: jali hui steak jaisi!",
+  "title_card": "SPACE KI SMELL",
+  "cliffhanger_question": "Ek baar sungne jaoge, ya darr lagta hai?",
+  "summary": "Evergreen: astronauts report spacewalk gear smells like seared steak and hot metal; scientists think carbon compounds from dying stars may be behind it.",
+  "voice": {},
+  "music": {
+    "file": "assets/music/track.mp3",
+    "volume_db": -20
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Space ki smell: jali hui steak jaisi!",
+      "speech": "[excited] Space की smell: जली हुई steak जैसी!",
+      "on_screen_text": "*JALI STEAK* JAISI",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Spacewalk ke baad astronauts andar aate hain, toh smell aati hai.",
+      "speech": "[curious] Spacewalk के बाद astronauts अंदर आते हैं, तो smell आती है।",
+      "on_screen_text": "SPACEWALK *KE BAAD*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk International Space Station",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Kisi ne kaha steak, kisi ne kaha garam dhaatu.",
+      "speech": "किसी ने कहा steak, किसी ने कहा गरम धातु।",
+      "on_screen_text": "STEAK YA *DHAATU*",
+      "visual": {
+        "backend": "stock",
+        "query": "steak grilling barbecue smoke",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Par space mein toh hawa hi nahi, smell kaise?",
+      "speech": "[shocked] पर space में तो हवा ही नहीं, smell कैसे?",
+      "on_screen_text": "HAWA *NAHI*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Milky Way stars dark sky",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Smell suit pe chipke kano se aati hai, airlock mein.",
+      "speech": "[curious] Smell suit पे चिपके कणों से आती है, airlock में।",
+      "on_screen_text": "SUIT PE *CHIPKE KAN*",
+      "visual": {
+        "backend": "nasa",
+        "query": "spacesuit astronaut helmet",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Matlab space ka perfume, tandoor wale bhaiya ke thele jaisa.",
+      "speech": "[laughs] मतलब space का perfume, tandoor वाले भैया के ठेले जैसा।",
+      "on_screen_text": "TANDOOR *WALE BHAIYA*",
+      "visual": {
+        "backend": "stock",
+        "query": "street food tandoor grill smoke india",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Scientists sochte hain, marte taaron ke kan iski wajah hain.",
+      "speech": "Scientists सोचते हैं, मरते तारों के कण इसकी वजह हैं।",
+      "on_screen_text": "MARTE *TAARE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "supernova remnant nebula",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Inme wahi chemical hain, jo jale toast mein hote hain.",
+      "speech": "[curious] इनमें वही chemical हैं, जो जले toast में होते हैं।",
+      "on_screen_text": "JALA *TOAST* = TAARE",
+      "visual": {
+        "backend": "stock",
+        "query": "burnt toast smoke kitchen",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Yaani tumhari jali roti aur taare, ek family hain!",
+      "speech": "[laughs] यानी तुम्हारी जली रोटी और तारे, एक family हैं!",
+      "on_screen_text": "JALI ROTI = *TAARA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "star forming nebula",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Ek baar sungne jaoge, ya darr lagta hai?",
+      "speech": "एक बार सूँघने जाओगे, या डर लगता है?",
+      "on_screen_text": "SUNGNE *JAOGE*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut floating in space Earth",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Ki Smell Jali Steak Jaisi Hoti Hai! 👃 #Shorts",
+    "instagram_caption": "Space ki smell: jali hui steak jaisi! 👃\n\nAstronauts kehte hain spacewalk ke baad suit se steak aur garam dhaatu jaisi smell aati hai. Scientists sochte hain marte taaron ke kan iski wajah hain.\n\nEk baar sungne jaoge, ya darr lagta hai? 👇",
+    "description": "Astronauts ke mutabik spacewalk ke baad suit se jali steak aur garam dhaatu jaisi smell aati hai. Scientists sochte hain iske peeche taaron se bane carbon compounds ho sakte hain.",
+    "pinned_comment": "SUNGNE JAOGE 👃 ya DARR 😨? 👇",
+    "hashtags": [
+      "#spacesmell",
+      "#astronaut",
+      "#spacewalk",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

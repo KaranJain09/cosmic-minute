@@ -1,0 +1,214 @@
+{
+  "episode_number": 29,
+  "series_title": "Cosmic Minute",
+  "title": "NASA Roman Telescope Ki Pehli Photos",
+  "slug": "roman-telescope-first-images",
+  "topic": "Event: NASA's Nancy Grace Roman Space Telescope first images revealed Monday Dec 7, 2026 at 3:30 pm Eastern (20:30 UTC, about 2 am IST Dec 8) in a livestream from the AGU meeting in San Francisco; field of view about 100x Hubble's infrared view; will study dark energy and find exoplanets.",
+  "angle": "event",
+  "sources": [
+    "https://www.eurekalert.org/news-releases/1153114",
+    "https://starlust.org/nasa-to-unveil-first-images-by-nancy-grace-roman-telescope-on-december-7-heres-how-to-tune-in-live/",
+    "https://spaceandsky.com/roman-space-telescope-first-images-agu26-dec-7/"
+  ],
+  "hook": "NASA ki nayi aankh Monday ko khulegi!",
+  "title_card": "NASA KI NAYI AANKH",
+  "cliffhanger_question": "Pehli photo mein kya dikhega? Galaxy ya planet?",
+  "summary": "Event: NASA's Roman Space Telescope shows its first images on Dec 7 (2 am IST Dec 8).",
+  "voice": {},
+  "music": {
+    "file": "assets/music/track.mp3",
+    "volume_db": -20
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "NASA ki nayi aankh Monday ko khulegi!",
+      "speech": "[excited] NASA की नई आँख Monday को खुलेगी!",
+      "on_screen_text": "NASA KI *NAYI AANKH*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Nancy Grace Roman Space Telescope",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "KSC-20260824-PH-SER01_0004"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Roman telescope ki pehli photos aa rahi hain.",
+      "speech": "[curious] Roman telescope की पहली photos आ रही हैं।",
+      "on_screen_text": "PEHLI *PHOTOS*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Roman Space Telescope spacecraft",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "KSC-20260824-PH-SER02_0001"
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Bharat mein raat ke do baje, aath December.",
+      "speech": "भारत में रात के दो बजे, आठ December।",
+      "on_screen_text": "*8 DEC* 2 AM",
+      "visual": {
+        "backend": "nasa",
+        "query": "Hubble deep field galaxies",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Ek photo mein Hubble se sau guna zyada aasmaan.",
+      "speech": "[excited] एक photo में Hubble से सौ गुना ज़्यादा आसमान।",
+      "on_screen_text": "*100X* ASMAAN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Hubble Space Telescope",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e002151"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Matlab Hubble darwaaze ka hole, Roman poori balcony!",
+      "speech": "[laughs] मतलब Hubble दरवाज़े का hole, Roman पूरी balcony!",
+      "on_screen_text": "POORI *BALCONY*",
+      "visual": {
+        "backend": "stock",
+        "query": "balcony view city skyline",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Scientists ko umeed hai dark energy ka raaz khulega.",
+      "speech": "[curious] Scientists को उम्मीद है dark energy का राज़ खुलेगा।",
+      "on_screen_text": "DARK *ENERGY*",
+      "visual": {
+        "backend": "nasa",
+        "query": "galaxy cluster gravitational lensing",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Saath mein hazaaron naye planets bhi dhoondhega.",
+      "speech": "[shocked] साथ में हज़ारों नए planets भी ढूँढेगा।",
+      "on_screen_text": "*HAZAARON* PLANETS",
+      "visual": {
+        "backend": "nasa",
+        "query": "exoplanet artist concept",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Livestream dekhne ke liye jagna padega, chai ready rakho.",
+      "speech": "[laughs] Livestream देखने के लिए जगना पड़ेगा, chai ready रखो।",
+      "on_screen_text": "*CHAI* READY?",
+      "visual": {
+        "backend": "stock",
+        "query": "chai tea pouring night",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Ya phir subah uthkar photos dekh lo, aaram se.",
+      "speech": "[sarcastic] या फिर सुबह उठकर photos देख लो, आराम से।",
+      "on_screen_text": "SUBAH *AARAM* SE",
+      "visual": {
+        "backend": "stock",
+        "query": "man sleeping bed alarm clock",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Pehli photo mein kya dikhega? Galaxy ya planet?",
+      "speech": "पहली photo में क्या दिखेगा? Galaxy या planet?",
+      "on_screen_text": "*GALAXY* YA PLANET?",
+      "visual": {
+        "backend": "nasa",
+        "query": "galaxy nebula deep space",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "NASA Ki Nayi Aankh Monday Ko Khulegi! 🔭 #Shorts",
+    "instagram_caption": "NASA ki nayi aankh Monday ko khulegi! 🔭\n\nRoman telescope ki pehli photos 7 December ko aayengi (Bharat mein 8 December, raat 2 baje).\n\nPehli photo mein kya dikhega? Galaxy ya planet? 👇",
+    "description": "NASA's Nancy Grace Roman Space Telescope reveals its first images on 7 December 2026, 3:30 pm US Eastern (about 2 am IST on 8 December), via livestream from the AGU meeting.",
+    "pinned_comment": "Pehli photo: GALAXY 🌌 ya PLANET 🪐? 👇",
+    "hashtags": [
+      "#romantelescope",
+      "#hubble",
+      "#nasa",
+      "#space",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

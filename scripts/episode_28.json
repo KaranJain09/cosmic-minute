@@ -1,0 +1,215 @@
+{
+  "episode_number": 28,
+  "series_title": "Cosmic Minute",
+  "title": "Gaia Ne Banaya 2 Arab Taaron Ka Map",
+  "slug": "gaia-two-billion-star-map",
+  "topic": "News: ESA's Gaia released its biggest Milky Way catalogue on Dec 2, 2026: positions, motions, distances and properties of nearly 2 billion stars in 3D; the rest of the data is due by 2030; Milky Way has 100+ billion stars.",
+  "angle": "news",
+  "sources": [
+    "https://www.cbsnews.com/news/gaia-space-telescope-esa-image/",
+    "https://www.manilatimes.net/2026/12/02/world/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope/2481864"
+  ],
+  "hook": "Do arab taaron ka 3D map ban gaya!",
+  "title_card": "2 ARAB TAARE",
+  "cliffhanger_question": "Tumhara favourite taara kaunsa hai? Ek naam batao.",
+  "summary": "News: ESA's Gaia mapped nearly 2 billion stars in 3D, still a small part of the Milky Way.",
+  "voice": {},
+  "music": {
+    "file": "assets/music/track.mp3",
+    "volume_db": -20
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Do arab taaron ka 3D map ban gaya!",
+      "speech": "[excited] दो अरब तारों का 3D map बन गया!",
+      "on_screen_text": "*2 ARAB* TAARE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Milky Way galaxy stars",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "PIA03654"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "ESA ke Gaia telescope ne yeh kar dikhaya.",
+      "speech": "[curious] ESA के Gaia telescope ने ये कर दिखाया।",
+      "on_screen_text": "GAIA *TELESCOPE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Gaia spacecraft ESA",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "slide_up"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e001677"
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Har taare ki jagah, speed aur doori naapi gayi.",
+      "speech": "हर तारे की जगह, speed और दूरी नापी गई।",
+      "on_screen_text": "JAGAH *SPEED* DOORI",
+      "visual": {
+        "backend": "nasa",
+        "query": "star field dense Milky Way",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Socho, do arab bacchon ki attendance ek saath lena!",
+      "speech": "[laughs] सोचो, दो अरब बच्चों की attendance एक साथ लेना!",
+      "on_screen_text": "*ATTENDANCE* PLEASE",
+      "visual": {
+        "backend": "stock",
+        "query": "classroom students raising hands",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Gaia ne wahi kiya, bina chhutti liye.",
+      "speech": "[sarcastic] Gaia ने वही किया, बिना छुट्टी लिए।",
+      "on_screen_text": "BINA *CHHUTTI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "star cluster Hubble",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Par Milky Way mein sau arab se zyada taare hain.",
+      "speech": "[curious] पर Milky Way में सौ अरब से ज़्यादा तारे हैं।",
+      "on_screen_text": "*100+ ARAB* TAARE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Milky Way galactic center",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "PIA03653"
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Matlab abhi sirf ek chhota hissa dekha hai.",
+      "speech": "[shocked] मतलब अभी सिर्फ़ एक छोटा हिस्सा देखा है।",
+      "on_screen_text": "SIRF *CHHOTA* HISSA",
+      "visual": {
+        "backend": "nasa",
+        "query": "spiral galaxy",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Baaki ka map do hazaar tees tak aayega.",
+      "speech": "बाकी का map दो हज़ार तीस तक आएगा।",
+      "on_screen_text": "*2030* TAK WAIT",
+      "visual": {
+        "backend": "stock",
+        "query": "calendar pages flipping",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Yeh data duniya ke scientists ke liye khula hai.",
+      "speech": "ये data दुनिया के scientists के लिए खुला है।",
+      "on_screen_text": "DATA *KHULA* HAI",
+      "visual": {
+        "backend": "stock",
+        "query": "scientists working computer data",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Tumhara favourite taara kaunsa hai? Ek naam batao.",
+      "speech": "तुम्हारा favourite तारा कौनसा है? एक नाम बताओ।",
+      "on_screen_text": "FAVOURITE *TAARA*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "globular cluster stars Hubble",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e001017"
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "2 Arab Taaron Ka 3D Map Ban Gaya! 🌌 #Shorts",
+    "instagram_caption": "Do arab taaron ka 3D map ban gaya! 🌌\n\nESA ke Gaia telescope ne taaron ki jagah, speed aur doori naapi. Phir bhi Milky Way ka sirf ek chhota hissa hai.\n\nTumhara favourite taara kaunsa hai? 👇",
+    "description": "ESA's Gaia released a new Milky Way map on 2 December 2026 covering nearly 2 billion stars in 3D. The Milky Way has over 100 billion stars, so more data is coming by 2030.",
+    "pinned_comment": "Tumhara favourite taara: SOORAJ ☀️ ya koi aur ✨? 👇",
+    "hashtags": [
+      "#gaia",
+      "#milkyway",
+      "#esa",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

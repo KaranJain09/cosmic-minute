@@ -433,10 +433,12 @@
       "cliffhanger_question": "Taare ya rishtedaar, jhagda kaun zyada karta hai?",
       "summary": "News: Webb's dust map of Cassiopeia A suggests the star's layers merged shortly before it exploded.",
       "script_file": "scripts/episode_30.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_030_webb-cassiopeia-a-shell-merger.mp4",
+      "status": "rendered",
       "angle": "news",
-      "created_at": "2026-12-04T22:48:19.210302+00:00"
+      "created_at": "2026-12-04T22:48:19.210302+00:00",
+      "duration_sec": 31.0,
+      "voice_engine": "edge"
     },
     {
       "episode_number": 31,
@@ -446,10 +448,12 @@
       "cliffhanger_question": "Is ride ka review do: paisa vasool ya nahi?",
       "summary": "Evergreen: Earth spin (~1,500 km/h in India), orbit (~30 km/s) and galaxy motion carry us fast without feeling it.",
       "script_file": "scripts/episode_31.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_031_earth-spin-orbit-speed.mp4",
+      "status": "rendered",
       "angle": "evergreen",
-      "created_at": "2026-12-04T22:48:19.210597+00:00"
+      "created_at": "2026-12-04T22:48:19.210597+00:00",
+      "duration_sec": 30.73,
+      "voice_engine": "edge"
     }
   ]
 }

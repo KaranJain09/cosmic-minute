@@ -1,0 +1,208 @@
+{
+  "episode_number": 31,
+  "series_title": "Cosmic Minute",
+  "title": "Tum Abhi Jet Se Tez Ghoom Rahe Ho",
+  "slug": "earth-spin-orbit-speed",
+  "topic": "Evergreen: you are moving very fast without feeling it: Earth's spin gives roughly 1,500 km/h at India's latitudes (about 1,670 km/h at the equator), Earth orbits the Sun at about 30 km/s, and the Sun orbits the Milky Way at roughly 200+ km/s; no sensation because speed is constant and everything moves together.",
+  "angle": "evergreen",
+  "sources": [],
+  "hook": "Tum abhi jet se tez ghoom rahe ho!",
+  "title_card": "JET SE TEZ",
+  "cliffhanger_question": "Is ride ka review do: paisa vasool ya nahi?",
+  "summary": "Evergreen: Earth spin (~1,500 km/h in India), orbit (~30 km/s) and galaxy motion carry us fast without feeling it.",
+  "voice": {},
+  "music": {
+    "file": "assets/music/track.mp3",
+    "volume_db": -20
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Tum abhi jet se tez ghoom rahe ho!",
+      "speech": "[excited] तुम अभी jet से तेज़ घूम रहे हो!",
+      "on_screen_text": "JET SE *TEZ*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth rotating from space",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e002130"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Bharat mein speed lagbhag pandrah sau kilometer per ghanta.",
+      "speech": "[curious] भारत में speed लगभग पंद्रह सौ kilometer per घंटा।",
+      "on_screen_text": "*1,500* KM/H",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth night lights India",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Phir bhi chai ka cup kabhi nahi girta!",
+      "speech": "[laughs] फिर भी चाय का cup कभी नहीं गिरता!",
+      "on_screen_text": "CHAI *NAHI GIRI*",
+      "visual": {
+        "backend": "stock",
+        "query": "chai tea cup pouring",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Kyunki sab kuch, hawa bhi, saath mein ghoom raha hai.",
+      "speech": "[curious] क्योंकि सब कुछ, हवा भी, साथ में घूम रहा है।",
+      "on_screen_text": "SAB *SAATH* MEIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth atmosphere limb astronaut photo",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Dharti Sooraj ke ird-gird teesh kilometer har second bhaagti hai.",
+      "speech": "[excited] धरती सूरज के इर्द-गिर्द तीस kilometer हर second भागती है।",
+      "on_screen_text": "*30* KM/SECOND",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth Sun orbit",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Bullet train toh iske saamne cycle hai, bhai!",
+      "speech": "[laughs] Bullet train तो इसके सामने cycle है, भाई!",
+      "on_screen_text": "BULLET TRAIN = *CYCLE*",
+      "visual": {
+        "backend": "stock",
+        "query": "bullet train high speed",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur galaxy mein Sooraj bhi lagbhag do sau kilometer har second.",
+      "speech": "[shocked] और galaxy में सूरज भी लगभग दो सौ kilometer हर second।",
+      "on_screen_text": "*200* KM/SECOND",
+      "visual": {
+        "backend": "nasa",
+        "query": "Milky Way spiral galaxy",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Hum sab free ki mela-ride par baithe hain.",
+      "speech": "[laughs] हम सब free की मेला-ride पर बैठे हैं।",
+      "on_screen_text": "FREE *MELA-RIDE*",
+      "visual": {
+        "backend": "stock",
+        "query": "amusement park ride spinning",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Aur kisi ko chakkar bhi nahi aata, kamaal hai!",
+      "speech": "[sarcastic] और किसी को चक्कर भी नहीं आता, कमाल है!",
+      "on_screen_text": "*KAMAAL* HAI",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk Earth",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Is ride ka review do: paisa vasool ya nahi?",
+      "speech": "[curious] इस ride का review दो: पैसा वसूल या नहीं?",
+      "on_screen_text": "PAISA *VASOOL*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from space blue marble",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Tum Abhi Jet Se Tez Ghoom Rahe Ho! 🌍 #Shorts",
+    "instagram_caption": "Tum abhi jet se tez ghoom rahe ho! 🌍\n\nBharat mein Dharti ki spin lagbhag 1,500 km/h hai, aur phir bhi chai nahi girti.\n\nIs ride ka review do: paisa vasool ya nahi? 👇",
+    "description": "Earth spins at roughly 1,500 km/h at India's latitudes, orbits the Sun at about 30 km/s, and the Sun travels around the Milky Way at about 200 km/s. You feel none of it because everything moves together at a steady speed.",
+    "pinned_comment": "Is ride ka review: PAISA VASOOL 💸 ya NAHI 🙅? 👇",
+    "hashtags": [
+      "#earth",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#science",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "episode_number": 30,
+  "series_title": "Cosmic Minute",
+  "title": "Taare Ne Fatne Se Pehle Layers Mix Kiye",
+  "slug": "webb-cassiopeia-a-shell-merger",
+  "topic": "News: NASA's Webb telescope mapped dust clumps in the Cassiopeia A supernova remnant (~11,000 light-years away); dust types suggest the dying star's inner layers merged shortly before it exploded (Chandra X-ray study says hours before). Published in The Astrophysical Journal Letters, NASA release late Nov 2026.",
+  "angle": "news",
+  "sources": [
+    "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+    "https://www.purdue.edu/newsroom/2026/Q4/new-space-telescope-data-decodes-death-throes-of-stars",
+    "https://arxiv.org/pdf/2507.07563"
+  ],
+  "hook": "Taare ne fatne se pehle layers mix kiye!",
+  "title_card": "TAARE KA JHAGDA",
+  "cliffhanger_question": "Taare ya rishtedaar, jhagda kaun zyada karta hai?",
+  "summary": "News: Webb's dust map of Cassiopeia A suggests the star's layers merged shortly before it exploded.",
+  "voice": {},
+  "music": {
+    "file": "assets/music/track.mp3",
+    "volume_db": -20
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "narration": "Taare ne fatne se pehle layers mix kiye!",
+      "speech": "[excited] तारे ने फटने से पहले layers mix किए!",
+      "on_screen_text": "TAARE KA *JHAGDA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Cassiopeia A supernova remnant",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e002183"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Pyaaz ki layers hoti hain, taare ki bhi.",
+      "speech": "[curious] प्याज़ की layers होती हैं, तारे की भी।",
+      "on_screen_text": "TAARA = *PYAAZ*",
+      "visual": {
+        "backend": "stock",
+        "query": "onion peeling layers",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Webb telescope ne Cassiopeia A ke dust ka map banaya.",
+      "speech": "Webb telescope ने Cassiopeia A के dust का map बनाया।",
+      "on_screen_text": "DUST *MAP*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Cassiopeia A",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Yeh taara gyarah hazaar light-years door phata tha.",
+      "speech": "[excited] ये तारा ग्यारह हज़ार light-years दूर फटा था।",
+      "on_screen_text": "*11,000* LIGHT-YEARS",
+      "visual": {
+        "backend": "nasa",
+        "query": "supernova remnant nebula",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Dust batata hai, andar ki layers aapas mein mil gayi thi.",
+      "speech": "[shocked] Dust बताता है, अंदर की layers आपस में मिल गई थी।",
+      "on_screen_text": "LAYERS *MIL GAYI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Cassiopeia A Spitzer infrared",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        },
+        "nasa_id": "PIA01903"
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Woh bhi dhamaake se bas kuch ghante pehle, scientists sochte hain.",
+      "speech": "[whispers] वो भी धमाके से बस कुछ घंटे पहले, scientists सोचते हैं।",
+      "on_screen_text": "KUCH *GHANTE* PEHLE",
+      "visual": {
+        "backend": "nasa",
+        "query": "star explosion supernova artist",
+        "fit": "cover",
+        "camera": "pan_up",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Jaise shaadi se pehle rishtedaaron ka bhayankar jhagda!",
+      "speech": "[laughs] जैसे शादी से पहले रिश्तेदारों का भयंकर झगड़ा!",
+      "on_screen_text": "*SHAADI* KA JHAGDA",
+      "visual": {
+        "backend": "stock",
+        "query": "indian wedding family argument",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Har dust ke tukde mein andar ka raaz chhupa hai.",
+      "speech": "[curious] हर dust के टुकड़े में अंदर का राज़ छुपा है।",
+      "on_screen_text": "*RAAZ* DUST MEIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Crab nebula supernova remnant",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "words"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Taare ki maut ke baad bhi dust sab bata deta hai.",
+      "speech": "[sarcastic] तारे की मौत के बाद भी dust सब बता देता है।",
+      "on_screen_text": "DUST *GAWAAH* HAI",
+      "visual": {
+        "backend": "nasa",
+        "query": "supernova remnant Chandra",
+        "fit": "cover",
+        "camera": "pan_right",
+        "style": {
+          "motion": "slide_up"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "question",
+      "narration": "Taare ya rishtedaar, jhagda kaun zyada karta hai?",
+      "speech": "तारे या रिश्तेदार, झगड़ा कौन ज़्यादा करता है?",
+      "on_screen_text": "*TAARE* YA *RISHTEDAAR*?",
+      "visual": {
+        "backend": "stock",
+        "query": "family dinner arguing funny",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Taare Ne Fatne Se Pehle Layers Mix Kiye! 🌌 #Shorts",
+    "instagram_caption": "Taare ne fatne se pehle layers mix kiye! 🌌\n\nNASA ke Webb telescope ne Cassiopeia A ke dust ka map banaya. Scientists sochte hain andar ki layers dhamaake se kuch hi pehle mil gayi thi.\n\nTaare ya rishtedaar, jhagda kaun zyada karta hai? 👇",
+    "description": "NASA's James Webb Space Telescope mapped dust in the supernova remnant Cassiopeia A (about 11,000 light-years away). The dust types suggest the star's inner layers merged shortly before it exploded.",
+    "pinned_comment": "Jhagda kaun zyada karta hai: TAARE 🌟 ya RISHTEDAAR 😂? 👇",
+    "hashtags": [
+      "#webb",
+      "#cassiopeiaa",
+      "#supernova",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#universe",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi"
+    ]
+  }
+}

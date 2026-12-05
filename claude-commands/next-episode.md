@@ -57,6 +57,29 @@ hai? Pehle oxygen ki EMI dekh lo", "Neutron star ka ek chammach = poore Mumbai k
 - on_screen_text and title_card: short Roman Hinglish or English in capitals ("PAHAAD JITNA BHAARI", "SABSE CRAZY PART").
 - Upload text in Hinglish (Roman letters), hashtags in English plus 2 Hindi-audience tags (#hindi #spacefactshindi).
 
+**Hook workshop (do this before writing anything else).** Write 5 different hook lines for the topic, then score
+each 1-5 on: curiosity gap (viewer NEEDS the answer), specificity (a number, a name, a real thing), stakes or
+"you" relevance, desi relatability, and scroll-stop shock. Use the highest total. Store all 5 with scores in
+`"hook_options": [{"line": "...", "score": 21}, ...]` so the choice is visible. Strong patterns:
+- secret/forbidden: "Earth ka ek secret chaand hai!"   - breaking + shock: "China ne asteroid ki mitti chura li!"
+- you-in-danger / you-benefit: "Tumhare upar abhi ek rocket gira tha!"   - absurd number: "Ek chammach = ek pahaad"
+- roast/opinion: "Sooraj ekdum overrated hai, bhai."   - countdown: "Sirf 8 din, phir aasmaan mein aag!"
+Bad: generic questions ("Kya aap jaante hain..."), slow setups, anything that needs context.
+- `hook_tag` (2-4 words, shown as a red sticker on the hook): an open loop that promises a payoff, e.g.
+  "LAST FACT PAGAL HAI", "END MEIN TWIST", "3RD WALA SCARY". The promise must really be paid off in the reel.
+
+**Trends and slang (make it feel like this week's internet, not a textbook).** Every night, search the web for
+what is trending in India right now: viral Instagram/YouTube reel audios and dialogues, meme formats, Gen Z slang
+going viral (e.g. "rizz", "aura farming", "delulu", "situationship", "red flag", "main character", "NPC", "cooked",
+"it's giving", "no cap", "ate" - check which are hot this week; drop ones that feel old), TV/Bollywood/cricket
+moments people are memeing, festivals and big events. Then:
+- Use 1-2 trend references per reel, only where they fit the space fact naturally (e.g. "Earth ki rizz dekho,
+  Chaand ka tukda bhi peeche peeche ghoom raha hai"). Never force a trend that does not fit; skip it instead.
+- Use a trend as a phrase, joke or format idea only: never copy anyone's audio, video or exact long dialogue.
+- Do not mock real private people. Public TV moments are fine to reference lightly, never insultingly.
+- Record what you used: `"trends": [{"ref": "Anupamaa says rizz / aura farming", "source": "https://...",
+  "used_in_scene": 4}]`. If nothing trending fits, use `"trends": []` and lean on evergreen desi humour.
+
 **The first 2 seconds (most important):**
 - Scene 1 = `role: "hook"`, max 8 words (Hinglish: 6-7, Hindi speech is slower), spoken in under 2.5 s. Lead with the single most shocking, specific claim.
   Patterns that work: a surprising number ("A day on Venus lasts longer than its year."), a threat or stake for the

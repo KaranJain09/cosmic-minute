@@ -144,11 +144,7 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
                         break
                     if frame.mode != "RGB" or frame.size != (W, H):
                         frame = frame.convert("RGB").resize((W, H))
-                    if idx > 0 and i < 5:  # quick punch-in on every cut
-                        k = 1.0 + 0.06 * (1 - i / 5) ** 2
-                        cw, chh = W / k, H / k
-                        frame = frame.resize((W, H), Image.BILINEAR,
-                                             box=((W - cw) / 2, (H - chh) / 2, (W + cw) / 2, (H + chh) / 2))
+                    frame = _energy(frame, idx, i, ctx.n_frames, FPS, backend_name)
                     overlay.draw(frame, i)
                     caps.draw(frame, (frame_no + 0.5) / FPS)
                     enc.stdin.write(frame.tobytes())
@@ -176,6 +172,37 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
     except Exception as e:
         history.upsert(hist, ep, script_rel, status="failed", error=str(e)[:300])
         raise
+
+
+def _zoom(frame: Image.Image, k: float, cx: float = 0.5, cy: float = 0.5) -> Image.Image:
+    if k <= 1.0005:
+        return frame
+    W, H = frame.size
+    cw, ch = W / k, H / k
+    x0 = min(max(0.0, W * cx - cw / 2), W - cw)
+    y0 = min(max(0.0, H * cy - ch / 2), H - ch)
+    return frame.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+
+
+def _energy(frame: Image.Image, idx: int, i: int, n: int, fps: int, backend: str) -> Image.Image:
+    """Editing energy on the background (before text): hook push-in + glitch, punch on cuts, mid-scene jump cut."""
+    t = i / fps
+    if idx == 0:
+        # hook: fast push-in over the first 1.2 s, then keeps creeping in
+        k = 1.0 + 0.16 * (1 - (1 - min(t / 1.2, 1)) ** 3) + 0.03 * max(0.0, t - 1.2)
+        frame = _zoom(frame, k)
+        if 0 < i < 7:  # RGB-split glitch right after frame 1 (frame 1 stays clean for the thumbnail)
+            shift = int(26 * (1 - i / 7))
+            r, g, b = frame.split()
+            r = r.transform(r.size, Image.AFFINE, (1, 0, shift, 0, 1, 0))
+            b = b.transform(b.size, Image.AFFINE, (1, 0, -shift, 0, 1, 0))
+            frame = Image.merge("RGB", (r, g, b))
+        return frame
+    if i < 5:  # quick punch-in on every cut
+        return _zoom(frame, 1.0 + 0.07 * (1 - i / 5) ** 2)
+    if backend != "anim" and n / fps >= 2.4 and i >= n // 2:  # jump cut: hard 12% punch-in halfway through
+        return _zoom(frame, 1.12, 0.5, 0.45)
+    return frame
 
 
 def _voice_scenes(ep: dict, cfg: dict, engine: str, cache: Path) -> list[tuple[Path, list, set]]:

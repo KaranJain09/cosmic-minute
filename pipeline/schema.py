@@ -145,6 +145,12 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
     if len(up.get("youtube_title", "")) > 100:
         errors.append("upload.youtube_title over 100 chars")
 
+    if not ep.get("hook_options"):
+        warns.append("no hook_options: write 5 hooks, score them, keep the best (see playbook)")
+    if "trends" not in ep:
+        warns.append("no 'trends' list: record the trend/slang used and its source, or [] if none fit")
+    if ep.get("hook_tag") and len(str(ep["hook_tag"]).split()) > 5:
+        warns.append("hook_tag should be 2-4 words")
     angle = ep.get("angle")
     if angle not in ANGLES:
         warns.append(f"angle should be one of {sorted(ANGLES)}")

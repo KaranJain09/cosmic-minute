@@ -49,6 +49,9 @@ class SceneOverlay:
         self.card = None
         if self.role == "hook" and ep.get("title_card"):
             self.card = title_card(ep["title_card"], self.fd, int(ctx.w * 0.9), self.accent)
+        self.tag = None  # open-loop sticker on the hook, e.g. "LAST FACT PAGAL HAI"
+        if self.role == "hook" and ep.get("hook_tag"):
+            self.tag = pill(str(ep["hook_tag"]).upper(), self.fu, 40, (229, 57, 53, 245), (255, 255, 255, 255))
         self.cta = self.follow = None
         if self.role == "cta":
             nxt = int(ep["episode_number"]) + 1
@@ -136,6 +139,11 @@ class SceneOverlay:
                 x += 16 * math.sin(t * 95) * (1 - (t - 0.3) / 0.45)
                 y += 6 * math.cos(t * 70)
             paste_center(frame, scaled(img, s), x, y, alpha=a)
+
+        if self.tag is not None and t > 0.7:
+            wob = 1 + 0.05 * math.sin(t * 9)
+            paste_center(frame, scaled(self.tag, wob * ease_out_back((t - 0.7) / 0.3)), W / 2, ctx.h * 0.205,
+                         alpha=clamp((t - 0.7) / 0.1))
 
         if self.cta is not None:
             pulse = 1 + 0.045 * math.sin(t * 6.5)

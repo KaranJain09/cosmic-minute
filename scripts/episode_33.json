@@ -1,0 +1,261 @@
+{
+  "episode_number": 33,
+  "series_title": "Cosmic Minute",
+  "title": "China Ne Secret Chaand Ki Mitti Utha Li!",
+  "slug": "china-secret-chaand-kamooalewa-mitti",
+  "topic": "News (Dec 5, 2026): China's Tianwen-2 collected its first samples from Kamo'oalewa, Earth's quasi-moon (about 40-100 m). Scientists think it may be a chip of the Moon blasted out when the Giordano Bruno crater formed millions of years ago; samples head to Earth in 2027.",
+  "angle": "news",
+  "sources": [
+    "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+    "https://www.china-in-space.com/p/tianwen-2-grabs-first-samples-from",
+    "https://www.space.com/quasi-moon-kamooalewa-giant-lunar-impact",
+    "https://lpl.arizona.edu/news/spotlight/near-earth-asteroid-was-blasted-crater-moon-study-finds"
+  ],
+  "trends": [
+    {
+      "ref": "Anupamaa's viral Gen Z line 'Tumhe lagta hai you have the rizz' (Dec 4-5, 2026)",
+      "source": "https://www.india.com/entertainment/tv/rupali-ganguly-gen-z-slang-rizz-aura-farming-in-anupamaa-goes-viral-netizens-call-it-cringe-watch-video-check-reactions-8550705/",
+      "used_in_scene": 5
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Earth ka ek secret chaand hai!",
+      "score": 16
+    },
+    {
+      "line": "China ne Chaand ka khoya tukda pakad liya!",
+      "score": 17,
+      "note": "claims the Moon origin as fact"
+    },
+    {
+      "line": "China ne Earth ke secret chaand ko chhoo liya!",
+      "score": 18
+    },
+    {
+      "line": "Earth ki rizz dekho, ek chaand peecha kar raha hai",
+      "score": 17
+    },
+    {
+      "line": "China ne secret chaand ki mitti utha li!",
+      "score": 19
+    }
+  ],
+  "hook": "China ne secret chaand ki mitti utha li!",
+  "title_card": "SECRET CHAAND",
+  "hook_tag": "LAST FACT PAGAL HAI",
+  "cliffhanger_question": "Agar yeh Chaand ka tukda nikla, toh naam kya rakhein?",
+  "summary": "News comedy reel: Tianwen-2 grabbed the first samples from Kamo'oalewa, Earth's clingy quasi-moon (football-field size). Scientists think it may be a Moon chip from the Giordano Bruno crater impact; samples land on Earth in 2027. Trend: Anupamaa 'rizz' line.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "sfx": "boom",
+      "narration": "China ne secret chaand ki mitti utha li!",
+      "speech": "[excited] China ने secret चाँद की मिट्टी उठा ली!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Earth and Moon",
+        "nasa_id": "art001m1013321410_1",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Haan bhai, Earth ka ek secret mini-chaand hai.",
+      "speech": "हाँ भाई, Earth का एक secret mini-चाँद है।",
+      "on_screen_text": "SECRET *MINI-CHAAND*",
+      "visual": {
+        "backend": "nasa",
+        "query": "DSCOVR EPIC Moon crossing Earth",
+        "nasa_id": "from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o",
+        "fit": "contain",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 3,
+      "role": "reveal",
+      "delivery": "normal",
+      "narration": "Naam hai Kamo'oalewa, sirf football field jitna.",
+      "speech": "नाम है Kamo'oalewa, सिर्फ football field जितना।",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "compare",
+          "a": {
+            "label": "KAMO'OALEWA",
+            "size": 1,
+            "look": "moon"
+          },
+          "b": {
+            "label": "CHAAND",
+            "size": 50000,
+            "look": "moon",
+            "color": "#B0BEC5"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "twist",
+      "delivery": "shock",
+      "sfx": "scratch",
+      "narration": "Ghoomta Sooraj ke around hai, par Earth ko chhodta nahi!",
+      "speech": "[sarcastic] घूमता सूरज के around है, पर Earth को छोड़ता नहीं!",
+      "on_screen_text": "CLINGY *ASTEROID*",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Earth views from the ISS",
+        "nasa_id": "NHQ_2020_1221_Earth Views",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "sfx": "pop",
+      "narration": "Tumhe lagta hai you have the rizz? Earth ki rizz dekho!",
+      "speech": "[laughs] तुम्हें लगता है you have the rizz? Earth की rizz देखो!",
+      "on_screen_text": "EARTH KI *RIZZ*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Blue Marble Earth",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "curious",
+      "narration": "Scientists ko lagta hai, yeh Chaand ka hi tukda hai.",
+      "speech": "Scientists को लगता है, ये चाँद का ही टुकड़ा है।",
+      "on_screen_text": "CHAAND KA *TUKDA*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Moon near side Lunar Reconnaissance Orbiter",
+        "nasa_id": "GSFC_20171208_Archive_e001861",
+        "fit": "contain",
+        "camera": "zoom_out"
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Lakhon saal pehle, ek bada asteroid Chaand se takraya.",
+      "speech": "लाखों साल पहले, एक बड़ा asteroid चाँद से टकराया।",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 22,
+          "suffix": " KM",
+          "label": "KA GADDHA BANA"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "sfx": "boom",
+      "narration": "Dhamaake mein yeh tukda {{bhenchod}} seedha space mein gaya!",
+      "speech": "[shocked] धमाके में ये टुकड़ा {{भेनचोद}} सीधा space में गया!",
+      "on_screen_text": "SEEDHA *SPACE* MEIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Giordano Bruno crater",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "pop"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Matlab, Chaand ka ek piece chupke se humare saath tha!",
+      "speech": "[whispers] मतलब, चाँद का एक piece चुपके से हमारे साथ था!",
+      "on_screen_text": "CHUPKE SE *SAATH*",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Moon flyover",
+        "fit": "cover",
+        "video_start": 40,
+        "nasa_id": "GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "excited",
+      "sfx": "riser",
+      "narration": "Aur yeh mitti do hazaar sattaais mein Earth aayegi!",
+      "speech": "और ये मिट्टी दो हज़ार सत्ताईस में Earth आएगी!",
+      "on_screen_text": "*2027* MEIN DELIVERY",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "sample return capsule landing",
+        "fit": "cover",
+        "style": {
+          "motion": "pop"
+        },
+        "nasa_id": "jsc2023m000177_OSIRIS-REx_Sample _Return_Capsule_Lands_in_Houston_230925"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "sfx": "ding",
+      "narration": "Agar yeh Chaand ka tukda nikla, toh naam kya rakhein?",
+      "speech": "[curious] अगर ये चाँद का टुकड़ा निकला, तो नाम क्या रखें?",
+      "on_screen_text": "NAAM *SUGGEST* KARO",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Earth and Moon",
+        "nasa_id": "FD13",
+        "fit": "contain"
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "China Ne Earth Ke Secret Chaand Ki Mitti Utha Li! 🌙 #Shorts",
+    "instagram_caption": "China ne secret chaand ki mitti utha li! 🌙\n\nEarth ka ek clingy mini-chaand hai, Kamo'oalewa. Scientists ko lagta hai yeh asal mein Chaand ka hi tukda hai 🤯 Earth ki rizz toh dekho 😂\n\nAgar sach mein Chaand ka tukda nikla, naam kya rakhein? 👇",
+    "description": "5 December 2026: China ke Tianwen-2 ne Kamo'oalewa se pehle samples uthaaye. Kamo'oalewa Earth ka quasi-moon hai (lagbhag 40-100 meter), jo Sooraj ke chakkar lagate hue Earth ke paas hi rehta hai. Scientists ka maanna hai ki yeh shayad Chaand ka tukda hai, jo Giordano Bruno crater bante waqt uda tha. Samples 2027 mein Earth pahunchenge. Sources: SpaceNews, Space.com, University of Arizona.",
+    "pinned_comment": "Agar yeh Chaand ka tukda nikla, toh iska naam kya rakhein? Best naam ko pin karenge 👇",
+    "hashtags": [
+      "#tianwen2",
+      "#kamooalewa",
+      "#moon",
+      "#chaand",
+      "#spacenews",
+      "#space",
+      "#hindi",
+      "#spacefactshindi",
+      "#rizz",
+      "#shorts"
+    ]
+  }
+}

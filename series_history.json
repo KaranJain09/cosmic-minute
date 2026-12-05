@@ -469,6 +469,19 @@
       "created_at": "2026-12-05T13:02:45+00:00",
       "duration_sec": 36.7,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 33,
+      "title": "China Ne Secret Chaand Ki Mitti Utha Li!",
+      "topic": "News (Dec 5, 2026): China's Tianwen-2 collected its first samples from Kamo'oalewa, Earth's quasi-moon (about 40-100 m). Scientists think it may be a chip of the Moon blasted out when the Giordano Bruno crater formed millions of years ago; samples head to Earth in 2027.",
+      "hook": "China ne secret chaand ki mitti utha li!",
+      "cliffhanger_question": "Agar yeh Chaand ka tukda nikla, toh naam kya rakhein?",
+      "summary": "News comedy reel: Tianwen-2 grabbed the first samples from Kamo'oalewa, Earth's clingy quasi-moon (football-field size). Scientists think it may be a Moon chip from the Giordano Bruno crater impact; samples land on Earth in 2027. Trend: Anupamaa 'rizz' line.",
+      "angle": "news",
+      "script_file": "scripts/episode_33.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-05T13:24:20+00:00"
     }
   ]
 }

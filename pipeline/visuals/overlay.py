@@ -7,6 +7,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from ..config import hex_rgb
 from .base import SceneCtx
+from .cartoon import sticker_spec
 from .common import (clamp, ease_out_back, ease_out_cubic, font, number_tokens, paste_center, pill,
                      render_rich, scaled)
 
@@ -57,6 +58,13 @@ class SceneOverlay:
             nxt = int(ep["episode_number"]) + 1
             self.cta = pill(cfg["overlay"]["cta_text"], self.fu, 44, self.accent + (255,), (10, 10, 16, 255))
             self.follow = pill(cfg["overlay"]["follow_text"].format(next=nxt), self.fu, 36, (255, 255, 255, 235), (10, 10, 16, 255))
+        self.sticker = None  # funny reaction sticker (laughing emoji, skull, side-eye...) that pops in mid-scene
+        st = sticker_spec(ctx.scene)
+        if st:
+            from .cartoon import sticker_image
+
+            self.st = st
+            self.sticker = sticker_image(st["kind"], st.get("text"), self.fu)
         self.num = number_tokens(self.text) if self.motion == "count" else None
         # darken a soft band behind the headline when the background is a real photo/video
         backend = (ctx.scene.get("visual") or {}).get("backend") or cfg["visuals"]["default_backend"]
@@ -144,6 +152,13 @@ class SceneOverlay:
             wob = 1 + 0.05 * math.sin(t * 9)
             paste_center(frame, scaled(self.tag, wob * ease_out_back((t - 0.7) / 0.3)), W / 2, ctx.h * 0.205,
                          alpha=clamp((t - 0.7) / 0.1))
+
+        if self.sticker is not None:
+            t0 = self.st["at"] * dur
+            if t >= t0:
+                k = ease_out_back((t - t0) / 0.3)
+                img = scaled(self.sticker, k).rotate(-9 + 5 * math.sin(t * 7), resample=Image.BICUBIC, expand=True)
+                paste_center(frame, img, W * self.st["x"], ctx.h * self.st["y"])
 
         if self.cta is not None:
             pulse = 1 + 0.045 * math.sin(t * 6.5)

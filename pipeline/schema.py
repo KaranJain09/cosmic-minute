@@ -4,8 +4,8 @@ from __future__ import annotations
 import re
 
 ROLES = {"hook", "build", "reveal", "twist", "cta"}
-BACKENDS = {"kinetic", "kenburns", "stock", "nasa", "anim"}
-CAMERAS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up"}
+BACKENDS = {"kinetic", "kenburns", "stock", "nasa", "anim", "cartoon"}
+CAMERAS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "still"}
 FITS = {"auto", "cover", "contain"}
 MOTIONS = {"pop", "zoom_in", "zoom_out", "shake", "slide_up", "words", "count", "pan_left", "pan_right", "pan_up"}
 DECOR = {"auto", "none", "planet", "ring_planet", "sun", "black_hole", "moon"}
@@ -15,7 +15,7 @@ REQUIRED = [
 ]
 ANGLES = {"news", "event", "evergreen"}
 DELIVERIES = {"normal", "excited", "curious", "shock", "serious", "question"}
-SFX = {"none", "boom", "pop", "ding", "riser", "scratch"}
+SFX = {"none", "boom", "pop", "ding", "riser", "scratch", "boing", "whistle", "whistle_up"}
 ANIMS = {"compare", "counter", "bars"}
 # openers that only make sense to someone who saw a previous reel, or that waste the first second
 WEAK_OPENERS = ("yes", "no", "maybe", "so ", "so,", "today", "hey", "hi ", "welcome", "in this video",
@@ -88,6 +88,38 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
                 errors.append(f"{tag}: compare anim needs 'a' and 'b'")
             elif an["type"] == "bars" and not an.get("items"):
                 errors.append(f"{tag}: bars anim needs 'items'")
+        if (s.get("visual") or {}).get("backend") == "cartoon":
+            from .visuals.cartoon import CARTOON_TYPES, MOODS, WHO
+
+            cs = (s.get("visual") or {}).get("cartoon")
+            if not isinstance(cs, dict) or cs.get("type") not in CARTOON_TYPES:
+                errors.append(f"{tag}: cartoon backend needs visual.cartoon with type in {sorted(CARTOON_TYPES)}")
+            else:
+                chars = list(cs.get("cast") or []) + [cs[k] for k in ("a", "b", "debris") if isinstance(cs.get(k), dict)]
+                if cs["type"] == "reaction":
+                    chars.append(cs)
+                for c in chars:
+                    if c.get("who") and c["who"] not in WHO:
+                        errors.append(f"{tag}: cartoon who '{c['who']}' not in {sorted(WHO)}")
+                    for m in (c.get("mood"), c.get("then")):
+                        if m and m not in MOODS:
+                            errors.append(f"{tag}: cartoon mood '{m}' not in {sorted(MOODS)}")
+                    if c.get("say") and word_count(c["say"]) > 5:
+                        warns.append(f"{tag}: bubble '{c['say']}' over 5 words; keep it a punchline")
+                if s.get("on_screen_text"):
+                    warns.append(f"{tag}: cartoon scenes look best with on_screen_text null (bubbles/words collide)")
+        if s.get("sticker"):
+            from .visuals.cartoon import STICKER_KINDS
+
+            st = s["sticker"] if isinstance(s["sticker"], dict) else {"kind": s["sticker"]}
+            if st.get("kind", "laugh") not in STICKER_KINDS:
+                errors.append(f"{tag}: sticker kind '{st.get('kind')}' not in {sorted(STICKER_KINDS)}")
+        fc = (s.get("visual") or {}).get("face")
+        if fc:
+            from .visuals.cartoon import MOODS
+
+            if fc.get("mood", "shock") not in MOODS:
+                errors.append(f"{tag}: face mood '{fc.get('mood')}' not in {sorted(MOODS)}")
         if s.get("delivery") and s["delivery"] not in DELIVERIES:
             errors.append(f"{tag}: delivery '{s['delivery']}' not in {sorted(DELIVERIES)}")
         sp = (s.get("speech") or "").strip()

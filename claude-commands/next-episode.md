@@ -116,7 +116,7 @@ starts with the hook line, then 1-2 short lines, then the question. `pinned_comm
 options. 8-12 hashtags: 3 topic-specific (e.g. #geminids), 3 trending-wide (#space #nasa #astronomy), rest niche.
 
 **Visuals: it must never look like a slideshow.** Mix these in every reel (9-15 scenes):
-- **NASA video (at least 3 scenes)**: `{"backend": "nasa", "media": "video", "query": "Sun solar flare SDO"}`
+- **NASA video (at least 2 scenes)**: `{"backend": "nasa", "media": "video", "query": "Sun solar flare SDO"}`
   plays a real moving NASA clip, cropped vertical. Good queries: "solar flare", "Earth views from ISS", "rocket
   launch", "Moon flyover", "Mars rover descent", "galaxy zoom", "aurora from space", "Jupiter Juno flyby".
   `preview_visuals.py` shows video candidates too: for the chosen one (column [0]) it shows the EXACT frame the
@@ -131,13 +131,33 @@ options. 8-12 hashtags: 3 topic-specific (e.g. #geminids), 3 trending-wide (#spa
   - `{"type": "counter", "value": 1300000, "label": "EARTHS ANDAR"}` racing number, Indian grouping (13,00,000).
   - `{"type": "bars", "title": "SPEED (KM/H)", "unit": "km/h", "items": [{"label": "BIKE", "value": 100}, ...]}`
     up to 4 bars racing; put the shocking winner last.
+- **Cartoon comedy (at least 3 scenes, the shareable part)**: `{"backend": "cartoon", "cartoon": {...}}` with
+  on_screen_text null. Space objects become cartoon characters with faces, acting out the joke in the narration.
+  Characters (`who`): earth, moon, sun, mars, asteroid, saturn, black_hole, alien, astronaut, comet, emoji.
+  Moods: happy, laugh, shock, angry, love, smug, sad, cool, scared, dizzy (`"then"` = mood after half-way).
+  - `{"type": "talk", "cast": [{"who": "earth", "mood": "cool", "say": "Main hoon hi aisi"},
+    {"who": "asteroid", "mood": "love", "say": "Haaye!"}]}`: 1-2 characters with speech bubbles; mouths move with the voice.
+  - `{"type": "chase", "a": {"who": "asteroid", "mood": "love", "say": "Jaanu ruko na!"}, "b": {"who": "earth",
+    "mood": "scared", "say": "Peecha chhod!"}}`: A chases B (clingy orbits, things following, escaping).
+  - `{"type": "boom", "a": {...}, "b": {"who": "moon", "then": "dizzy"}, "text": "DHISHOOM!", "debris": {"who":
+    "asteroid", "mood": "shock", "say": "Byeee!"}}`: crash with comic burst, shake, chunk flying off (impacts).
+  - `{"type": "reaction", "who": "sun", "mood": "laugh", "text": "BRUH"}`: one big face reacting (or `"say"`).
+  Bubble lines are the punchline the narrator does NOT say (1-4 words, desi, cheeky): the narration states the
+  fact, the characters roast it. Think of it like a meme cartoon your friend would forward.
+- **Googly face on a real photo (1 scene)**: add `"face": {"mood": "shock", "x": 0.5, "y": 0.55, "size": 0.22}`
+  and `"camera": "still"` to a NASA photo of one round object (Moon, Sun, planet, `fit: contain`); the face
+  talks with the voice. Check in the preview frames that the face sits on the object; adjust x/y/size.
+- **Reaction stickers (2-3 per reel)**: scene field `"sticker": {"kind": "laugh", "text": "Amazon se slow"}`
+  pops a die-cut sticker mid-scene with a pop sound. Kinds: the moods above (emoji faces), skull, fire, eyes.
+  Text 1-3 words, Gen Z/desi ("BRUH", "SUS", "KYA?!", "ROAST HO GAYA"). Optional "at" (0-1 of the scene), "x", "y".
+  Put them on punchlines, not on cartoon scenes.
 - **NASA photo**: `{"backend": "nasa", "query": ...}` for specific objects (`"fit": "contain"` for whole planets).
 - **Stock video**: `{"backend": "stock", "query": "mumbai traffic jam"}` (Pixabay/Pexels, free licence) for desi
   comedy cutaways when a key is configured; otherwise it falls back to an animated background, so keep it to 1-2.
 - Never use movie clips, Bollywood scenes, celebrity footage, memes made by others or any non-free footage.
 
 **Sound effects**: optional scene `"sfx"`: `boom` (big reveal), `scratch` (record scratch: "ruko zara..." moments,
-punchline setups), `pop` (quick joke beat), `ding` (answer/quiz), `riser` (builds into the next scene), `none`.
+punchline setups), `pop` (quick joke beat), `ding` (answer/quiz), `riser` (builds into the next scene), `boing` (silly cartoon spring), `whistle` / `whistle_up` (slide whistle), `none`. Cartoon scenes and stickers add their own effects automatically.
 Default: hook=boom, twist=scratch, cta=ding. Use 2-4 effects per reel, on the jokes and reveals.
 Fast camera moves (zoom_in on the hook).
 

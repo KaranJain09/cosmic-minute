@@ -128,13 +128,24 @@ def sfx_sound(kind: str, sr: int, seed: int) -> np.ndarray:
     elif kind == "scratch":  # record-scratch style "wait, what?"
         t = np.arange(int(0.35 * sr)) / sr
         sig = _smooth(rng.standard_normal(len(t)), 3) * np.abs(np.sin(2 * np.pi * 9 * t)) * np.exp(-t * 4)
+    elif kind == "boing":  # cartoon spring
+        t = np.arange(int(0.55 * sr)) / sr
+        f = 170 + 140 * np.exp(-t * 5) + 35 * np.sin(2 * np.pi * 16 * t) * np.exp(-t * 3)
+        sig = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 5.5)
+    elif kind in ("whistle", "whistle_up"):  # slide whistle (down = flying away, up = zoom off)
+        t = np.arange(int(0.6 * sr)) / sr
+        x = t / t[-1]
+        f = (1700 - 1300 * x) if kind == "whistle" else (500 + 1300 * x)
+        f = f * (1 + 0.02 * np.sin(2 * np.pi * 7 * t))
+        sig = (np.sin(2 * np.pi * np.cumsum(f) / sr) + 0.15 * _smooth(rng.standard_normal(len(t)), 6)) * np.minimum(1, (1 - x) * 4) * np.minimum(1, x * 30)
     else:
         return np.zeros(1, dtype=np.float32)
     return (sig / (np.max(np.abs(sig)) + 1e-9)).astype(np.float32)
 
 
 AUTO_SFX = {"hook": "boom", "twist": "scratch", "cta": "ding"}
-SFX_DB = {"boom": -6, "pop": -12, "ding": -12, "riser": -14, "scratch": -10}
+SFX_DB = {"boom": -6, "pop": -12, "ding": -12, "riser": -14, "scratch": -10, "boing": -12, "whistle": -15,
+          "whistle_up": -15}
 
 
 def pick_music(acfg: dict, ep: dict) -> Path | None:
@@ -221,6 +232,18 @@ def mix(vo: np.ndarray, sr: int, cut_samples: list[int], acfg: dict, ep: dict, o
             a = max(0, at - (len(sig) if kind == "riser" else 0))
             b = min(n, a + len(sig))
             sfx[a:b] += sig[: b - a] * lvl
+
+        # cartoon moments inside scenes: sticker pops, crash booms, boings, slide whistles
+        from .visuals.cartoon import scene_events
+
+        ends = list(cut_samples) + [n]
+        for k, (sc, at, end) in enumerate(zip(ep.get("scenes", []), starts, ends)):
+            for sec, kind in scene_events(sc, (end - at) / sr):
+                sig = sfx_sound(kind, sr, int(ep["episode_number"]) * 100 + 50 + k)
+                lvl = db(vo_level) * db(SFX_DB.get(kind, -12) + acfg.get("sfx_db", 0))
+                a = min(n - 1, at + int(sec * sr))
+                b = min(n, a + len(sig))
+                sfx[a:b] += sig[: b - a] * lvl
 
     out = vo.astype(np.float64) + bed + sfx
     peak = np.max(np.abs(out)) + 1e-9

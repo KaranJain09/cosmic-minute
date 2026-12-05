@@ -35,6 +35,7 @@ Uploading_Videos/                 # project root (Windows: C:\Users\Karan\Upload
 │   │   ├── common.py             # fonts, *highlight* text, space backgrounds, decor sprites, easing
 │   │   ├── overlay.py            # badge, hook title card, on-screen text motion, CTA pills (all backends)
 │   │   ├── nasa.py               # DEFAULT: real NASA Image Library photos (no key), cached in build/cache/nasa
+│   │   ├── cartoon.py            # cartoon space characters with faces (talk/chase/boom/reaction), stickers
 │   │   ├── kinetic.py            # drifting nebula/starfield + planet/moon/sun/black-hole decor (fallback)
 │   │   ├── kenburns.py           # cinematic still: cover/contain, grade, vignette, zoom/pan camera
 │   │   └── stock.py              # OPTIONAL: Pexels/Pixabay clip fetch (needs free API key)
@@ -223,7 +224,7 @@ The hook scene shows `title_card` as a tilted yellow card plus a white flash on 
   topical. Facts must be accurate; flag uncertain or speculative claims as such in narration ("scientists think…").
 - **Tone: comedy + real facts** (changed 2026-11-27): backchodi, roasts, desi comparisons, cheeky adult humour (never
   explicit). Strong gaali only as `{{word}}` (voice says it, beep covers it, caption shows `#@$%!`), max 2 per reel,
-  never in the hook. Visuals mix NASA + Pexels stock (free licence) + animations; never movie/Bollywood/meme footage.
+  never in the hook. Visuals mix NASA + Pexels stock (free licence) + animations + code-drawn cartoon characters (`cartoon` backend, googly `face` on photos, reaction `sticker`s); never movie/Bollywood/meme footage.
 - **Voice engine: ElevenLabs `eleven_v3`** (user bought Starter, 30k credits/month; key is the GitHub secret
   `ELEVENLABS_API_KEY`). Emotion tags like `[laughs]` go in `speech`. If ElevenLabs fails, `tts.fallback` (edge Swara)
   voices the reel automatically.

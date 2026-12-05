@@ -18,6 +18,7 @@ class SceneCtx:
     h: int
     cfg: dict
     work: Path
+    words: list | None = None  # the scene's word timings (scene-relative seconds), for lip flaps
 
     @property
     def seed(self) -> int:

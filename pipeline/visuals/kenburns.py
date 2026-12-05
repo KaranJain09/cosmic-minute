@@ -66,7 +66,7 @@ def build_canvas(src: Image.Image, w: int, h: int, fit: str) -> Image.Image:
     return canvas
 
 
-IMAGE_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up"}
+IMAGE_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "still"}
 
 
 def image_motion(ctx: SceneCtx) -> str | None:
@@ -87,6 +87,8 @@ def still_frames(ctx: SceneCtx, path: Path, fit: str = "auto", motion: str | Non
             zf = 1.16 - 0.15 * p
         elif motion in ("pan_left", "pan_right", "pan_up"):
             zf = 1.10
+        elif motion == "still":  # no camera move (use with visual.face so the face stays on the object)
+            zf = 1.04
         else:
             zf = 1.01 + 0.15 * p
         cw, ch = min(ctx.w * MARGIN / zf, CW), min(ctx.h * MARGIN / zf, CH)

@@ -21,6 +21,7 @@ from .tts import get_tts
 from .tts.base import relabel
 from .speech import apply_bleeps, caption_text, drop_tag_words, spoken_text
 from .visuals import SceneCtx, get_visual
+from .visuals.cartoon import photo_face, talk_level
 from .visuals.overlay import SceneOverlay
 
 
@@ -135,7 +136,9 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
         try:
             for idx, s in enumerate(ep["scenes"]):
                 backend_name = (s.get("visual") or {}).get("backend") or cfg["visuals"]["default_backend"]
-                ctx = SceneCtx(ep=ep, scene=s, index=idx, n_frames=n_frames[idx], fps=FPS, w=W, h=H, cfg=cfg, work=work)
+                ctx = SceneCtx(ep=ep, scene=s, index=idx, n_frames=n_frames[idx], fps=FPS, w=W, h=H, cfg=cfg, work=work,
+                               words=words_per_scene[idx])
+                face = (s.get("visual") or {}).get("face")
                 overlay = SceneOverlay(ctx)
                 ts = time.time()
                 count = 0
@@ -144,6 +147,9 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
                         break
                     if frame.mode != "RGB" or frame.size != (W, H):
                         frame = frame.convert("RGB").resize((W, H))
+                    if face:  # googly cartoon face on the photo, lips move with the voice
+                        frame = frame.copy()
+                        photo_face(frame, face, i / FPS, talk_level(ctx.words, i / FPS))
                     frame = _energy(frame, idx, i, ctx.n_frames, FPS, backend_name)
                     overlay.draw(frame, i)
                     caps.draw(frame, (frame_no + 0.5) / FPS)

@@ -20,6 +20,10 @@ def get_visual(name: str) -> VisualBackend:
         from .anim import AnimBackend
 
         return AnimBackend()
+    if name == "cartoon":
+        from .cartoon import CartoonBackend
+
+        return CartoonBackend()
     if name == "stock":
         from .stock import StockBackend
 

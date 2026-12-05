@@ -77,6 +77,11 @@
         "nasa_id": "art001m1013321410_1",
         "fit": "contain",
         "video_start": 5
+      },
+      "sticker": {
+        "kind": "shock",
+        "text": "KYA?!",
+        "y": 0.53
       }
     },
     {
@@ -111,13 +116,22 @@
       "sfx": "scratch",
       "narration": "Ghoomta Sooraj ke around hai, par Earth ko chhodta nahi!",
       "speech": "[sarcastic] घूमता सूरज के around है, पर Earth को छोड़ता नहीं!",
-      "on_screen_text": "CLINGY *ASTEROID*",
+      "on_screen_text": null,
       "visual": {
-        "backend": "nasa",
-        "media": "video",
-        "query": "Earth views from the ISS",
-        "nasa_id": "NHQ_2020_1221_Earth Views",
-        "fit": "cover"
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "asteroid",
+            "mood": "love",
+            "say": "Jaanu ruko na!"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "scared",
+            "say": "Peecha chhod!"
+          }
+        }
       }
     },
     {
@@ -127,14 +141,23 @@
       "sfx": "pop",
       "narration": "Tumhe lagta hai you have the rizz? Earth ki rizz dekho!",
       "speech": "[laughs] तुम्हें लगता है you have the rizz? Earth की rizz देखो!",
-      "on_screen_text": "EARTH KI *RIZZ*",
+      "on_screen_text": null,
       "visual": {
-        "backend": "nasa",
-        "query": "Blue Marble Earth",
-        "fit": "contain",
-        "camera": "zoom_in",
-        "style": {
-          "motion": "shake"
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "cool",
+              "say": "Main hoon hi aisi"
+            },
+            {
+              "who": "asteroid",
+              "mood": "love",
+              "say": "Haaye!"
+            }
+          ]
         }
       }
     },
@@ -150,7 +173,13 @@
         "query": "Moon near side Lunar Reconnaissance Orbiter",
         "nasa_id": "GSFC_20171208_Archive_e001861",
         "fit": "contain",
-        "camera": "zoom_out"
+        "camera": "still",
+        "face": {
+          "mood": "shock",
+          "x": 0.5,
+          "y": 0.575,
+          "size": 0.24
+        }
       }
     },
     {
@@ -174,17 +203,29 @@
       "id": 8,
       "role": "twist",
       "delivery": "shock",
-      "sfx": "boom",
+      "sfx": "none",
       "narration": "Dhamaake mein yeh tukda {{bhenchod}} seedha space mein gaya!",
       "speech": "[shocked] धमाके में ये टुकड़ा {{भेनचोद}} सीधा space में गया!",
-      "on_screen_text": "SEEDHA *SPACE* MEIN",
+      "on_screen_text": null,
       "visual": {
-        "backend": "nasa",
-        "query": "Giordano Bruno crater",
-        "fit": "cover",
-        "camera": "zoom_in",
-        "style": {
-          "motion": "pop"
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "boom",
+          "a": {
+            "who": "asteroid",
+            "mood": "angry"
+          },
+          "b": {
+            "who": "moon",
+            "mood": "happy",
+            "then": "dizzy"
+          },
+          "text": "DHISHOOM!",
+          "debris": {
+            "who": "asteroid",
+            "mood": "shock",
+            "say": "Byeee!"
+          }
         }
       }
     },
@@ -202,6 +243,10 @@
         "nasa_id": "GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
         "fit": "cover",
         "video_start": 15
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "SUS"
       }
     },
     {
@@ -221,6 +266,12 @@
         "style": {
           "motion": "pop"
         }
+      },
+      "sticker": {
+        "kind": "laugh",
+        "text": "Amazon se slow",
+        "x": 0.68,
+        "y": 0.5
       }
     },
     {

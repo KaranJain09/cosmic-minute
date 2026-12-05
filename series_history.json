@@ -494,9 +494,11 @@
       "summary": "Event/news comedy reel: BepiColombo reached Mercury orbit on Nov 21 after 8 years; the Japanese Mio and European MPO orbiters separate the night of Dec 9-10; Mercury runs ~430 C by day, ~-180 C by night; science starts April 2027.",
       "angle": "event",
       "script_file": "scripts/episode_34.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-05T22:48:10+00:00"
+      "output_file": "upload videos/ep_034_bepicolombo-mercury-mio-judaai.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-05T22:48:10+00:00",
+      "duration_sec": 39.17,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 35,
@@ -507,9 +509,11 @@
       "summary": "Evergreen comedy reel: spaghettification. Tidal forces stretch you feet-first near a small black hole; scientists think a supermassive one lets you cross the horizon unharmed; outsiders see you slow and fade; what is inside is unknown.",
       "angle": "evergreen",
       "script_file": "scripts/episode_35.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-05T22:48:10+00:00"
+      "output_file": "upload videos/ep_035_black-hole-spaghettification-noodles.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-05T22:48:10+00:00",
+      "duration_sec": 41.47,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

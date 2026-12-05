@@ -1,0 +1,239 @@
+{
+ "episode_number": 35,
+ "series_title": "cosmic_lifeee",
+ "title": "Black Hole Mein Gire Toh Noodles Ban Jaoge",
+ "slug": "black-hole-spaghettification-noodles",
+ "topic": "Evergreen: spaghettification. Falling feet-first, gravity pulls your feet harder than your head (tidal forces), stretching you. Near a small stellar black hole this happens before the horizon; scientists think near a supermassive one you could cross the horizon before being torn apart. Outside observers see you slow and fade.",
+ "angle": "evergreen",
+ "sources": [],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Black hole mein gire, toh noodles ban jaoge!",
+   "score": 19
+  },
+  {
+   "line": "Black hole tumhe Maggi bana dega!",
+   "score": 18
+  },
+  {
+   "line": "Black hole mein tum lambe ho jaoge!",
+   "score": 16
+  },
+  {
+   "line": "Black hole mein girne ka sabse ganda tareeka!",
+   "score": 15
+  },
+  {
+   "line": "Pehle pair khinchenge, phir tum!",
+   "score": 17
+  }
+ ],
+ "hook": "Black hole mein gire, toh noodles ban jaoge!",
+ "title_card": "NOODLES BAN JAOGE",
+ "hook_tag": "END MEIN TWIST",
+ "cliffhanger_question": "Black hole mein jaoge? Haan ya naa?",
+ "summary": "Evergreen comedy reel: spaghettification. Tidal forces stretch you feet-first near a small black hole; scientists think a supermassive one lets you cross the horizon unharmed; outsiders see you slow and fade; what is inside is unknown.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Black hole mein gire, toh noodles ban jaoge!",
+   "speech": "[excited] Black hole में गिरे, तो noodles बन जाओगे!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole grabs starry snack",
+    "nasa_id": "PIA01884",
+    "fit": "cover"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Pehle pair girenge, wahan gravity zyada kheenchti hai.",
+   "speech": "[curious] पहले पैर गिरेंगे, वहाँ gravity ज़्यादा खींचती है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole waking",
+    "nasa_id": "GSFC_20171208_Archive_e000698",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Sir pe kam, pairon pe zyada. Tum lambe khinchte ho!",
+   "speech": "सिर पे कम, पैरों पे ज़्यादा। तुम लंबे खिंचते हो!",
+   "on_screen_text": "SIR PE *KAM*, PAIR PE *ZYADA*",
+   "visual": {
+    "backend": "nasa",
+    "query": "astronaut spacewalk",
+    "fit": "cover",
+    "camera": "pan_up"
+   }
+  },
+  {
+   "id": 4,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Scientists ise bolte hain spaghettification. Sach mein asli naam hai!",
+   "speech": "[laughs] Scientists इसे बोलते हैं spaghettification। सच में असली नाम है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "black_hole",
+       "mood": "smug",
+       "say": "Noodles banaun?"
+      },
+      {
+       "who": "astronaut",
+       "mood": "scared",
+       "say": "Maggi nahi banna!"
+      }
+     ]
+    }
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Chhote black hole mein yeh andar jaane se pehle hota hai.",
+   "speech": "छोटे black hole में ये अंदर जाने से पहले होता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole jets galaxy",
+    "nasa_id": "GSFC_20171208_Archive_e000719",
+    "fit": "cover",
+    "camera": "zoom_out"
+   }
+  },
+  {
+   "id": 6,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Par bade black hole mein, tum bina khinche andar chale jaoge!",
+   "speech": "[shocked] पर बड़े black hole में, तुम बिना खिंचे अंदर चले जाओगे!",
+   "on_screen_text": "BADE MEIN *ALAG* KAHANI",
+   "visual": {
+    "backend": "nasa",
+    "query": "supermassive black hole galaxy center",
+    "nasa_id": "GSFC_20171208_Archive_e000984",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "scratch",
+   "sticker": {
+    "kind": "eyes",
+    "text": "WAIT WHAT"
+   }
+  },
+  {
+   "id": 7,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Hamari galaxy ke beech chaalis lakh Sooraj jitna black hole.",
+   "speech": "हमारी galaxy के बीच चालीस लाख सूरज जितना black hole।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 4000000,
+     "label": "SOORAJ JITNA WAZAN"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Bahar walon ko tum dheere hote dikhoge, phir andhere mein gayab.",
+   "speech": "बाहर वालों को तुम धीरे होते दिखोगे, फिर अंधेरे में गायब।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way galactic center Chandra",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Dost log bolenge, bhai gaya, ab wapas nahi aayega.",
+   "speech": "[laughs] दोस्त लोग बोलेंगे, भाई गया, अब वापस नहीं आएगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "reaction",
+     "who": "earth",
+     "mood": "sad",
+     "text": "RIP BHAI"
+    }
+   }
+  },
+  {
+   "id": 10,
+   "role": "reveal",
+   "delivery": "serious",
+   "narration": "Aur andar kya hai? Sach mein, koi nahi jaanta.",
+   "speech": "[whispers] और अंदर क्या है? सच में, कोई नहीं जानता।",
+   "on_screen_text": "ANDAR *KYA* HAI?",
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole event horizon",
+    "fit": "cover",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Tum jaoge andar? Haan ya naa?",
+   "speech": "[curious] तुम जाओगे अंदर? हाँ या ना?",
+   "on_screen_text": "HAAN YA *NAA*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole accretion disk visualization",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Black Hole Mein Gire Toh Noodles Kyun Ban Jaoge? 🕳️",
+  "instagram_caption": "Black hole mein gire, toh noodles ban jaoge! 🍜\n\nPehle pair khinchte hain, phir tum lambe ho jaate ho. Par bade black hole mein twist hai 🤯\n\nJaoge andar? Haan ya naa, comment karo 👇\nSend karo us dost ko jo kehta hai 'main toh try karunga' 😂",
+  "description": "Black hole ke paas gravity itni badalti hai ki pairon pe zyada aur sir pe kam khinchaav hota hai, ise spaghettification kehte hain. Chhote black hole mein yeh andar jaane se pehle hota hai; scientists ka maanna hai ki bade black hole mein tum pehle andar chale jaoge. Andar kya hai, koi nahi jaanta.\nSources: NASA, ESA.",
+  "pinned_comment": "Black hole mein jaoge? A) Haan, noodles banunga B) Bilkul nahi C) Pehle Sharma ji ke bete ko bhejo. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#blackhole",
+   "#spaghettification",
+   "#nasa",
+   "#space",
+   "#universe",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

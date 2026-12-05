@@ -484,6 +484,32 @@
       "created_at": "2026-12-05T13:24:20+00:00",
       "duration_sec": 38.77,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 34,
+      "title": "Mercury Pe Pahunch Gaya Ek Spacecraft! 🔥",
+      "topic": "Event/news: ESA-JAXA BepiColombo entered orbit around Mercury on Nov 21, 2026 after an 8-year trip (launched 2018); the Japanese orbiter Mio separates from ESA's MPO during the night of Dec 9-10, 2026; science operations start April 2027. Mercury: ~430 C day, ~-180 C night, only ~1.4x the Moon's width.",
+      "hook": "Nau December ko spacecraft ka breakup hoga!",
+      "cliffhanger_question": "Mercury pe rehna pade: garmi ya thand?",
+      "summary": "Event/news comedy reel: BepiColombo reached Mercury orbit on Nov 21 after 8 years; the Japanese Mio and European MPO orbiters separate the night of Dec 9-10; Mercury runs ~430 C by day, ~-180 C by night; science starts April 2027.",
+      "angle": "event",
+      "script_file": "scripts/episode_34.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-05T22:48:10+00:00"
+    },
+    {
+      "episode_number": 35,
+      "title": "Black Hole Mein Gire Toh Noodles Ban Jaoge",
+      "topic": "Evergreen: spaghettification. Falling feet-first, gravity pulls your feet harder than your head (tidal forces), stretching you. Near a small stellar black hole this happens before the horizon; scientists think near a supermassive one you could cross the horizon before being torn apart. Outside observers see you slow and fade.",
+      "hook": "Black hole mein gire, toh noodles ban jaoge!",
+      "cliffhanger_question": "Black hole mein jaoge? Haan ya naa?",
+      "summary": "Evergreen comedy reel: spaghettification. Tidal forces stretch you feet-first near a small black hole; scientists think a supermassive one lets you cross the horizon unharmed; outsiders see you slow and fade; what is inside is unknown.",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_35.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-05T22:48:10+00:00"
     }
   ]
 }

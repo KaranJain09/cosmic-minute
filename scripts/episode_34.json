@@ -1,0 +1,284 @@
+{
+ "episode_number": 34,
+ "series_title": "cosmic_lifeee",
+ "title": "Mercury Pe Pahunch Gaya Ek Spacecraft! 🔥",
+ "slug": "bepicolombo-mercury-mio-judaai",
+ "topic": "Event/news: ESA-JAXA BepiColombo entered orbit around Mercury on Nov 21, 2026 after an 8-year trip (launched 2018); the Japanese orbiter Mio separates from ESA's MPO during the night of Dec 9-10, 2026; science operations start April 2027. Mercury: ~430 C day, ~-180 C night, only ~1.4x the Moon's width.",
+ "angle": "event",
+ "sources": [
+  "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+  "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate",
+  "https://www.space.com/space-exploration/missions/a-new-mission-starting-today-8-years-after-launch-bepicolombo-begins-mercury-arrival"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Sooraj ke paas pahunch gaya ek spacecraft!",
+   "score": 18
+  },
+  {
+   "line": "Aath saal baad, Mercury pe pahunche!",
+   "score": 15
+  },
+  {
+   "line": "Mercury pe din mein 430 degree!",
+   "score": 16
+  },
+  {
+   "line": "Nau December ko do spacecraft ka breakup!",
+   "score": 19
+  },
+  {
+   "line": "Sooraj ke sabse paas, ek jaasoos!",
+   "score": 16
+  }
+ ],
+ "hook": "Nau December ko spacecraft ka breakup hoga!",
+ "title_card": "SPACE KA BREAKUP",
+ "hook_tag": "END MEIN BREAKUP",
+ "cliffhanger_question": "Mercury pe rehna pade: garmi ya thand?",
+ "summary": "Event/news comedy reel: BepiColombo reached Mercury orbit on Nov 21 after 8 years; the Japanese Mio and European MPO orbiters separate the night of Dec 9-10; Mercury runs ~430 C by day, ~-180 C by night; science starts April 2027.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Nau December ko spacecraft ka breakup hoga!",
+   "speech": "[excited] नौ December को spacecraft का breakup होगा!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mercury planet MESSENGER",
+    "fit": "contain"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "BepiColombo, aath saal udne ke baad, Mercury pahunchi.",
+   "speech": "[curious] BepiColombo, आठ साल उड़ने के बाद, Mercury पहुँची।",
+   "on_screen_text": "*AATH SAAL* KA SAFAR",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mercury planet MESSENGER",
+    "nasa_id": "PIA10197",
+    "fit": "contain",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Sooraj ke paas hai, din mein chaar sau tees degree!",
+   "speech": "सूरज के पास है, दिन में चार सौ तीस degree!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 430,
+     "suffix": " °C",
+     "label": "DIN KI GARMI"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Raat mein minus ek sau assi! Sharma ji ke mood jaisa.",
+   "speech": "[laughs] रात में minus एक सौ अस्सी! शर्मा जी के mood जैसा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "sun",
+       "mood": "smug",
+       "say": "Din mein main hoon!"
+      },
+      {
+       "who": "astronaut",
+       "mood": "scared",
+       "say": "Raat ko jam gaya!"
+      }
+     ]
+    }
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Aur size mein Chaand se sirf thoda bada hai.",
+   "speech": "और size में चाँद से सिर्फ थोड़ा बड़ा है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "compare",
+     "a": {
+      "label": "CHAAND",
+      "size": 1,
+      "look": "moon"
+     },
+     "b": {
+      "label": "MERCURY",
+      "size": 1.4,
+      "look": "planet",
+      "color": "#B0A090"
+     }
+    }
+   }
+  },
+  {
+   "id": 6,
+   "role": "reveal",
+   "delivery": "curious",
+   "narration": "Do spacecraft ek saath aaye, bilkul combo offer jaise!",
+   "speech": "[laughs] दो spacecraft एक साथ आए, बिलकुल combo offer जैसे!",
+   "on_screen_text": "COMBO *OFFER*",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mercury color mosaic MESSENGER",
+    "fit": "contain"
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "COMBO OFFER",
+    "y": 0.5
+   }
+  },
+  {
+   "id": 7,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Par nau-das December ki raat, dono alag honge!",
+   "speech": "[shocked] पर नौ-दस December की रात, दोनों अलग होंगे!",
+   "on_screen_text": "*9-10 DEC* KI RAAT",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mercury surface flyby",
+    "media": "video",
+    "fit": "cover"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Japan ka Mio alag orbit lega, Europe ka apna.",
+   "speech": "जापान का Mio अलग orbit लेगा, Europe का अपना।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "chase",
+     "a": {
+      "who": "alien",
+      "mood": "sad",
+      "say": "Ruko na yaar!"
+     },
+     "b": {
+      "who": "astronaut",
+      "mood": "cool",
+      "say": "Bye bye!"
+     }
+    }
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Scientists ab Mercury ke raaz kholenge.",
+   "speech": "Scientists अब Mercury के राज़ खोलेंगे।",
+   "on_screen_text": "RAAZ *KHULENGE*",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mercury surface craters",
+    "nasa_id": "PIA02410",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 10,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Asli science April do hazaar sattaais mein.",
+   "speech": "[excited] असली science April दो हज़ार सत्ताईस में।",
+   "on_screen_text": "*2027* MEIN SCIENCE",
+   "visual": {
+    "backend": "nasa",
+    "query": "Sun corona SDO ultraviolet",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sticker": {
+    "kind": "fire",
+    "text": "FAAD DIYA"
+   }
+  },
+  {
+   "id": 11,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Tab tak bechara bina AC ke rahega.",
+   "speech": "तब तक बेचारा बिना AC के रहेगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Sun solar flare SDO",
+    "media": "video",
+    "fit": "cover"
+   },
+   "sticker": {
+    "kind": "skull",
+    "text": "BINA AC"
+   }
+  },
+  {
+   "id": 12,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Mercury pe rehna pade, toh garmi ya thand?",
+   "speech": "[curious] Mercury पे रहना पड़े, तो गर्मी या ठंड?",
+   "on_screen_text": "GARMI YA *THAND*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mercury planet MESSENGER",
+    "nasa_id": "PIA10197",
+    "fit": "contain",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "BepiColombo Ka Mercury Pe Breakup Hone Wala Hai? 🔥",
+  "instagram_caption": "Nau December ko spacecraft ka breakup hoga! 💔\n\nBepiColombo aath saal baad Mercury pahuncha, aur ab do orbiter alag hone wale hain. Mercury pe din mein 430 degree aur raat mein minus 180, full toxic mausam 😭\n\nGarmi ya thand? 1 word mein comment karo 👇\nSend karo us dost ko jo hamesha mood swings mein rehta hai 😂",
+  "description": "ESA aur JAXA ka BepiColombo 21 November 2026 ko Mercury ke orbit mein pahuncha, aath saal ke safar ke baad. 9-10 December 2026 ki raat Japan ka Mio orbiter Europe ke MPO se alag hoga. Mercury pe din mein lagbhag 430 degree Celsius aur raat mein lagbhag minus 180 degree hota hai. Science April 2027 mein shuru hogi.\nSources: ESA, DLR, Space.com.",
+  "pinned_comment": "Mercury pe rehna pade toh? A) Din ki garmi B) Raat ki thand C) Main Earth pe hi theek hoon. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#bepicolombo",
+   "#mercury",
+   "#esa",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi",
+   "#jaxa"
+  ]
+ }
+}

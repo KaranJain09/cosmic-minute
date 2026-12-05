@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Cosmic Minute">
+<meta name="apple-mobile-web-app-title" content="cosmic_lifeee">
 <meta name="theme-color" content="#07060f">
-<title>Cosmic Minute</title>
+<title>cosmic_lifeee</title>
 <style>
 :root{--bg:#07060f;--card:#141225;--line:#2b2745;--text:#f5f4fb;--muted:#a7a3bd;--accent:#ffd400;--cyan:#4fc3f7;--ok:#55d68a;--bad:#ff7b7b}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -43,7 +43,7 @@ video{display:block;width:100%;aspect-ratio:9/16;max-height:72vh;background:#000
 </head>
 <body>
 <main>
-  <header><h1>Cosmic <span>Minute</span></h1><button id="refresh" type="button">Refresh</button></header>
+  <header><h1>cosmic<span>_lifeee</span></h1><button id="refresh" type="button">Refresh</button></header>
   <p class="status" id="status" role="status">Loading episodes…</p>
   <div id="list"></div>
 </main>
@@ -59,25 +59,41 @@ const store = {
   get(k) { try { return localStorage.getItem(k) === "1"; } catch { return false; } },
   set(k, v) { try { localStorage.setItem(k, v ? "1" : "0"); } catch {} }
 };
-async function copyText(text) {
-  try { await navigator.clipboard.writeText(text); return true; } catch {}
+// iPhone: after a download the page can lose focus, and then the async clipboard API is refused until reload.
+// So copy synchronously inside the tap first (works without focus), and only then try the async API.
+function legacyCopy(text) {
   const t = document.createElement("textarea");
-  t.value = text; t.readOnly = true; t.style.position = "fixed"; t.style.opacity = "0";
-  document.body.append(t); t.select(); t.setSelectionRange(0, text.length);
+  t.value = text; t.contentEditable = "true"; t.readOnly = false;
+  t.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px;border:0;padding:0";
+  document.body.append(t);
+  const range = document.createRange(); range.selectNodeContents(t);
+  const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+  t.focus({preventScroll: true}); t.setSelectionRange(0, text.length);
   let ok = false; try { ok = document.execCommand("copy"); } catch {}
-  t.remove(); return ok;
+  sel.removeAllRanges(); t.blur(); t.remove(); return ok;
+}
+async function copyText(text) {
+  if (legacyCopy(text)) return true;
+  try { window.focus(); await navigator.clipboard.writeText(text); return true; } catch {}
+  return false;
+}
+function selectText(node) {  // last resort: highlight the text so a long-press copies it
+  const r = document.createRange(); r.selectNodeContents(node);
+  const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
 }
 function field(label, text) {
   const row = el("div", "field"), b = el("button", "copy", "Copy");
   b.type = "button"; b.setAttribute("aria-label", "Copy " + label);
+  const value = el("p", "value", text);
   b.onclick = async () => {
     const ok = await copyText(text);
-    b.textContent = ok ? "Copied" : "Failed"; b.classList.toggle("done", ok);
-    setTimeout(() => { b.textContent = "Copy"; b.classList.remove("done"); }, 1500);
+    if (!ok) selectText(value);
+    b.textContent = ok ? "Copied" : "Hold text"; b.classList.toggle("done", ok);
+    setTimeout(() => { b.textContent = "Copy"; b.classList.remove("done"); }, 1800);
   };
   const head = el("div", "field-head");
   head.append(el("span", "", label), b);
-  row.append(head, el("p", "value", text)); return row;
+  row.append(head, value); return row;
 }
 function group(title, items, text) {
   const g = el("section", "group"); g.append(el("div", "label", title));
@@ -102,6 +118,7 @@ function card(e) {
       a.append(el("div", "notice", "Preview is not available for this episode. The download still works."));
     }
     const d = el("a", "primary", "Download full video"); d.href = e.video_url; d.setAttribute("download", e.file);
+    d.target = "_blank"; d.rel = "noopener";  // download in a new tab so this page and its Copy buttons stay alive
     a.append(d);
   } else {
     const msg = e.state === "archived" ? "Video moved to your laptop archive. The text below is still available."
@@ -128,6 +145,8 @@ async function load() {
   }
 }
 document.getElementById("refresh").onclick = load;
+// coming back from a download (page restored from cache): rebuild so every button is fresh
+window.addEventListener("pageshow", ev => { if (ev.persisted) load(); });
 load();
 </script>
 </body>

@@ -14,13 +14,27 @@ def _tags(ep: dict, cfg: dict) -> list[str]:
     return out
 
 
+def youtube_title(ep: dict, cfg: dict) -> str:
+    """Title + 3 topic hashtags + #Shorts (hashtags in the title are clickable and help Shorts search)."""
+    title = ep["upload"]["youtube_title"].strip()
+    words = title.split()
+    have = [w for w in words if w.startswith("#")]
+    base = " ".join(w for w in words if not w.startswith("#"))
+    extra = [t for t in _tags(ep, cfg) if t.lower() != "#shorts" and t.lower() not in {h.lower() for h in have}]
+    tags = [h for h in have if h.lower() != "#shorts"]
+    for t in extra:
+        if len(tags) >= 3:
+            break
+        if len(" ".join([base] + tags + [t, "#Shorts"])) <= 100:
+            tags.append(t)
+    return " ".join([base] + tags + ["#Shorts"])[:100]
+
+
 def upload_fields(ep: dict, cfg: dict) -> dict:
     """The exact text to paste into each platform (used by the web app)."""
     up = ep["upload"]
     tags = _tags(ep, cfg)
-    yt_title = up["youtube_title"]
-    if "#shorts" not in yt_title.lower():
-        yt_title = (yt_title + " #Shorts")[:100]
+    yt_title = youtube_title(ep, cfg)
     ch = cfg["channel"]
     yt_handle = ch.get("youtube_handle") or ch.get("handle", "")
     ig_handle = ch.get("instagram_handle") or ch.get("handle", "")
@@ -29,12 +43,12 @@ def upload_fields(ep: dict, cfg: dict) -> dict:
     return {
         "youtube_title": yt_title,
         "youtube_description": (
-            f"{up['description']}\n\nFollow {yt_handle} for a new space fact every day. "
+            f"{up['description']}\n\nFollow {yt_handle} for a new space fact every day 🚀 "
             f"Instagram: {ig_handle}\n\n{' '.join(tags[:5])}"
         ),
         "instagram_caption": (
-            f"{up['instagram_caption']}\n\nFollow {ig_handle} for a new space fact every day. "
-            f"YouTube: {yt_handle}\n\n{' '.join(tags[:15])}"
+            f"{up['instagram_caption']}\n\nFollow {ig_handle} , roz ek naya space fact 🚀"
+            f"\n\n{' '.join(tags[:15])}"
         ),
         "pinned_comment": up["pinned_comment"],
         "hashtags": " ".join(tags),
@@ -44,9 +58,7 @@ def upload_fields(ep: dict, cfg: dict) -> dict:
 def write_caption_file(ep: dict, cfg: dict, path: Path, video_name: str, duration: float) -> None:
     up = ep["upload"]
     tags = _tags(ep, cfg)
-    yt_title = up["youtube_title"]
-    if "#shorts" not in yt_title.lower():
-        yt_title = (yt_title + " #Shorts")[:100]
+    yt_title = youtube_title(ep, cfg)
     yt_tags = " ".join(tags[:5])        # YouTube shows first 3 above the title; keep it tight
     ig_tags = " ".join(tags[:15])
     ch = cfg["channel"]
@@ -62,7 +74,7 @@ TITLE:
 DESCRIPTION:
 {up['description']}
 
-Follow {yt_handle} for a new space fact every day. Instagram: {ig_handle}
+Follow {yt_handle} for a new space fact every day 🚀 Instagram: {ig_handle}
 
 {yt_tags}
 
@@ -70,7 +82,7 @@ Follow {yt_handle} for a new space fact every day. Instagram: {ig_handle}
 CAPTION:
 {up['instagram_caption']}
 
-Follow {ig_handle} for a new space fact every day. YouTube: {yt_handle}
+Follow {ig_handle}, roz ek naya space fact 🚀
 
 {ig_tags}
 

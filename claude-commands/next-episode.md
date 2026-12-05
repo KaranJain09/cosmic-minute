@@ -111,9 +111,21 @@ never a copy of the narration. Vary motion and camera every scene.
 **Extra fields:** `"angle": "news" | "event" | "evergreen"`, `"sources": ["https://..."]` (required for news/event).
 `links_to_previous` is not needed. Titles never contain part or episode numbers.
 
-**Upload text:** `youtube_title` = curiosity + keyword, under 70 characters, ends with #Shorts. `instagram_caption`
-starts with the hook line, then 1-2 short lines, then the question. `pinned_comment` = the question with 2 answer
-options. 8-12 hashtags: 3 topic-specific (e.g. #geminids), 3 trending-wide (#space #nasa #astronomy), rest niche.
+**Upload text (reach + comments; the channel is @cosmic_lifeee on both apps):**
+- `youtube_title`: 40-65 characters, Hinglish, built as SEARCH KEYWORD + CURIOSITY GAP, e.g. "Tianwen-2 Ne Earth Ke
+  Secret Chaand Ko Chhoo Liya? 🌙". Put the searchable name (Tianwen-2, Betelgeuse, NASA, ISRO, Geminids) in the
+  first 4 words, one emoji max, a question mark or "!" at the end. Never lie or promise what the reel doesn't show.
+  Don't add hashtags yourself: the pipeline appends 3 topic hashtags + #Shorts (max 100 chars).
+- `instagram_caption` (Instagram shows ~2 lines before "more", so line 1 must stop the scroll):
+  line 1 = the hook in 6-10 words + 1 emoji; blank line; 1-2 short lines that tease the twist plus one joke
+  (don't give away the whole payoff); blank line; a COMMENT prompt with one-word answers
+  ("Comment karo: A ya B? 👇", "1 word mein batao 👇"); then a SHARE prompt aimed at a person
+  ("Send karo us dost ko jo ... 😂"). The pipeline adds the follow line and hashtags.
+- `pinned_comment`: the question as a poll with 2-3 funny options plus your own cheeky answer, so people reply
+  to argue, e.g. "Naam kya rakhein? A) Chhotu Chaand B) Kamo bhai C) Ex ka tukda. Mera vote C 😂 Tumhara?"
+- `description`: line 1 = keyword sentence (what happened, who, when); 2-3 lines of facts; "Sources: ...".
+- `hashtags` 8-12: 3 topic-specific (#tianwen2 #kamooalewa), 3 wide (#space #nasa #astronomy),
+  3 desi/niche (#hindi #spacefactshindi #sciencehindi). Order matters: the first 3 go into the YouTube title.
 
 **Visuals: it must never look like a slideshow.** Mix these in every reel (9-15 scenes):
 - **NASA video (at least 2 scenes)**: `{"backend": "nasa", "media": "video", "query": "Sun solar flare SDO"}`

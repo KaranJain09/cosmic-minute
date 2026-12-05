@@ -45,7 +45,8 @@ class SceneOverlay:
         ep = ctx.ep
         self.badge = None
         if cfg["overlay"].get("badge", True):
-            series = (ep.get("series_title") or cfg["channel"]["series_title"]).upper()
+            ch = cfg["channel"]
+            series = ch.get("instagram_handle") or ch.get("youtube_handle") or ch["series_title"]
             self.badge = pill(series, self.fu, 30, (0, 0, 0, 120), self.accent2 + (255,))
         self.card = None
         if self.role == "hook" and ep.get("title_card"):

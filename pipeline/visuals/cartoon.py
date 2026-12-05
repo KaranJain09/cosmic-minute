@@ -575,9 +575,9 @@ class CartoonBackend(VisualBackend):
                                       "say": spec.get("say")}])[:2]
         n = len(cast)
         if n == 1:
-            pos, r = [(W / 2, H * 0.47)], 285
+            pos, r = [(W / 2, H * 0.44)], 285
         else:
-            pos, r = [(W * 0.27, H * 0.49), (W * 0.73, H * 0.46)], 205
+            pos, r = [(W * 0.27, H * 0.445), (W * 0.73, H * 0.425)], 205
         speakers = [k for k, c in enumerate(cast) if c.get("say")] or [0]
         slot = dur / len(speakers)
         cur = speakers[min(len(speakers) - 1, int(t / max(slot, 0.01)))]
@@ -606,7 +606,7 @@ class CartoonBackend(VisualBackend):
     def _chase(self, ctx, spec, frame, t, p):
         W, H, dur = ctx.w, ctx.h, ctx.duration
         a, b = spec.get("a", {"who": "asteroid", "mood": "love"}), spec.get("b", {"who": "earth", "mood": "scared"})
-        cx, cy, rx, ry = W / 2, H * 0.47, W * 0.30, H * 0.08
+        cx, cy, rx, ry = W / 2, H * 0.43, W * 0.30, H * 0.07
         r = 180
         th_b = -math.pi * 0.15 + t * 2.3
         th_a = th_b - 1.6
@@ -644,7 +644,7 @@ class CartoonBackend(VisualBackend):
         W, H, dur = ctx.w, ctx.h, ctx.duration
         a, b = spec.get("a", {"who": "asteroid", "mood": "angry"}), spec.get("b", {"who": "moon", "mood": "happy"})
         ti = boom_time(dur)
-        bx, by, rb, ra = W / 2, H * 0.49, 255, 120
+        bx, by, rb, ra = W / 2, H * 0.45, 255, 120
         ang = math.radians(-50)
         hx, hy = bx + math.cos(ang) * rb * 0.95, by + math.sin(ang) * rb * 0.95
         shake = 0.0
@@ -701,7 +701,7 @@ class CartoonBackend(VisualBackend):
     def _reaction(self, ctx, spec, frame, t, p):
         W, H, dur = ctx.w, ctx.h, ctx.duration
         c = {"who": spec.get("who", "emoji"), "mood": spec.get("mood", "shock"), "then": spec.get("then")}
-        x, y, r = W / 2, H * 0.47, 300
+        x, y, r = W / 2, H * 0.44, 300
         action_lines(frame, x, y, t, self.accent, 40)
         mood = self._mood(c, t, dur)
         s = ease_out_back(t / 0.3)

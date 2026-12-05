@@ -115,6 +115,32 @@ def video_url(nasa_id: str) -> str:
     raise RuntimeError(f"no mp4 for {nasa_id}")
 
 
+def video_start(url: str, vis: dict, dur: float = 3.0) -> float:
+    """Where a scene's clip starts: visual.video_start, else 30% into the video."""
+    from .video import probe_duration
+
+    if vis.get("video_start") is not None:
+        return float(vis["video_start"])
+    total = probe_duration(url) or 20.0
+    return max(0.0, min(total * 0.3, total - dur - 1.0))
+
+
+def video_still(nasa_id: str, vis: dict) -> Image.Image:
+    """The exact frame a scene will start on (for preview_visuals.py)."""
+    import io
+    import subprocess
+
+    from ..ffmpeg import ffmpeg_exe
+
+    url = video_url(nasa_id)
+    start = video_start(url, vis)
+    r = subprocess.run([ffmpeg_exe(), "-v", "error", "-ss", f"{start + 1.0:.2f}", "-i", url, "-frames:v", "1",
+                        "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True, timeout=120)
+    if r.returncode != 0 or not r.stdout:
+        raise RuntimeError("could not grab frame")
+    return Image.open(io.BytesIO(r.stdout)).convert("RGB")
+
+
 def download(nasa_id: str) -> Path:
     safe = re.sub(r"[^A-Za-z0-9_.-]", "_", nasa_id)
     for ext in (".jpg", ".png"):
@@ -178,16 +204,13 @@ class NasaBackend(VisualBackend):
         yield from still_frames(ctx, path, vis.get("fit", "auto"), image_motion(ctx))
 
     def _video(self, ctx: SceneCtx, vis: dict) -> Iterator[Image.Image]:
-        from .video import cut_clip, probe_duration, video_frames
+        from .video import cut_clip, video_frames
 
         nid = vis.get("nasa_id") or next(iter(search_videos(vis.get("query") or "space", 1)), {}).get("nasa_id")
         if not nid:
             raise RuntimeError("no NASA video found")
         url = video_url(nid)
-        start = vis.get("video_start")
-        if start is None:
-            total = probe_duration(url) or 20.0
-            start = max(0.0, min(total * 0.3, total - ctx.duration - 1.0))
+        start = video_start(url, vis, ctx.duration)
         clip = cut_clip(url, float(start), ctx.duration + 0.6, cache_dir() / "video")
         print(f"  scene {ctx.scene['id']}: NASA video {nid} @ {float(start):.1f}s")
         frames = video_frames(ctx, clip, vis.get("fit", "cover"))

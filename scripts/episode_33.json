@@ -58,9 +58,8 @@
       "on_screen_text": null,
       "visual": {
         "backend": "nasa",
-        "media": "video",
-        "query": "Earth and Moon",
-        "nasa_id": "art001m1013321410_1",
+        "query": "DSCOVR EPIC Moon crossing Earth",
+        "nasa_id": "from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o",
         "fit": "cover"
       }
     },
@@ -73,10 +72,11 @@
       "on_screen_text": "SECRET *MINI-CHAAND*",
       "visual": {
         "backend": "nasa",
-        "query": "DSCOVR EPIC Moon crossing Earth",
-        "nasa_id": "from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o",
+        "media": "video",
+        "query": "Earth and Moon",
+        "nasa_id": "art001m1013321410_1",
         "fit": "contain",
-        "camera": "zoom_in"
+        "video_start": 5
       }
     },
     {
@@ -199,9 +199,9 @@
         "backend": "nasa",
         "media": "video",
         "query": "Moon flyover",
+        "nasa_id": "GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
         "fit": "cover",
-        "video_start": 40,
-        "nasa_id": "GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+        "video_start": 15
       }
     },
     {
@@ -214,13 +214,13 @@
       "on_screen_text": "*2027* MEIN DELIVERY",
       "visual": {
         "backend": "nasa",
-        "media": "video",
-        "query": "sample return capsule landing",
+        "query": "OSIRIS-REx sample return capsule Utah desert",
+        "nasa_id": "NHQ202309240002",
         "fit": "cover",
+        "camera": "zoom_in",
         "style": {
           "motion": "pop"
-        },
-        "nasa_id": "jsc2023m000177_OSIRIS-REx_Sample _Return_Capsule_Lands_in_Houston_230925"
+        }
       }
     },
     {
@@ -233,10 +233,10 @@
       "on_screen_text": "NAAM *SUGGEST* KARO",
       "visual": {
         "backend": "nasa",
-        "media": "video",
-        "query": "Earth and Moon",
-        "nasa_id": "FD13",
-        "fit": "contain"
+        "query": "Moon near side Lunar Reconnaissance Orbiter",
+        "nasa_id": "GSFC_20171208_Archive_e001861",
+        "fit": "contain",
+        "camera": "zoom_in"
       }
     }
   ],

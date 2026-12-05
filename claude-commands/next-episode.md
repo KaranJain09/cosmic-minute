@@ -88,7 +88,8 @@ moments people are memeing, festivals and big events. Then:
 - Never open with Yes/No/Maybe/So/Today/Hey/"Did you know"/"In this video", and never answer a previous reel.
 - `title_card` = 2-4 BIG words that create curiosity (e.g. "IT'S SHRINKING", "3 NIGHTS LEFT"). It is readable
   on frame 1.
-- Scene 1's picture must be the most striking image in the reel.
+- Scene 1's picture must be the most striking image in the reel, bright and readable on frame 1 (never a dark or
+  mostly black frame). A dramatic still photo with the automatic push-in beats a dull video clip.
 
 **Seconds 2-5:** scene 2 explains why it matters to the viewer and opens a loop ("and scientists can't explain why",
 "but the scary part is the last one"). Pay that loop off near the end.
@@ -118,7 +119,9 @@ options. 8-12 hashtags: 3 topic-specific (e.g. #geminids), 3 trending-wide (#spa
 - **NASA video (at least 3 scenes)**: `{"backend": "nasa", "media": "video", "query": "Sun solar flare SDO"}`
   plays a real moving NASA clip, cropped vertical. Good queries: "solar flare", "Earth views from ISS", "rocket
   launch", "Moon flyover", "Mars rover descent", "galaxy zoom", "aurora from space", "Jupiter Juno flyby".
-  `preview_visuals.py` shows video candidates too; pin with `nasa_id`. Optional `"video_start": 12.5` (seconds)
+  `preview_visuals.py` shows video candidates too: for the chosen one (column [0]) it shows the EXACT frame the
+  scene starts on. If that frame is black, a title card, people talking, an aircraft, or anything off-topic, change
+  `video_start` (or pick another clip) and re-run until it is right. Pin with `nasa_id`. Optional `"video_start": 12.5` (seconds)
   to skip intros/titles; default starts 30% in. `"fit": "contain"` for wide shots you want whole.
 - **Claude animation (at least 2 scenes)**: `{"backend": "anim", "anim": {...}}` with on_screen_text null:
   - `{"type": "compare", "a": {"label": "EARTH", "size": 1, "look": "planet"}, "b": {"label": "SOORAJ", "size": 109,

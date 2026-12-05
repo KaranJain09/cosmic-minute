@@ -22,7 +22,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 from pipeline.config import load_config, resolve
 from pipeline.visuals.common import font
-from pipeline.visuals.nasa import UA, search, search_videos
+from pipeline.visuals.nasa import UA, search, search_videos, video_still
 
 TW, TH = 300, 220
 
@@ -75,7 +75,14 @@ def main() -> int:
     for r, (s, q, cands) in enumerate(rows):
         y = r * (TH + lab)
         for i, c in enumerate(cands):
-            im = thumb(c["preview"])
+            im = None
+            if i == 0 and s.get("visual", {}).get("media") == "video":
+                try:  # show the frame the reel will actually start on, not NASA's thumbnail
+                    im = video_still(c["nasa_id"], s["visual"])
+                    im.thumbnail((TW, TH))
+                except Exception:
+                    im = None
+            im = im or thumb(c["preview"])
             sheet.paste(im, (i * TW + (TW - im.width) // 2, y + lab + (TH - im.height) // 2))
             d.text((i * TW + 6, y + 24), f"[{i}] {c['nasa_id'][:30]}", font=f, fill=(255, 212, 0) if i == 0 else (200, 200, 200))
         d.text((6, y + 4), f"SCENE {s['id']}: {q[:60]}", font=f, fill=(79, 195, 247))

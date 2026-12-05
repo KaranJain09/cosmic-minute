@@ -99,7 +99,8 @@ options. 8-12 hashtags: 3 topic-specific (e.g. #geminids), 3 trending-wide (#spa
   to skip intros/titles; default starts 30% in. `"fit": "contain"` for wide shots you want whole.
 - **Claude animation (at least 2 scenes)**: `{"backend": "anim", "anim": {...}}` with on_screen_text null:
   - `{"type": "compare", "a": {"label": "EARTH", "size": 1, "look": "planet"}, "b": {"label": "SOORAJ", "size": 109,
-    "look": "sun"}}` zoom-out size reveal (looks: planet, sun, moon, ring_planet, black_hole, circle). Use it for
+    "look": "sun"}}` zoom-out size reveal (looks: planet, sun, moon, ring_planet, black_hole, circle; optional
+    "color": "#E53935" per body, e.g. red for red giants). Use it for
     every size comparison, including desi ones (size relative diameter, real numbers only).
   - `{"type": "counter", "value": 1300000, "label": "EARTHS ANDAR"}` racing number, Indian grouping (13,00,000).
   - `{"type": "bars", "title": "SPEED (KM/H)", "unit": "km/h", "items": [{"label": "BIKE", "value": 100}, ...]}`

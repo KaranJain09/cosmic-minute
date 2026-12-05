@@ -3,7 +3,7 @@
   {"type": "compare", "a": {"label": "EARTH", "size": 1, "look": "planet"},
                       "b": {"label": "SOORAJ", "size": 109, "look": "sun"}}
       Zoom-out reveal: starts on A, pulls back until B's true size shows. look: planet|sun|moon|ring_planet|
-      black_hole|circle. size is relative (diameter).
+      black_hole|circle. size is relative (diameter). Optional "color": "#E53935" per body.
 
   {"type": "counter", "value": 1300000, "label": "EARTHS ANDAR", "prefix": "", "suffix": ""}
       Huge number racing up from 0, Indian digit grouping (13,00,000), with a filling bar.
@@ -83,20 +83,21 @@ class AnimBackend(VisualBackend):
             yield frame.convert("RGB")
 
     # ------------------------------------------------------------ compare
-    def _body(self, look: str, r: int, seed: int) -> Image.Image:
-        key = (look, r)
+    def _body(self, look: str, r: int, seed: int, color: str | None = None) -> Image.Image:
+        key = (look, r, color)
         cache = self.__dict__.setdefault("_bodies", {})
         if key not in cache:
             if look == "circle" or look not in LOOK_COLORS:
                 img = Image.new("RGBA", (2 * r + 4, 2 * r + 4), (0, 0, 0, 0))
-                ImageDraw.Draw(img).ellipse([2, 2, 2 * r + 2, 2 * r + 2], fill=hex_rgb(LOOK_COLORS["circle"]) + (255,))
+                ImageDraw.Draw(img).ellipse([2, 2, 2 * r + 2, 2 * r + 2], fill=hex_rgb(color or LOOK_COLORS["circle"]) + (255,))
             else:
-                c = LOOK_COLORS[look]
+                c = color or LOOK_COLORS[look]
                 img = decor_sprite(look, r, seed, c, self.pal["accent2"])
             cache[key] = img
         return cache[key]
 
-    def _draw_body(self, frame: Image.Image, look: str, cx: float, cy: float, r: float, seed: int) -> None:
+    def _draw_body(self, frame: Image.Image, look: str, cx: float, cy: float, r: float, seed: int,
+                   color: str | None = None) -> None:
         W, H = frame.size
         if r < 2.5:
             ImageDraw.Draw(frame).ellipse([cx - 3, cy - 3, cx + 3, cy + 3], fill=(255, 255, 255, 255))
@@ -106,7 +107,7 @@ class AnimBackend(VisualBackend):
         if r > 700:  # too big for a sprite: exact disc from a distance mask (works at any radius)
             import numpy as np
 
-            col = hex_rgb(LOOK_COLORS.get(look, "#FFD400"))
+            col = hex_rgb(color or LOOK_COLORS.get(look, "#FFD400"))
             q = 4
             ys, xs = np.mgrid[0:H:q, 0:W:q].astype(np.float64)
             dist = np.sqrt((xs - cx) ** 2 + (ys - cy) ** 2) - r
@@ -118,7 +119,7 @@ class AnimBackend(VisualBackend):
             layer.putalpha(mask)
             frame.alpha_composite(layer)
             return
-        base = self._body(look, 360, seed)
+        base = self._body(look, 360, seed, color)
         size = max(4, int(base.width * r / 360))
         sp = base.resize((size, size), Image.BILINEAR)
         frame.alpha_composite(sp, (int(cx - size / 2), int(cy - size / 2)))
@@ -136,13 +137,14 @@ class AnimBackend(VisualBackend):
         k1 = 0.40 * W / rl                    # end: big body is ~80% of the width
         e = ease_in_out(clamp((p - 0.18) / 0.62))
         k = math.exp(math.log(k0) * (1 - e) + math.log(k1) * e)
-        fx, fy = sx * (1 - e), sy * (1 - e)  # camera focus slides from small body to big body
         cx0, cy0 = W / 2, H * 0.44
-        pos = lambda x, y: (cx0 + (x - fx) * k, cy0 + (y - fy) * k)
-        bx, by = pos(0, 0)
-        ax, ay = pos(sx, sy)
-        self._draw_body(frame, big.get("look", "sun"), bx, by, rl * k, ctx.seed)
-        self._draw_body(frame, small.get("look", "planet"), ax, ay, rs * k, ctx.seed + 7)
+        # the small body glides on screen from the centre to its final spot beside the big one;
+        # the big body hangs off its edge, so it only fills the screen once it is fully revealed
+        end_ax, end_ay = cx0 + sx * k1, cy0 + sy * k1
+        ax, ay = cx0 + (end_ax - cx0) * e, cy0 + (end_ay - cy0) * e
+        bx, by = ax - sx * k, ay - sy * k
+        self._draw_body(frame, big.get("look", "sun"), bx, by, rl * k, ctx.seed, big.get("color"))
+        self._draw_body(frame, small.get("look", "planet"), ax, ay, rs * k, ctx.seed + 7, small.get("color"))
         d = ImageDraw.Draw(frame)
         f = font(self.fd, 84)
         pop = ease_out_back(t / 0.4)

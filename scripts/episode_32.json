@@ -142,7 +142,8 @@
           "b": {
             "label": "BETELGEUSE",
             "size": 700,
-            "look": "circle"
+            "look": "circle",
+            "color": "#E53935"
           }
         }
       }

@@ -40,6 +40,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements-cloud.txt
 
+      - name: Reuse voice audio from earlier runs (saves ElevenLabs credits on re-renders)
+        uses: actions/cache@v4
+        with:
+          path: build/cache/tts
+          key: tts-${{ github.run_id }}
+          restore-keys: tts-
+
       - name: Render pending episodes
         id: render
         continue-on-error: true

@@ -479,8 +479,8 @@
       "summary": "News comedy reel: Tianwen-2 grabbed the first samples from Kamo'oalewa, Earth's clingy quasi-moon (football-field size). Scientists think it may be a Moon chip from the Giordano Bruno crater impact; samples land on Earth in 2027. Trend: Anupamaa 'rizz' line.",
       "angle": "news",
       "script_file": "scripts/episode_33.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_033_china-secret-chaand-kamooalewa-mitti.mp4",
+      "status": "rendered",
       "created_at": "2026-12-05T13:24:20+00:00",
       "duration_sec": 38.77,
       "voice_engine": "elevenlabs"

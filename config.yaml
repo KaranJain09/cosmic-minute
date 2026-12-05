@@ -22,7 +22,7 @@ video:
   audio_bitrate: "192k"
 
 tts:
-  engine: "edge"                  # kokoro (free local) | edge (free online) | elevenlabs | dummy (offline test beeps)
+  engine: "elevenlabs"            # elevenlabs (paid Starter, main) | edge (free, also the fallback) | kokoro | dummy
   kokoro:                         # run voice_samples.py to hear the options
     voice: "am_michael"           # US: am_michael am_fenrir am_puck af_heart af_bella | UK: bm_george bm_fable bf_emma
     speed: 1.05
@@ -42,7 +42,7 @@ tts:
       question: { rate: "+10%", pitch: "+6Hz" }
   fallback: "edge"                # used automatically if the main engine fails (no key, out of credits)
   elevenlabs:                     # key: GitHub secret / .env ELEVENLABS_API_KEY (Starter plan, 30k credits/month)
-    voice_id: "7b9mYhmnp0y2qSH1FnBL"   # Bunty - Funny Best Friend (Hindi). Placeholder until the user picks
+    voice_id: "FmBhnvP58BK0vz65OOj7"   # Viraj - Energetic, Clear Narrator (Hindi), chosen by user 2026-12-05
     model_id: "eleven_v3"         # expressive: understands [excited] [whispers] [laughs] tags in `speech`
     stability: 0.5                # v3 accepts 0.0 (creative), 0.5 (natural), 1.0 (robust)
 
@@ -79,9 +79,9 @@ audio:
   sample_rate: 48000
   pad_after_default: 0.08         # silence after each scene's line (s); short = fast pace
   music_dir: "assets/music"       # drop royalty-free .mp3/.wav here
-  music_under_speech_db: -20      # music level relative to voice while speaking
+  music_under_speech_db: -17      # music level relative to voice while speaking
   music_gaps_db: -14              # music level relative to voice in pauses
-  fallback_music: "ambient"       # ambient (generated drone) | none
+  fallback_music: "beat"          # beat (generated upbeat loop) | ambient (generated drone) | none
   whoosh: true                    # soft whoosh on each scene cut
   whoosh_db: -24
   loudness_lufs: -14

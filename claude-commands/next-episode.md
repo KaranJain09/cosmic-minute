@@ -91,12 +91,27 @@ never a copy of the narration. Vary motion and camera every scene.
 starts with the hook line, then 1-2 short lines, then the question. `pinned_comment` = the question with 2 answer
 options. 8-12 hashtags: 3 topic-specific (e.g. #geminids), 3 trending-wide (#space #nasa #astronomy), rest niche.
 
-**Visuals:** mix sources so it never looks like a slideshow:
-- `"backend": "nasa"` with a concrete `query` for real space objects and missions (`"fit": "contain"` for whole planets).
-- `"backend": "stock"` (Pixabay or Pexels video, free licence) for comedy cutaways and desi comparisons: traffic jam, people
-  laughing, chai, crowded train, wedding dance, sweating man, office, cricket, explosion. Give a concrete English
-  `query` ("mumbai traffic jam", "man sweating heat"). At least 3 stock scenes per reel, at least 3 NASA scenes.
+**Visuals: it must never look like a slideshow.** Mix these in every reel (9-15 scenes):
+- **NASA video (at least 3 scenes)**: `{"backend": "nasa", "media": "video", "query": "Sun solar flare SDO"}`
+  plays a real moving NASA clip, cropped vertical. Good queries: "solar flare", "Earth views from ISS", "rocket
+  launch", "Moon flyover", "Mars rover descent", "galaxy zoom", "aurora from space", "Jupiter Juno flyby".
+  `preview_visuals.py` shows video candidates too; pin with `nasa_id`. Optional `"video_start": 12.5` (seconds)
+  to skip intros/titles; default starts 30% in. `"fit": "contain"` for wide shots you want whole.
+- **Claude animation (at least 2 scenes)**: `{"backend": "anim", "anim": {...}}` with on_screen_text null:
+  - `{"type": "compare", "a": {"label": "EARTH", "size": 1, "look": "planet"}, "b": {"label": "SOORAJ", "size": 109,
+    "look": "sun"}}` zoom-out size reveal (looks: planet, sun, moon, ring_planet, black_hole, circle). Use it for
+    every size comparison, including desi ones (size relative diameter, real numbers only).
+  - `{"type": "counter", "value": 1300000, "label": "EARTHS ANDAR"}` racing number, Indian grouping (13,00,000).
+  - `{"type": "bars", "title": "SPEED (KM/H)", "unit": "km/h", "items": [{"label": "BIKE", "value": 100}, ...]}`
+    up to 4 bars racing; put the shocking winner last.
+- **NASA photo**: `{"backend": "nasa", "query": ...}` for specific objects (`"fit": "contain"` for whole planets).
+- **Stock video**: `{"backend": "stock", "query": "mumbai traffic jam"}` (Pixabay/Pexels, free licence) for desi
+  comedy cutaways when a key is configured; otherwise it falls back to an animated background, so keep it to 1-2.
 - Never use movie clips, Bollywood scenes, celebrity footage, memes made by others or any non-free footage.
+
+**Sound effects**: optional scene `"sfx"`: `boom` (big reveal), `scratch` (record scratch: "ruko zara..." moments,
+punchline setups), `pop` (quick joke beat), `ding` (answer/quiz), `riser` (builds into the next scene), `none`.
+Default: hook=boom, twist=scratch, cta=ding. Use 2-4 effects per reel, on the jokes and reveals.
 Fast camera moves (zoom_in on the hook).
 
 ## 4. Validate

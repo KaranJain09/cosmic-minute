@@ -22,7 +22,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 from pipeline.config import load_config, resolve
 from pipeline.visuals.common import font
-from pipeline.visuals.nasa import UA, search
+from pipeline.visuals.nasa import UA, search, search_videos
 
 TW, TH = 300, 220
 
@@ -52,11 +52,16 @@ def main() -> int:
         if (vis.get("backend") or default) != "nasa":
             continue
         q = vis.get("query") or vis.get("prompt") or ""
-        cands = search(q, a.n) if q else []
-        if vis.get("nasa_id"):
+        finder = search_videos if vis.get("media") == "video" else search
+        cands = finder(q, a.n) if q else []
+        if vis.get("nasa_id") and vis.get("media") == "video":
+            cands = [c for c in cands if c["nasa_id"] == vis["nasa_id"]] + [c for c in cands if c["nasa_id"] != vis["nasa_id"]]
+            if not cands or cands[0]["nasa_id"] != vis["nasa_id"]:
+                cands = [{"nasa_id": vis["nasa_id"], "title": "(pinned video)", "preview": ""}] + cands
+        elif vis.get("nasa_id"):
             cands = [{"nasa_id": vis["nasa_id"], "title": "(pinned)", "preview":
                       f"https://images-assets.nasa.gov/image/{vis['nasa_id']}/{vis['nasa_id']}~thumb.jpg"}] + cands
-        print(f"scene {s['id']:>2}  q='{q}'")
+        print(f"scene {s['id']:>2}  {'VIDEO ' if vis.get('media') == 'video' else ''}q='{q}'")
         for i, c in enumerate(cands[: a.n]):
             print(f"    [{i}] {c['nasa_id']:<32} {c['title'][:70]}")
         rows.append((s, q, cands[: a.n]))

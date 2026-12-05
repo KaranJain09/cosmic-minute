@@ -16,6 +16,10 @@ def get_visual(name: str) -> VisualBackend:
         from .nasa import NasaBackend
 
         return NasaBackend()
+    if name == "anim":
+        from .anim import AnimBackend
+
+        return AnimBackend()
     if name == "stock":
         from .stock import StockBackend
 

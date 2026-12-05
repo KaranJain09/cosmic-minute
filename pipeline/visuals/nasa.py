@@ -74,6 +74,47 @@ def search(query: str, n: int = 8) -> list[dict]:
     return out[:n]
 
 
+VIDEO_BAD = re.compile(r"(briefing|conference|interview|panel|talk|podcast|town hall|hangout|trailer|"
+                       r"q&a|webinar|live|social|update|explained|highlights)", re.I)
+
+
+def search_videos(query: str, n: int = 8) -> list[dict]:
+    """NASA video candidates: {nasa_id, title, preview}. Talks and briefings are filtered out."""
+    qcache = cache_dir() / "video_queries.json"
+    store = json.loads(qcache.read_text(encoding="utf-8")) if qcache.exists() else {}
+    key = query.strip().lower()
+    if key in store:
+        return store[key][:n]
+    r = requests.get(f"{API}/search", params={"q": query, "media_type": "video", "page_size": 40},
+                     headers=UA, timeout=30)
+    r.raise_for_status()
+    items = r.json().get("collection", {}).get("items", [])
+    words = [w for w in re.findall(r"[a-z0-9]+", key) if len(w) > 2]
+    ranked = sorted(enumerate(items), key=lambda t: (-_score(t[1], words), t[0]))
+    out = []
+    for _, it in ranked:
+        d = (it.get("data") or [{}])[0]
+        if VIDEO_BAD.search(d.get("title", "")):
+            continue
+        prev = next((l["href"] for l in it.get("links", []) if l.get("rel") == "preview"), None)
+        if d.get("nasa_id") and prev:
+            out.append({"nasa_id": d["nasa_id"], "title": d.get("title", ""), "preview": prev.replace(" ", "%20")})
+    store[key] = out[:12]
+    qcache.write_text(json.dumps(store, indent=1), encoding="utf-8")
+    return out[:n]
+
+
+def video_url(nasa_id: str) -> str:
+    r = requests.get(f"{API}/asset/{requests.utils.quote(nasa_id)}", headers=UA, timeout=30)
+    r.raise_for_status()
+    hrefs = [i["href"] for i in r.json().get("collection", {}).get("items", [])]
+    for pref in ("~medium.mp4", "~mobile.mp4", "~orig.mp4", "~small.mp4"):
+        pick = next((h for h in hrefs if h.lower().endswith(pref)), None)
+        if pick:
+            return pick.replace("http://", "https://").replace(" ", "%20")
+    raise RuntimeError(f"no mp4 for {nasa_id}")
+
+
 def download(nasa_id: str) -> Path:
     safe = re.sub(r"[^A-Za-z0-9_.-]", "_", nasa_id)
     for ext in (".jpg", ".png"):
@@ -119,6 +160,12 @@ class NasaBackend(VisualBackend):
 
     def frames(self, ctx: SceneCtx) -> Iterator[Image.Image]:
         vis = ctx.scene.get("visual") or {}
+        if vis.get("media") == "video":
+            try:
+                yield from self._video(ctx, vis)
+                return
+            except Exception as e:
+                print(f"  ! scene {ctx.scene['id']}: NASA video failed ({str(e)[:160]}), using a photo")
         try:
             path, nid = resolve_scene_image(ctx.scene)
             print(f"  scene {ctx.scene['id']}: NASA {nid}")
@@ -129,3 +176,21 @@ class NasaBackend(VisualBackend):
             yield from StockBackend().frames(ctx)
             return
         yield from still_frames(ctx, path, vis.get("fit", "auto"), image_motion(ctx))
+
+    def _video(self, ctx: SceneCtx, vis: dict) -> Iterator[Image.Image]:
+        from .video import cut_clip, probe_duration, video_frames
+
+        nid = vis.get("nasa_id") or next(iter(search_videos(vis.get("query") or "space", 1)), {}).get("nasa_id")
+        if not nid:
+            raise RuntimeError("no NASA video found")
+        url = video_url(nid)
+        start = vis.get("video_start")
+        if start is None:
+            total = probe_duration(url) or 20.0
+            start = max(0.0, min(total * 0.3, total - ctx.duration - 1.0))
+        clip = cut_clip(url, float(start), ctx.duration + 0.6, cache_dir() / "video")
+        print(f"  scene {ctx.scene['id']}: NASA video {nid} @ {float(start):.1f}s")
+        frames = video_frames(ctx, clip, vis.get("fit", "cover"))
+        first = next(frames)  # fail here (and fall back to a photo) rather than mid-scene
+        yield first
+        yield from frames

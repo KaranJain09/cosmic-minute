@@ -1,0 +1,240 @@
+{
+  "episode_number": 32,
+  "series_title": "Cosmic Minute",
+  "title": "Sooraj Mein 13 Lakh Earth, Phir Bhi Average?",
+  "slug": "sooraj-13-lakh-earth-average-taara",
+  "topic": "Evergreen comedy: the Sun's size (about 109 Earth diameters, about 1.3 million Earths by volume, over 99.8% of the solar system's mass) roasted as an 'average' star next to Betelgeuse (scientists think roughly 700 times the Sun's diameter); sunlight takes about 8 minutes to reach us.",
+  "angle": "evergreen",
+  "sources": [
+    "https://science.nasa.gov/sun/facts/",
+    "https://science.nasa.gov/universe/stars/"
+  ],
+  "hook": "Sooraj ke andar terah lakh Earth fit!",
+  "title_card": "13 LAKH EARTH",
+  "cliffhanger_question": "Sooraj ko kya bolein, average ya legend?",
+  "summary": "Comedy evergreen: 1.3 million Earths fit in the Sun, 109 Earths across, over 99.8% of the solar system's mass, yet it is an average star; Betelgeuse is roughly 700x wider. Sunlight is about 8 minutes old.",
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "excited",
+      "sfx": "boom",
+      "narration": "Sooraj ke andar terah lakh Earth fit!",
+      "speech": "[excited] सूरज के अंदर तेरह लाख Earth fit!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "solar flare",
+        "fit": "cover",
+        "nasa_id": "GSFC_20160426_SDO_m12224_SolarFlare_4K"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "curious",
+      "sfx": "pop",
+      "narration": "Aur hum yahan parking ke liye lad rahe hain.",
+      "speech": "[laughs] और हम यहाँ parking के लिए लड़ रहे हैं।",
+      "on_screen_text": "PARKING KI *LADAI*",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Earth views from the ISS",
+        "fit": "cover",
+        "nasa_id": "NHQ_2020_1221_Earth Views"
+      }
+    },
+    {
+      "id": 3,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Size dekho, Earth bas ek chhota sa dot.",
+      "speech": "Size देखो, Earth बस एक छोटा सा dot.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "compare",
+          "a": {
+            "label": "EARTH",
+            "size": 1,
+            "look": "planet"
+          },
+          "b": {
+            "label": "SOORAJ",
+            "size": 109,
+            "look": "sun"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Diameter mein ek sau nau Earth line mein!",
+      "speech": "Diameter में एक सौ नौ Earth line में!",
+      "on_screen_text": "*109* EARTH EK LINE MEIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun SDO",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "GSFC_20171208_Archive_e000790"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Solar system ka ninyaanve percent se zyada wazan, akela Sooraj!",
+      "speech": "Solar system का निन्यानवे percent से ज़्यादा वज़न, अकेला सूरज!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 99.8,
+          "decimals": 1,
+          "suffix": "%",
+          "label": "SOLAR SYSTEM KA WAZAN"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "twist",
+      "delivery": "shock",
+      "sfx": "scratch",
+      "narration": "Par ruko, yeh toh ekdum average taara hai.",
+      "speech": "[sarcastic] पर रुको, ये तो एकदम average तारा है।",
+      "on_screen_text": "AVERAGE *TAARA*",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Milky Way stars",
+        "fit": "cover",
+        "nasa_id": "ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb"
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Betelgeuse ke saamne Sooraj ki {{bhenchod}} koi aukaat nahi!",
+      "speech": "[laughs] Betelgeuse के सामने सूरज की {{भेनचोद}} कोई औकात नहीं!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "compare",
+          "a": {
+            "label": "SOORAJ",
+            "size": 1,
+            "look": "sun"
+          },
+          "b": {
+            "label": "BETELGEUSE",
+            "size": 700,
+            "look": "circle"
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "reveal",
+      "delivery": "curious",
+      "narration": "Scientists kehte hain, woh lagbhag saat sau guna bada hai.",
+      "speech": "Scientists कहते हैं, वो लगभग सात सौ गुना बड़ा है।",
+      "on_screen_text": "*700* GUNA BADA",
+      "visual": {
+        "backend": "nasa",
+        "query": "Betelgeuse",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "PIA16680"
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Aur Sooraj ki roshni hum tak aath minute mein aati hai.",
+      "speech": "और सूरज की रोशनी हम तक आठ मिनट में आती है।",
+      "on_screen_text": "*8* MINUTE LATE",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Earth views from the ISS",
+        "fit": "cover",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "NHQ_2019_0626_Earth Views from the ISS"
+      }
+    },
+    {
+      "id": 10,
+      "role": "twist",
+      "delivery": "curious",
+      "sfx": "pop",
+      "narration": "Matlab tum hamesha purana Sooraj dekhte ho, bhai.",
+      "speech": "[laughs] मतलब तुम हमेशा पुराना सूरज देखते हो, भाई।",
+      "on_screen_text": "PURANA *SOORAJ*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun SDO ultraviolet",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "shake"
+        },
+        "nasa_id": "PIA25628"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "question",
+      "sfx": "ding",
+      "narration": "Sooraj ko kya bolein, average ya legend?",
+      "speech": "[curious] सूरज को क्या बोलें, average या legend?",
+      "on_screen_text": "AVERAGE YA *LEGEND*?",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "solar flare",
+        "fit": "contain",
+        "nasa_id": "GSFC_20170403_Trio_m12563_SolarFlares"
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Sooraj Mein 13 Lakh Earth Fit, Phir Bhi Average Taara? 🤯 #Shorts",
+    "instagram_caption": "Sooraj ke andar 13 lakh Earth fit! ☀️\n\nAur hum yahan parking ke liye lad rahe hain 😂 Phir bhi Betelgeuse ke saamne Sooraj ki koi aukaat nahi.\n\nSooraj: average ya legend? 👇",
+    "description": "Sooraj itna bada hai ki usme lagbhag 13 lakh Earth fit ho jaayein, aur diameter mein 109 Earth line mein lag jaayein. Solar system ka 99.8% se zyada wazan akela Sooraj hai. Phir bhi yeh ek average taara hai: scientists ke hisaab se Betelgeuse lagbhag 700 guna chauda hai. Aur Sooraj ki roshni humtak lagbhag 8 minute mein aati hai.",
+    "pinned_comment": "Sooraj ko kya bologe? AVERAGE 😴 ya LEGEND 🔥? 👇",
+    "hashtags": [
+      "#sun",
+      "#sooraj",
+      "#betelgeuse",
+      "#space",
+      "#nasa",
+      "#spacefacts",
+      "#hindi",
+      "#spacefactshindi",
+      "#comedy",
+      "#shorts"
+    ]
+  }
+}

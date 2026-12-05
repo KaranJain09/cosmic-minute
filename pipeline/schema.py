@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 ROLES = {"hook", "build", "reveal", "twist", "cta"}
-BACKENDS = {"kinetic", "kenburns", "stock", "nasa"}
+BACKENDS = {"kinetic", "kenburns", "stock", "nasa", "anim"}
 CAMERAS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up"}
 FITS = {"auto", "cover", "contain"}
 MOTIONS = {"pop", "zoom_in", "zoom_out", "shake", "slide_up", "words", "count", "pan_left", "pan_right", "pan_up"}
@@ -15,6 +15,8 @@ REQUIRED = [
 ]
 ANGLES = {"news", "event", "evergreen"}
 DELIVERIES = {"normal", "excited", "curious", "shock", "serious", "question"}
+SFX = {"none", "boom", "pop", "ding", "riser", "scratch"}
+ANIMS = {"compare", "counter", "bars"}
 # openers that only make sense to someone who saw a previous reel, or that waste the first second
 WEAK_OPENERS = ("yes", "no", "maybe", "so ", "so,", "today", "hey", "hi ", "welcome", "in this video",
                 "did you know", "have you ever", "let's", "here's", "answer", "part ", "next stop",
@@ -76,6 +78,16 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
             warns.append(f"{tag}: {n} words (target 4-11 so the picture changes every 1.5-3.5 s)")
         if any(len(sent.split()) > 12 for sent in re.split(r"[.!?]", nar)):
             warns.append(f"{tag}: a sentence is over 12 words; split it so it is easy to follow")
+        if s.get("sfx") and s["sfx"] not in SFX:
+            errors.append(f"{tag}: sfx '{s['sfx']}' not in {sorted(SFX)}")
+        an = (s.get("visual") or {}).get("anim")
+        if (s.get("visual") or {}).get("backend") == "anim":
+            if not isinstance(an, dict) or an.get("type") not in ANIMS:
+                errors.append(f"{tag}: anim backend needs visual.anim with type in {sorted(ANIMS)}")
+            elif an["type"] == "compare" and not (an.get("a") and an.get("b")):
+                errors.append(f"{tag}: compare anim needs 'a' and 'b'")
+            elif an["type"] == "bars" and not an.get("items"):
+                errors.append(f"{tag}: bars anim needs 'items'")
         if s.get("delivery") and s["delivery"] not in DELIVERIES:
             errors.append(f"{tag}: delivery '{s['delivery']}' not in {sorted(DELIVERIES)}")
         sp = (s.get("speech") or "").strip()

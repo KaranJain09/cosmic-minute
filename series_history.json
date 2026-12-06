@@ -524,9 +524,11 @@
       "summary": "Evergreen comedy reel: in microgravity tears cling to the eye as a water ball because of surface tension; Chris Hadfield showed it on the ISS; it can sting and must be wiped away.",
       "angle": "evergreen",
       "script_file": "scripts/episode_36.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-06T22:47:45+00:00"
+      "output_file": "upload videos/ep_036_astronaut-tears-dont-fall.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-06T22:47:45+00:00",
+      "duration_sec": 32.67,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 37,
@@ -537,9 +539,11 @@
       "summary": "Evergreen comedy reel: HD 189733b, a blue exoplanet about 64 light-years away; scientists think the blue is tiny glass-like particles, with 1,000 C air and winds near 7,000 km/h; the glass rain is a hypothesis.",
       "angle": "evergreen",
       "script_file": "scripts/episode_37.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-06T22:47:45+00:00"
+      "output_file": "upload videos/ep_037_hd-189733b-sideways-glass-rain.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-06T22:47:45+00:00",
+      "duration_sec": 38.43,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

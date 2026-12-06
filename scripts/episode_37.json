@@ -1,0 +1,264 @@
+{
+ "episode_number": 37,
+ "series_title": "cosmic_lifeee",
+ "title": "Is Planet Pe Sheesha Sideways Barasta Hai",
+ "slug": "hd-189733b-sideways-glass-rain",
+ "topic": "Evergreen: exoplanet HD 189733b (~64 light-years away). Hubble measured its colour as deep blue; scientists think the blue comes from tiny silicate (glass-like) particles scattering light, not oceans. Atmosphere over 1,000 C, winds estimated around 7,000 km/h; glass rain is a scientific hypothesis, not confirmed.",
+ "angle": "evergreen",
+ "sources": [
+  "https://www.nasa.gov/news-release/nasa-hubble-finds-a-true-blue-planet/",
+  "https://www.scientificamerican.com/article/this-blue-alien-planet-is-not-at-all-earth-like/"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Ek planet pe sheesha sideways barasta hai!",
+   "score": 21
+  },
+  {
+   "line": "Is planet pe baarish tumhe kaat degi!",
+   "score": 18
+  },
+  {
+   "line": "Neela planet, par paani nahi hai!",
+   "score": 16
+  },
+  {
+   "line": "Yahan hawa sheesha leke udti hai!",
+   "score": 17
+  },
+  {
+   "line": "Saat hazaar km/h wali sheeshe ki baarish!",
+   "score": 18
+  }
+ ],
+ "hook": "Ek planet pe sheesha sideways barasta hai!",
+ "title_card": "SHEESHE KI BAARISH",
+ "hook_tag": "NEELA PAR KHATARNAK",
+ "cliffhanger_question": "Sheeshe ki baarish mein jaoge? Haan ya naa?",
+ "summary": "Evergreen comedy reel: HD 189733b, a blue exoplanet about 64 light-years away; scientists think the blue is tiny glass-like particles, with 1,000 C air and winds near 7,000 km/h; the glass rain is a hypothesis.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Ek planet pe sheesha sideways barasta hai!",
+   "speech": "[excited] एक planet पे शीशा sideways बरसता है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "blue exoplanet artist concept Hubble",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "GSFC_20171208_Archive_e001427"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Naam HD 189733b, lagbhag chausath light-years door.",
+   "speech": "[curious] नाम HD 189733b, लगभग चौसठ light-years दूर।",
+   "on_screen_text": "*64* LIGHT-YEARS",
+   "visual": {
+    "backend": "nasa",
+    "query": "exoplanet artist concept hot Jupiter",
+    "fit": "cover",
+    "camera": "pan_right",
+    "nasa_id": "GSFC_20171208_Archive_e002172"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Hubble ne dekha, yeh planet bilkul neela hai.",
+   "speech": "Hubble ने देखा, ये planet बिल्कुल नीला है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Hubble true blue planet",
+    "fit": "cover",
+    "camera": "zoom_out",
+    "nasa_id": "GSFC_20171208_Archive_e001427"
+   }
+  },
+  {
+   "id": 4,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Par yeh Earth jaisa neela samundar nahi hai!",
+   "speech": "[shocked] पर ये Earth जैसा नीला समंदर नहीं है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "earth",
+       "mood": "smug",
+       "say": "Meri copy hai?"
+      },
+      {
+       "who": "alien",
+       "mood": "cool",
+       "say": "Original hoon"
+      }
+     ]
+    }
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Scientists sochte hain, hawa mein sheeshe ke kan hain.",
+   "speech": "Scientists सोचते हैं, हवा में शीशे के कण हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "exoplanet atmosphere silicate clouds artist",
+    "fit": "cover",
+    "camera": "pan_left",
+    "nasa_id": "PIA20687"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Hawa ka taapmaan hazaar degree se bhi upar.",
+   "speech": "हवा का तापमान हज़ार डिग्री से भी ऊपर।",
+   "on_screen_text": "*1000°C* SE ZYADA",
+   "visual": {
+    "backend": "nasa",
+    "query": "hot exoplanet close to star artist concept",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA22069"
+   }
+  },
+  {
+   "id": 7,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Aur hawa? Saat hazaar kilometre per ghanta tak!",
+   "speech": "[excited] और हवा? सात हज़ार किलोमीटर पर घंटा तक!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "SPEED (KM/H)",
+     "unit": "km/h",
+     "items": [
+      {
+       "label": "TRAIN",
+       "value": 130
+      },
+      {
+       "label": "PLANE",
+       "value": 900
+      },
+      {
+       "label": "BULLET",
+       "value": 1700
+      },
+      {
+       "label": "IS PLANET KI HAWA",
+       "value": 7000
+      }
+     ]
+    }
+   },
+   "sfx": "riser"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Matlab sheesha seedha tumhare chehre pe, sideways!",
+   "speech": "[laughs] मतलब शीशा सीधा तुम्हारे चेहरे पे, sideways!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "reaction",
+     "who": "astronaut",
+     "mood": "scared",
+     "text": "KATT GAYE"
+    }
+   },
+   "sticker": {
+    "kind": "skull",
+    "text": "NAHI BHAI"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Yaad rakhna, yeh scientists ka andaza hai, pakka nahi.",
+   "speech": "याद रखना, ये scientists का अंदाज़ा है, पक्का नहीं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Hubble exoplanet transit observation",
+    "fit": "cover",
+    "camera": "pan_up",
+    "nasa_id": "GSFC_20171208_Archive_e000704"
+   }
+  },
+  {
+   "id": 10,
+   "role": "reveal",
+   "delivery": "curious",
+   "narration": "Kyunki hum itne door se sirf rang dekh sakte hain.",
+   "speech": "क्योंकि हम इतने दूर से सिर्फ़ रंग देख सकते हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Hubble Space Telescope in orbit",
+    "fit": "cover",
+    "camera": "zoom_out"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Sheeshe ki baarish mein jaoge? Haan ya naa?",
+   "speech": "[curious] शीशे की बारिश में जाओगे? हाँ या ना?",
+   "on_screen_text": "HAAN YA *NAA*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "blue planet exoplanet artist concept",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "GSFC_20171208_Archive_e001427"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "HD 189733b: Neela Planet Jahan Sheesha Barasta Hai? 🔵",
+  "instagram_caption": "Ek planet pe sheesha sideways barasta hai! 🔵\n\nNeela dikhta hai, par paani nahi hai. Hawa ki speed sunke dimaag ghoom jayega 🤯\n\nJaoge wahan? Haan ya naa, comment karo 👇\nSend karo us dost ko jo har jagah ghoomne ko ready rehta hai 😂",
+  "description": "HD 189733b ek exoplanet hai jo lagbhag 64 light-years door hai. Hubble ne ise neela paaya. Scientists sochte hain ki neela rang shishe jaise chhote kano se aata hai, aur wahan hawa 7,000 km/h tak chalti hai. Shishe ki baarish ek andaza hai, pakka nahi.\nSources: NASA, Scientific American.",
+  "pinned_comment": "Wahan jaana pada toh? A) Helmet pehenunga B) Ghar pe hi theek hoon C) Pehle Sharma ji ke bete ko bhejo. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#hd189733b",
+   "#exoplanet",
+   "#nasa",
+   "#space",
+   "#universe",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

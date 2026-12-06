@@ -1,0 +1,241 @@
+{
+ "episode_number": 36,
+ "series_title": "cosmic_lifeee",
+ "title": "Space Mein Aansu Girte Hi Nahi",
+ "slug": "astronaut-tears-dont-fall",
+ "topic": "Evergreen: in microgravity tears do not fall; they cling to the eye as a ball of water (shown by astronaut Chris Hadfield aboard the ISS; NASA spacewalk officer confirmed tears conglomerate around the eyeball). Surface tension holds the water together; the liquid can sting.",
+ "angle": "evergreen",
+ "sources": [
+  "https://www.space.com/20597-how-astronauts-cry-space-video.html",
+  "https://www.cbsnews.com/news/astronauts-dont-cry-chris-hadfield-shows-tears-in-space"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Space mein aansu girte hi nahi!",
+   "score": 20
+  },
+  {
+   "line": "Space mein rona mana hai, bhai!",
+   "score": 17
+  },
+  {
+   "line": "Astronaut ro de toh aankh mein gola!",
+   "score": 18
+  },
+  {
+   "line": "Space mein rone ki kaun si aazadi?",
+   "score": 14
+  },
+  {
+   "line": "Gravity nahi, toh aansu bhi nahi!",
+   "score": 16
+  }
+ ],
+ "hook": "Space mein aansu girte hi nahi!",
+ "title_card": "AANSU NAHI GIRTE",
+ "hook_tag": "AANKH MEIN GOLA",
+ "cliffhanger_question": "Space mein kabhi rona hai? Haan ya naa?",
+ "summary": "Evergreen comedy reel: in microgravity tears cling to the eye as a water ball because of surface tension; Chris Hadfield showed it on the ISS; it can sting and must be wiped away.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Space mein aansu girte hi nahi!",
+   "speech": "[excited] Space में आँसू गिरते ही नहीं!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "astronaut floating International Space Station",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "iss036e019775"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Gravity nahi hai, toh neeche gire kaun?",
+   "speech": "[curious] Gravity नहीं है, तो नीचे गिरे कौन?",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "astronaut ISS face portrait",
+    "fit": "cover",
+    "camera": "pan_right",
+    "nasa_id": "iss072e005803"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Aansu seedha aankh pe hi chipak jaate hain.",
+   "speech": "आँसू सीधा आँख पे ही चिपक जाते हैं।",
+   "on_screen_text": "AANSU *CHIPAK* GAYE",
+   "visual": {
+    "backend": "nasa",
+    "query": "water bubble International Space Station",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "iss034e031694"
+   }
+  },
+  {
+   "id": 4,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Dheere dheere ek bada paani ka gola banta hai!",
+   "speech": "[shocked] धीरे धीरे एक बड़ा पानी का गोला बनता है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "astronaut",
+       "mood": "shock",
+       "say": "Aankh mein ocean!"
+      },
+      {
+       "who": "earth",
+       "mood": "laugh",
+       "say": "Rona band karo!"
+      }
+     ]
+    }
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Chris Hadfield ne ISS pe yeh video mein dikhaya.",
+   "speech": "Chris Hadfield ने ISS पे ये video में दिखाया।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "astronaut Chris Hadfield International Space Station",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Aur woh paani aankh mein chubhta bhi hai.",
+   "speech": "[curious] और वो पानी आँख में चुभता भी है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "astronaut spacewalk helmet",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sticker": {
+    "kind": "skull",
+    "text": "OUCH"
+   }
+  },
+  {
+   "id": 7,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Serial wala emotional scene yahan flop ho jaayega.",
+   "speech": "[laughs] Serial वाला emotional scene यहाँ flop हो जाएगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "reaction",
+     "who": "astronaut",
+     "mood": "sad",
+     "text": "KYA DRAMA"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Aansu ko haath ya tissue se hi hatana padta hai.",
+   "speech": "आँसू को हाथ या tissue से ही हटाना पड़ता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "astronaut ISS working inside station",
+    "fit": "cover",
+    "camera": "pan_up"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Wajah surface tension hai, paani apne aap se chipakta hai.",
+   "speech": "वजह surface tension है, पानी अपने आप से चिपकता है।",
+   "on_screen_text": "*SURFACE* TENSION",
+   "visual": {
+    "backend": "nasa",
+    "query": "water droplet floating microgravity ISS",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "SL2-X9-730"
+   }
+  },
+  {
+   "id": 10,
+   "role": "reveal",
+   "delivery": "curious",
+   "narration": "Toh space mein rona bhi ek skill hai!",
+   "speech": "[laughs] तो space में रोना भी एक skill है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth from International Space Station",
+    "fit": "cover",
+    "camera": "zoom_out"
+   },
+   "sfx": "pop"
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Space mein kabhi rona hai? Haan ya naa?",
+   "speech": "[curious] Space में कभी रोना है? हाँ या ना?",
+   "on_screen_text": "HAAN YA *NAA*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth horizon astronaut ISS window",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Astronaut Space Mein Roye Toh Kya Hota Hai? 😭",
+  "instagram_caption": "Space mein aansu girte hi nahi! 😭\n\nGravity nahi, toh aansu aankh pe chipak jaate hain. Aur ek cheez chubhti bhi hai 🤯\n\nRona hai space mein? Haan ya naa, comment karo 👇\nSend karo us dost ko jo har baat pe rota hai 😂",
+  "description": "Space mein gravity nahi hoti, isliye aansu girte nahi, aankh pe paani ke gole ki tarah chipak jaate hain. Astronaut Chris Hadfield ne ISS pe yeh dikhaya tha. Surface tension paani ko jodke rakhta hai, aur woh aankh mein chubh bhi sakta hai.\nSources: space.com, CBS News.",
+  "pinned_comment": "Space mein rona ho toh? A) Haan, drama karunga B) Bilkul nahi C) Pehle Sharma ji ke bete ko bhejo. Mera vote A 😂 Tumhara?",
+  "hashtags": [
+   "#astronaut",
+   "#iss",
+   "#nasa",
+   "#space",
+   "#universe",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

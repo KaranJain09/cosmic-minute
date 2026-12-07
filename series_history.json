@@ -544,6 +544,32 @@
       "created_at": "2026-12-06T22:47:45+00:00",
       "duration_sec": 38.43,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 38,
+      "title": "21 December: Saal Ka Sabse Chhota Din, Par Kyun?",
+      "topic": "Event: December solstice on Monday 21 Dec 2026 (shortest day in the Northern Hemisphere). Cause is Earth's ~23.5 degree axial tilt, not distance: Earth is closest to the Sun in early January. Delhi daylight about 10 hours vs about 14 in June.",
+      "hook": "Saal ka sabse chhota din, 21 December!",
+      "cliffhanger_question": "Sardi pasand hai ya garmi? Ek word mein batao!",
+      "summary": "Event reel: the December solstice falls on 21 Dec 2026, the shortest day in the north. Winter is caused by Earth's 23.5 degree tilt, not distance; Earth is nearest the Sun in January.",
+      "angle": "event",
+      "script_file": "scripts/episode_38.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-07T22:50:18+00:00"
+    },
+    {
+      "episode_number": 39,
+      "title": "Pehle Saal Mein 400 Din Hote The",
+      "topic": "Evergreen: about 400 million years ago fossil corals show roughly 400 daily growth lines per year, so a year had about 400 days of about 22 hours. Tides from the Moon slow Earth's spin, making days longer over time (about 2 ms per century).",
+      "hook": "Pehle ek saal mein chaar sau din the!",
+      "cliffhanger_question": "Din 30 ghante ka ho toh khush ho? Haan ya naa?",
+      "summary": "Evergreen reel: fossil corals from about 400 million years ago show about 400 days per year, so days were about 22 hours. The Moon's tides slowly slow Earth's spin, so days get a little longer.",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_39.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-07T22:50:18+00:00"
     }
   ]
 }

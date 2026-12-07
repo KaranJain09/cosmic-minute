@@ -1,0 +1,252 @@
+{
+ "episode_number": 38,
+ "series_title": "cosmic_lifeee",
+ "title": "21 December: Saal Ka Sabse Chhota Din, Par Kyun?",
+ "slug": "winter-solstice-shortest-day",
+ "topic": "Event: December solstice on Monday 21 Dec 2026 (shortest day in the Northern Hemisphere). Cause is Earth's ~23.5 degree axial tilt, not distance: Earth is closest to the Sun in early January. Delhi daylight about 10 hours vs about 14 in June.",
+ "angle": "event",
+ "sources": [
+  "https://www.fox5ny.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives",
+  "https://starwalk.space/news/what-is-a-solstice",
+  "https://www.almanac.com/winter-solstice"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Saal ka sabse chhota din, 21 December!",
+   "score": 21
+  },
+  {
+   "line": "Sooraj 21 December ko sabse door hota hai?",
+   "score": 19
+  },
+  {
+   "line": "Sirf 14 din baad, din chhota ho jayega!",
+   "score": 18
+  },
+  {
+   "line": "Sardi Sooraj ki door hone se nahi aati!",
+   "score": 20
+  },
+  {
+   "line": "Earth January mein Sooraj ke sabse paas!",
+   "score": 17
+  }
+ ],
+ "hook": "Saal ka sabse chhota din, 21 December!",
+ "title_card": "SABSE CHHOTA DIN",
+ "hook_tag": "SOORAJ KA JHOOTH",
+ "cliffhanger_question": "Sardi pasand hai ya garmi? Ek word mein batao!",
+ "summary": "Event reel: the December solstice falls on 21 Dec 2026, the shortest day in the north. Winter is caused by Earth's 23.5 degree tilt, not distance; Earth is nearest the Sun in January.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Saal ka sabse chhota din, 21 December!",
+   "speech": "[excited] साल का सबसे छोटा दिन, 21 December!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Sun solar flare",
+    "fit": "cover",
+    "media": "video"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Delhi mein din sirf dus ghante ka hoga.",
+   "speech": "[curious] Delhi में दिन सिर्फ़ दस घंटे का होगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "DIN KI LAMBAAI (GHANTE)",
+     "unit": "hrs",
+     "items": [
+      {
+       "label": "21 DECEMBER",
+       "value": 10
+      },
+      {
+       "label": "21 MARCH",
+       "value": 12
+      },
+      {
+       "label": "21 JUNE",
+       "value": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Toh kya Sooraj thoda door chala jaata hai?",
+   "speech": "[curious] तो क्या Sooraj थोड़ा दूर चला जाता है?",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "reaction",
+     "who": "sun",
+     "mood": "laugh",
+     "text": "MAIN? NAHI!"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Nahi! January mein Earth Sooraj ke sabse paas hoti hai!",
+   "speech": "[shocked] नहीं! January में Earth Sooraj के सबसे पास होती है!",
+   "on_screen_text": "*JANUARY* MEIN PAAS",
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth from space blue marble",
+    "fit": "contain",
+    "camera": "zoom_out"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Asli wajah? Earth thodi tedhi khadi hai.",
+   "speech": "Asli वजह? Earth थोड़ी टेढ़ी खड़ी है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "earth",
+       "mood": "smug",
+       "say": "Main aisi hi hoon"
+      },
+      {
+       "who": "sun",
+       "mood": "cool",
+       "say": "Seedhi ho ja"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 6,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Bas saadhe teis degree ka jhukaav.",
+   "speech": "[excited] बस साढ़े तेईस डिग्री का झुकाव।",
+   "on_screen_text": "*23.5°* JHUKAAV",
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth globe",
+    "fit": "contain",
+    "camera": "pan_right",
+    "nasa_id": "GSFC_20171208_Archive_e002131"
+   }
+  },
+  {
+   "id": 7,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Jaise class mein sota student, Earth ek taraf jhuki hai.",
+   "speech": "[laughs] जैसे class में सोता student, Earth एक तरफ़ झुकी है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "earth",
+       "mood": "sad",
+       "say": "Zzz... paanch minute aur"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "SONE DO"
+   }
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Isliye dhoop tirchhi padti hai, raatein lambi, sardi shuru.",
+   "speech": "इसलिए धूप तिरछी पड़ती है, रातें लंबी, सर्दी शुरू।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "sunrise from International Space Station",
+    "fit": "cover",
+    "media": "video",
+    "video_start": 25
+   }
+  },
+  {
+   "id": 9,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Par 21 December ke baad, har din thoda lamba!",
+   "speech": "[excited] पर 21 December के बाद, हर दिन थोड़ा लंबा!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "reaction",
+     "who": "sun",
+     "mood": "love",
+     "text": "COMEBACK"
+    }
+   },
+   "sfx": "whistle_up"
+  },
+  {
+   "id": 10,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Sardi pasand hai ya garmi? Ek word mein batao!",
+   "speech": "[curious] सर्दी पसंद है या गर्मी? एक word में बताओ!",
+   "on_screen_text": "SARDI YA *GARMI*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "winter Earth snow from space",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "21 December Winter Solstice: Sabse Chhota Din Kyun? ❄️",
+  "instagram_caption": "Saal ka sabse chhota din aa raha hai, 21 December! ❄️\n\nSooraj door nahi jaata, asli wajah jaanke dimaag ghoom jayega 😂\n\nSardi ya garmi? Ek word mein comment karo 👇\nSend karo us dost ko jo har subah rajai se bahar nahi nikalta 😂",
+  "description": "21 December 2026 ko December solstice hai, yaani Northern Hemisphere ka sabse chhota din. Sardi ki wajah Sooraj se doori nahi, Earth ka lagbhag 23.5 degree ka jhukaav hai; Earth January mein Sooraj ke sabse paas hoti hai. Delhi mein din lagbhag dus ghante ka hoga, June mein lagbhag chaudah.\nSources: Star Walk, Old Farmer's Almanac, Fox 5.",
+  "pinned_comment": "Sardi mein subah uthna? A) Rajai hi ghar hai B) Chai pehle, zindagi baad mein C) Sharma ji ka beta 5 baje utha. Mera vote B 😂 Tumhara?",
+  "hashtags": [
+   "#wintersolstice",
+   "#solstice",
+   "#shortestday",
+   "#space",
+   "#astronomy",
+   "#earth",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

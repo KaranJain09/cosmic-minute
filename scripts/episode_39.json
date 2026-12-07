@@ -1,0 +1,267 @@
+{
+ "episode_number": 39,
+ "series_title": "cosmic_lifeee",
+ "title": "Pehle Saal Mein 400 Din Hote The",
+ "slug": "year-had-400-days",
+ "topic": "Evergreen: about 400 million years ago fossil corals show roughly 400 daily growth lines per year, so a year had about 400 days of about 22 hours. Tides from the Moon slow Earth's spin, making days longer over time (about 2 ms per century).",
+ "angle": "evergreen",
+ "sources": [
+  "https://indianapublicmedia.org/amomentofscience/the-coral-clock.php",
+  "https://utmsi.utexas.edu/science-and-the-sea/radio-program/coral-moon/"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Pehle ek saal mein chaar sau din the!",
+   "score": 21
+  },
+  {
+   "line": "Kabhi ek din sirf bais ghante ka tha!",
+   "score": 19
+  },
+  {
+   "line": "Tumhara din dheere dheere lamba ho raha hai!",
+   "score": 20
+  },
+  {
+   "line": "Fossil ne bataya: saal mein 400 din!",
+   "score": 18
+  },
+  {
+   "line": "Earth ki ghadi dheemi ho rahi hai!",
+   "score": 17
+  }
+ ],
+ "hook": "Pehle ek saal mein chaar sau din the!",
+ "title_card": "400 DIN KA SAAL",
+ "hook_tag": "CHAAND KA KAAND",
+ "cliffhanger_question": "Din 30 ghante ka ho toh khush ho? Haan ya naa?",
+ "summary": "Evergreen reel: fossil corals from about 400 million years ago show about 400 days per year, so days were about 22 hours. The Moon's tides slowly slow Earth's spin, so days get a little longer.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Pehle ek saal mein chaar sau din the!",
+   "speech": "[excited] पहले एक साल में चार सौ दिन थे!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "coral reef",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "sts093-717-066"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Aur ek din? Sirf bais ghante ka.",
+   "speech": "[curious] और एक दिन? सिर्फ़ बाईस घंटे का।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 400,
+     "label": "DIN KA SAAL"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Yeh pata chala chaar sau million saal purane coral se.",
+   "speech": "ये पता चला चार सौ million साल पुराने coral से।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Great Barrier Reef coral",
+    "fit": "cover",
+    "camera": "pan_left",
+    "nasa_id": "PIA03401"
+   }
+  },
+  {
+   "id": 4,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Coral roz ek line banata hai, jaise diary likhta ho!",
+   "speech": "[laughs] Coral रोज़ एक line बनाता है, जैसे diary लिखता हो!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "alien",
+       "mood": "cool",
+       "say": "Dear diary, aaj phir din"
+      }
+     ]
+    }
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Ek saal ke ring gino, toh chaar sau lines!",
+   "speech": "[excited] एक साल के ring गिनो, तो चार सौ lines!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "EK SAAL MEIN DIN",
+     "unit": "days",
+     "items": [
+      {
+       "label": "AAJ",
+       "value": 365
+      },
+      {
+       "label": "CORAL WALA ZAMAANA",
+       "value": 400
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Toh saal wahi raha, par din chhote the.",
+   "speech": "तो साल वही रहा, पर दिन छोटे थे।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth blue marble",
+    "fit": "contain",
+    "camera": "zoom_out",
+    "nasa_id": "GSFC_20171208_Archive_e001386"
+   }
+  },
+  {
+   "id": 7,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Ab sawal: Earth ki raftaar kisne dheemi ki?",
+   "speech": "[curious] अब सवाल: Earth की रफ़्तार किसने धीमी की?",
+   "on_screen_text": "KISNE *DHEEMA* KIYA?",
+   "visual": {
+    "backend": "nasa",
+    "query": "full Moon",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "201202070005HQ"
+   }
+  },
+  {
+   "id": 8,
+   "role": "reveal",
+   "delivery": "shock",
+   "narration": "Chaand! Uski kheench se samundar mein lehrein, brake ki tarah.",
+   "speech": "[shocked] चाँद! उसकी खींच से समंदर में लहरें, brake की तरह।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "boom",
+     "a": {
+      "who": "moon",
+      "mood": "smug",
+      "say": "Brake maara"
+     },
+     "b": {
+      "who": "earth",
+      "then": "dizzy"
+     },
+     "text": "SCREECH!",
+     "debris": {
+      "who": "asteroid",
+      "mood": "shock",
+      "say": "Oye!"
+     }
+    }
+   },
+   "sfx": "whistle"
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Isliye din lagbhag do millisecond har sau saal badhta hai.",
+   "speech": "इसलिए दिन लगभग दो millisecond हर सौ साल बढ़ता है।",
+   "on_screen_text": "*2 MS* PER CENTURY",
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth Rise as Seen from Orion Spacecraft",
+    "fit": "cover",
+    "media": "video",
+    "nasa_id": "ART-SAW4_2022_325_1305_SHARED_art001m1203251305"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Matlab Sunday ko aur lamba kheenchne mein, abhi time hai.",
+   "speech": "[laughs] मतलब Sunday को और लंबा खींचने में, अभी time है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "reaction",
+     "who": "earth",
+     "mood": "laugh",
+     "text": "SUNDAY LAMBA"
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "MONDAY DOOR"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Din tees ghante ka ho toh khush ho? Haan ya naa?",
+   "speech": "[curious] दिन तीस घंटे का हो तो खुश हो? हाँ या ना?",
+   "on_screen_text": "HAAN YA *NAA*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth from space ISS",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "iss048e046902"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Kabhi Saal Mein 400 Din The? Coral Ne Bataya 🪸",
+  "instagram_caption": "Pehle ek saal mein 400 din the! 🪸\n\nEk din sirf 22 ghante ka tha. Isme chaand ka bada haath hai 😂\n\nTumhara din 30 ghante ka ho toh khush? Haan ya naa 👇\nSend karo us dost ko jo kehta hai 'din mein 24 ghante kam hain' 😂",
+  "description": "Lagbhag 400 million saal pehle ke fossil coral mein ek saal mein lagbhag 400 daily growth lines milti hain, yaani din lagbhag 22 ghante ka tha. Chaand ki tidal kheench Earth ki spin ko dheere dheere dheema karti hai.\nSources: Indiana Public Media, UT Marine Science Institute.",
+  "pinned_comment": "Din 30 ghante ka ho toh? A) Extra 6 ghante sone mein B) Extra 6 ghante reels mein C) Boss se kaam badh jayega. Mera vote B 😂 Tumhara?",
+  "hashtags": [
+   "#earth",
+   "#coral",
+   "#moon",
+   "#space",
+   "#science",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

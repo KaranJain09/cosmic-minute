@@ -1,0 +1,256 @@
+{
+ "episode_number": 40,
+ "series_title": "cosmic_lifeee",
+ "title": "NASA Ki Nayi Aankh Ki Pehli Photo",
+ "slug": "roman-telescope-first-images",
+ "topic": "News: NASA's Nancy Grace Roman Space Telescope released its first 7 images on Dec 7, 2026 (AGU, San Francisco): deep field of galaxy cluster Abell 3128 (~800 million light-years), Milky Way core mosaic with ~300 million stars, Carina Nebula panorama of over a billion pixels, Orion mosaic; field of view roughly 100x Hubble's.",
+ "angle": "news",
+ "sources": [
+  "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+  "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "NASA ki nayi aankh ne pehli photo kheenchi!",
+   "score": 21
+  },
+  {
+   "line": "Ek photo mein teen sau million taare!",
+   "score": 22
+  },
+  {
+   "line": "Hubble ko NASA ne retire kar diya? Nahi, upgrade!",
+   "score": 15
+  },
+  {
+   "line": "Tumhare phone se sau guna bada camera!",
+   "score": 16
+  },
+  {
+   "line": "Space ki sabse badi photo abhi aayi!",
+   "score": 19
+  }
+ ],
+ "hook": "Ek photo mein teen sau million taare!",
+ "title_card": "30 CRORE TAARE",
+ "hook_tag": "LAST MEIN SCALE",
+ "cliffhanger_question": "Galaxy pasand ya nebula? Ek word mein batao!",
+ "summary": "News reel: NASA's Roman Space Telescope released its first images on Dec 7, 2026, including a Milky Way core mosaic with about 300 million stars and a field of view about 100 times Hubble's.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Ek photo mein teen sau million taare!",
+   "speech": "[excited] एक photo में तीन सौ million तारे!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way galactic center stars",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA12348"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "NASA ke Roman telescope ki photos abhi aayi hain.",
+   "speech": "[curious] NASA के Roman telescope की photos अभी आई हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Roman Space Telescope spacecraft",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "KSC-20260824-PH-SER01_0003"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Matlab tees crore taare, ek hi frame mein!",
+   "speech": "[shocked] मतलब तीस करोड़ तारे, एक ही frame में!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 300000000,
+     "label": "TAARE EK PHOTO MEIN"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Tumhare phone ka camera yeh dekhke sharma gaya!",
+   "speech": "[laughs] तुम्हारे phone का camera ये देखके शर्मा गया!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "alien",
+       "mood": "smug",
+       "say": "Ek photo, tees crore taare"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Carina nebula ki photo mein ek arab se zyada pixel hain.",
+   "speech": "[curious] Carina nebula की photo में एक अरब से ज़्यादा pixel हैं।",
+   "on_screen_text": "*100 CRORE+* PIXEL",
+   "visual": {
+    "backend": "nasa",
+    "query": "Carina Nebula",
+    "fit": "cover",
+    "camera": "pan_right",
+    "nasa_id": "GSFC_20171208_Archive_e002075"
+   }
+  },
+  {
+   "id": 6,
+   "role": "reveal",
+   "delivery": "shock",
+   "narration": "Roman Hubble se lagbhag sau guna ilaaka dekhta hai.",
+   "speech": "[shocked] Roman Hubble से लगभग सौ गुना इलाक़ा देखता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "EK BAAR MEIN ILAAKA",
+     "unit": "x",
+     "items": [
+      {
+       "label": "HUBBLE",
+       "value": 1
+      },
+      {
+       "label": "ROMAN",
+       "value": 100
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 7,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Hubble ghar ka kona dekhta tha, Roman poora hall.",
+   "speech": "[laughs] Hubble घर का कोना देखता था, Roman पूरा hall।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "sun",
+       "mood": "laugh",
+       "say": "Hall ka rent kaun dega?"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "HALL BOOKED"
+   }
+  },
+  {
+   "id": 8,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Ek photo mein hazaaron galaxy, aath sau million light-years door.",
+   "speech": "[shocked] एक photo में हज़ारों galaxy, आठ सौ million light-years दूर।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Hubble galaxy cluster deep field",
+    "fit": "cover",
+    "camera": "zoom_out",
+    "nasa_id": "GSFC_20171208_Archive_e000394"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Ab yeh dark energy aur naye planets dhoondhega.",
+   "speech": "[curious] अब ये dark energy और नए planets ढूँढेगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "exoplanet artist concept",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Abhi test chal raha hai, asli kaam baad mein.",
+   "speech": "[sarcastic] अभी test चल रहा है, असली काम बाद में।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Orion Nebula Hubble",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA01322"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Galaxy pasand ya nebula? Ek word mein batao!",
+   "speech": "[curious] Galaxy पसंद या nebula? एक word में बताओ!",
+   "on_screen_text": "*GALAXY* YA NEBULA?",
+   "visual": {
+    "backend": "nasa",
+    "query": "spiral galaxy",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "NASA Roman Telescope Ki Pehli Photo: 30 Crore Taare? 🔭",
+  "instagram_caption": "Ek photo mein 30 crore taare! 🔭\n\nNASA ke Roman telescope ne pehli photos bheji hain. Hubble ko bhi sharm aa gayi 😂\n\nGalaxy ya nebula? Comment karo 👇\nSend karo us dost ko jo kehta hai 'mera phone camera best hai' 😂",
+  "description": "NASA ke Nancy Grace Roman Space Telescope ne 7 December 2026 ko apni pehli images release ki, jisme Milky Way ke core ka mosaic (lagbhag 300 million taare) aur Abell 3128 galaxy cluster ka deep field shaamil hai. Field of view Hubble se lagbhag 100 guna bada hai.\nSources: NASA, CBC, Astronomy.com.",
+  "pinned_comment": "Roman ki photo mein sabse best? A) Taaron ka jungle B) Carina nebula C) Galaxy ki bheed. Mera vote A 😂 Tumhara?",
+  "hashtags": [
+   "#romantelescope",
+   "#nasa",
+   "#hubble",
+   "#space",
+   "#astronomy",
+   "#universe",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

@@ -574,6 +574,32 @@
       "created_at": "2026-12-07T22:50:18+00:00",
       "duration_sec": 37.5,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 40,
+      "title": "NASA Ki Nayi Aankh Ki Pehli Photo",
+      "topic": "News: NASA's Nancy Grace Roman Space Telescope released its first 7 images on Dec 7, 2026 (AGU, San Francisco): deep field of galaxy cluster Abell 3128 (~800 million light-years), Milky Way core mosaic with ~300 million stars, Carina Nebula panorama of over a billion pixels, Orion mosaic; field of view roughly 100x Hubble's.",
+      "hook": "Ek photo mein teen sau million taare!",
+      "cliffhanger_question": "Galaxy pasand ya nebula? Ek word mein batao!",
+      "summary": "News reel: NASA's Roman Space Telescope released its first images on Dec 7, 2026, including a Milky Way core mosaic with about 300 million stars and a field of view about 100 times Hubble's.",
+      "angle": "news",
+      "script_file": "scripts/episode_40.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-08T22:47:24+00:00"
+    },
+    {
+      "episode_number": 41,
+      "title": "Chaand Ka Doosra Chehra",
+      "topic": "Evergreen: tidal locking. The Moon rotates once in about 27 days, the same time it takes to orbit Earth, so we always see the same face (libration reveals about 59% in total). The far side is not dark; Luna 3 photographed it in Oct 1959; China's Chang'e 4 made the first far-side landing on Jan 3, 2019; far side has fewer dark maria and more craters.",
+      "hook": "Chaand ki dark side ek jhoot hai!",
+      "cliffhanger_question": "Chaand ki kaunsi side pasand? Near ya far? Ek word!",
+      "summary": "Evergreen reel: the Moon is tidally locked so we always see one face; the far side is not dark; Luna 3 first photographed it in 1959 and Chang'e 4 landed there in 2019.",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_41.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-08T22:47:24+00:00"
     }
   ]
 }

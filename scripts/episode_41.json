@@ -1,0 +1,246 @@
+{
+ "episode_number": 41,
+ "series_title": "cosmic_lifeee",
+ "title": "Chaand Ka Doosra Chehra",
+ "slug": "moon-far-side",
+ "topic": "Evergreen: tidal locking. The Moon rotates once in about 27 days, the same time it takes to orbit Earth, so we always see the same face (libration reveals about 59% in total). The far side is not dark; Luna 3 photographed it in Oct 1959; China's Chang'e 4 made the first far-side landing on Jan 3, 2019; far side has fewer dark maria and more craters.",
+ "angle": "evergreen",
+ "sources": [
+  "https://science.nasa.gov/moon/tidal-locking/",
+  "https://www.livescience.com/space/astronomy/why-cant-we-see-the-far-side-of-the-moon",
+  "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Tumne Chaand ka doosra chehra nahi dekha!",
+   "score": 21
+  },
+  {
+   "line": "Chaand hamesha tumhe ghoor raha hai!",
+   "score": 20
+  },
+  {
+   "line": "Chaand ki 'dark side' ek jhoot hai!",
+   "score": 22
+  },
+  {
+   "line": "Chaand kabhi muh nahi ghumata, kyun?",
+   "score": 17
+  },
+  {
+   "line": "Chaand ek hi side dikhata hai, kyun?",
+   "score": 16
+  }
+ ],
+ "hook": "Chaand ki dark side ek jhoot hai!",
+ "title_card": "DARK SIDE JHOOT",
+ "hook_tag": "3RD FACT SHOCKING",
+ "cliffhanger_question": "Chaand ki kaunsi side pasand? Near ya far? Ek word!",
+ "summary": "Evergreen reel: the Moon is tidally locked so we always see one face; the far side is not dark; Luna 3 first photographed it in 1959 and Chang'e 4 landed there in 2019.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Chaand ki dark side ek jhoot hai!",
+   "speech": "[excited] चाँद की dark side एक झूठ है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "full Moon",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "art002e009057"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Chaand hamesha ek hi side dikhata hai.",
+   "speech": "[curious] चाँद हमेशा एक ही side दिखाता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Moon near side",
+    "fit": "contain",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Kya woh ghoomta nahi? Ghoomta hai, bhai!",
+   "speech": "[sarcastic] क्या वो घूमता नहीं? घूमता है, भाई!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "moon",
+       "mood": "smug",
+       "say": "Main ghoom raha hoon"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Dono chakkar mein lagbhag satais din lagte hain.",
+   "speech": "[curious] दोनों चक्कर में लगभग सत्ताईस दिन लगते हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 27,
+     "label": "DIN: DONO CHAKKAR"
+    }
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Matlab Chaand Earth se nazar hi nahi hataata, ekdum clingy!",
+   "speech": "[laughs] मतलब चाँद Earth से नज़र ही नहीं हटाता, एकदम clingy!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "chase",
+     "a": {
+      "who": "moon",
+      "mood": "love",
+      "say": "Jaanu, kahin mat jao"
+     },
+     "b": {
+      "who": "earth",
+      "mood": "scared",
+      "say": "Bas karo yaar"
+     }
+    }
+   }
+  },
+  {
+   "id": 6,
+   "role": "reveal",
+   "delivery": "normal",
+   "narration": "Isse kehte hain tidal locking, Earth ki kheench ka kamaal.",
+   "speech": "[excited] इसे कहते हैं tidal locking, Earth की खींच का कमाल।",
+   "on_screen_text": "*TIDAL* LOCKING",
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth Moon from space",
+    "fit": "contain",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 7,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Doosri side andheri nahi hai, wahan bhi dhoop aati hai.",
+   "speech": "[shocked] दूसरी side अँधेरी नहीं है, वहाँ भी धूप आती है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "far side of the Moon",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "GSFC_20171208_Archive_e001939"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Pehli photo Luna 3 ne li, saal unnis sau unsath mein.",
+   "speech": "[curious] पहली photo Luna 3 ने ली, साल उन्नीस सौ उनसठ में।",
+   "on_screen_text": "*1959*",
+   "visual": {
+    "backend": "nasa",
+    "query": "far side of the Moon",
+    "fit": "contain",
+    "camera": "pan_right",
+    "nasa_id": "PIA00225"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Aur do hazaar unnis mein China ka Chang'e 4 wahan utra.",
+   "speech": "[excited] और दो हज़ार उन्नीस में China का Chang'e 4 वहाँ उतरा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "lunar craters far side",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA15515"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Wahan kaale dhabbe kam hain, gadde zyada.",
+   "speech": "[sarcastic] वहाँ काले धब्बे कम हैं, गड्ढे ज़्यादा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "lunar craters far side",
+    "fit": "cover",
+    "camera": "pan_up"
+   },
+   "sticker": {
+    "kind": "eyes",
+    "text": "GADDE HI GADDE"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Chaand ki kaunsi side pasand? Near ya far?",
+   "speech": "[curious] चाँद की कौनसी side पसंद? Near या far?",
+   "on_screen_text": "*NEAR* YA *FAR*?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Moon",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "art002e021283"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Moon Ki Dark Side Ek Jhoot Hai? Sach Jaano 🌙",
+  "instagram_caption": "Chaand ki dark side ek jhoot hai! 🌙\n\nChaand hamesha Earth ko ghoorta rehta hai, ekdum clingy ex jaisa 😂\n\nNear ya far? Comment karo 👇\nSend karo us dost ko jo kabhi nazar nahi hataata 😂",
+  "description": "Moon ki 'dark side' asal mein dark nahi hoti, wahan bhi dhoop aati hai. Tidal locking ki wajah se hum hamesha ek hi side dekhte hain. Luna 3 ne 1959 mein pehli photo li aur China ka Chang'e 4 January 2019 mein far side par utra.\nSources: NASA, Live Science, Wikipedia.",
+  "pinned_comment": "Chaand clingy kyun? A) Earth se pyaar B) Gravity ka jaal C) Ex ki yaad. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#moon",
+   "#tidallocking",
+   "#farside",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

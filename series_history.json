@@ -584,9 +584,11 @@
       "summary": "News reel: NASA's Roman Space Telescope released its first images on Dec 7, 2026, including a Milky Way core mosaic with about 300 million stars and a field of view about 100 times Hubble's.",
       "angle": "news",
       "script_file": "scripts/episode_40.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-08T22:47:24+00:00"
+      "output_file": "upload videos/ep_040_roman-telescope-first-images.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-08T22:47:24+00:00",
+      "duration_sec": 35.77,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 41,
@@ -597,9 +599,11 @@
       "summary": "Evergreen reel: the Moon is tidally locked so we always see one face; the far side is not dark; Luna 3 first photographed it in 1959 and Chang'e 4 landed there in 2019.",
       "angle": "evergreen",
       "script_file": "scripts/episode_41.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-08T22:47:24+00:00"
+      "output_file": "upload videos/ep_041_moon-far-side.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-08T22:47:24+00:00",
+      "duration_sec": 34.53,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

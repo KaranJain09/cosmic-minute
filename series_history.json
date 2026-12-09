@@ -614,9 +614,11 @@
       "cliffhanger_question": "Supermoon dekhoge ya Netflix? Ek word mein batao!",
       "summary": "Event reel: the Christmas Eve Cold Supermoon on 23-24 Dec 2026 is the closest full Moon since 2018, about 356,700 km away, though the size difference is subtle.",
       "script_file": "scripts/episode_42.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-09T22:47:13.974633Z"
+      "output_file": "upload videos/ep_042_christmas-eve-supermoon.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-09T22:47:13.974633Z",
+      "duration_sec": 37.57,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 43,
@@ -627,9 +629,11 @@
       "cliffhanger_question": "Neela sunset ya laal sunset? Ek word mein batao!",
       "summary": "Evergreen reel: sunsets on Mars look blue because fine dust scatters blue light forward near the Sun, as photographed by NASA's Curiosity rover.",
       "script_file": "scripts/episode_43.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-09T22:47:13.974633Z"
+      "output_file": "upload videos/ep_043_mars-blue-sunset.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-09T22:47:13.974633Z",
+      "duration_sec": 35.9,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

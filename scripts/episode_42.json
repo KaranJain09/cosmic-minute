@@ -1,0 +1,266 @@
+{
+ "episode_number": 42,
+ "series_title": "cosmic_lifeee",
+ "title": "Christmas Eve Supermoon: Chaand Ab Sabse Paas",
+ "slug": "christmas-eve-supermoon",
+ "topic": "Event: Cold Supermoon. Full Moon at 01:28 UTC on 24 Dec 2026 (06:58 IST), perigee ~08:30 UTC (~356,700 km), the closest full Moon since January 2018. Best view: moonrise evening 23 Dec and 24 Dec. Difference from a normal full Moon is subtle.",
+ "angle": "event",
+ "sources": [
+  "https://space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon",
+  "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026",
+  "https://www.farmersalmanac.com/?p=444968",
+  "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Chaand ab 8 saal mein sabse paas!",
+   "score": 22
+  },
+  {
+   "line": "Sirf 14 din, phir Chaand ekdum paas!",
+   "score": 19
+  },
+  {
+   "line": "Christmas pe Chaand Earth ko kiss karega?",
+   "score": 17
+  },
+  {
+   "line": "Chaand ka sabse bada roop aa raha hai!",
+   "score": 18
+  },
+  {
+   "line": "2018 ke baad aisa Chaand nahi dikha!",
+   "score": 20
+  }
+ ],
+ "hook": "Chaand ab 8 saal mein sabse paas!",
+ "title_card": "CHAAND AA RAHA HAI",
+ "hook_tag": "SACH KYA HAI?",
+ "cliffhanger_question": "Supermoon dekhoge ya Netflix? Ek word mein batao!",
+ "summary": "Event reel: the Christmas Eve Cold Supermoon on 23-24 Dec 2026 is the closest full Moon since 2018, about 356,700 km away, though the size difference is subtle.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "excited",
+   "narration": "Chaand ab 8 saal mein sabse paas!",
+   "speech": "[excited] चाँद अब आठ साल में सबसे पास!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "full moon supermoon",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Bas 23 aur 24 December, Christmas se pehle.",
+   "speech": "[curious] बस तेईस और चौबीस December, Christmas से पहले।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "full moon night sky",
+    "fit": "contain",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Tab Chaand sirf teen lakh chhappan hazaar km door hoga.",
+   "speech": "[shocked] तब चाँद सिर्फ़ तीन लाख छप्पन हज़ार km दूर होगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 356700,
+     "label": "KM: CHAAND KI DOORI"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Aam dino se lagbhag sattais hazaar km paas.",
+   "speech": "[curious] आम दिनों से लगभग सत्ताईस हज़ार km पास।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "CHAAND KI DOORI (KM)",
+     "unit": "km",
+     "items": [
+      {
+       "label": "AAM FULL MOON",
+       "value": 384400
+      },
+      {
+       "label": "SUPERMOON",
+       "value": 356700
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Lagta hai Chaand ko Earth se phir pyaar ho gaya!",
+   "speech": "[laughs] लगता है चाँद को Earth से फिर प्यार हो गया!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "chase",
+     "a": {
+      "who": "moon",
+      "mood": "love",
+      "say": "Jaanu, ek baar dekh lo"
+     },
+     "b": {
+      "who": "earth",
+      "mood": "smug",
+      "say": "Main busy hoon"
+     }
+    }
+   }
+  },
+  {
+   "id": 6,
+   "role": "reveal",
+   "delivery": "normal",
+   "narration": "Par sach bolun? Farak bas halka sa dikhega.",
+   "speech": "[sarcastic] पर सच बोलूँ? फ़र्क़ बस हल्का सा दिखेगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "full moon night sky",
+    "fit": "contain",
+    "camera": "zoom_out",
+    "nasa_id": "GSFC_20171208_Archive_e001861"
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "SACH BOLUN"
+   }
+  },
+  {
+   "id": 7,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Phir bhi 2018 ke baad sabse paas ki full moon.",
+   "speech": "[shocked] फिर भी 2018 के बाद सबसे पास की full moon।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "moon craters close up",
+    "fit": "cover",
+    "camera": "pan_right"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "23 December shaam, sunset ke time east dekho.",
+   "speech": "[excited] तेईस December शाम, sunset के time east देखो।",
+   "on_screen_text": "*23 DEC* SHAAM",
+   "visual": {
+    "backend": "nasa",
+    "query": "full moon rising over trees",
+    "fit": "cover",
+    "camera": "pan_up",
+    "nasa_id": "KSC-20220612-PH-JBS01_0034"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Uthte waqt Chaand bada dikhta hai, dimaag ka khel hai.",
+   "speech": "[curious] उठते वक़्त चाँद बड़ा दिखता है, दिमाग़ का खेल है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Moon rising over Earth horizon",
+    "fit": "cover",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Phone se photo? Chaand ek chhote dot jaisa aayega.",
+   "speech": "[laughs] Phone से photo? चाँद एक छोटे dot जैसा आएगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "moon",
+       "mood": "cool",
+       "say": "Main selfie ke layak nahi"
+      },
+      {
+       "who": "alien",
+       "mood": "laugh",
+       "say": "Zoom kar bhai"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "skull",
+    "text": "PHONE CAMERA"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Supermoon dekhoge ya Netflix? Ek word mein batao!",
+   "speech": "[curious] Supermoon देखोगे या Netflix? एक word में बताओ!",
+   "on_screen_text": "*MOON* YA NETFLIX?",
+   "visual": {
+    "backend": "nasa",
+    "query": "full moon night sky",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "GSFC_20171208_Archive_e001861"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Christmas Supermoon 2026: Chaand Kitna Paas Aayega? 🌕",
+  "instagram_caption": "Chaand 8 saal mein sabse paas aa raha hai! 🌕\n\n23-24 December ko Christmas Supermoon. Par sach bolun? Naked eye se farak thoda hi dikhega 😂\n\nSupermoon ya Netflix? Comment karo 👇\nSend karo us dost ko jo hamesha kehta hai 'bhai, chaand dekhne chalo' 😂",
+  "description": "Christmas Eve Cold Supermoon: 23-24 December 2026 ko full moon Earth se lagbhag 356,700 km door hogi, 2018 ke baad sabse paas. Full moon 24 Dec 01:28 UTC (06:58 IST) par hai; best view 23 December shaam moonrise ke time. Farak halka sa hota hai.\nSources: Space.com, Sky at Night Magazine, Farmers' Almanac.",
+  "pinned_comment": "Supermoon pe plan? A) Chhat pe chai B) Phone se blurry photo C) Neend. Mera vote A 😂 Tumhara?",
+  "hashtags": [
+   "#supermoon",
+   "#coldmoon",
+   "#fullmoon",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

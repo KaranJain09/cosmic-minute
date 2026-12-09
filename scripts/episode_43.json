@@ -1,0 +1,254 @@
+{
+ "episode_number": 43,
+ "series_title": "cosmic_lifeee",
+ "title": "Mars Pe Sunset Neela Kyun Hota Hai",
+ "slug": "mars-blue-sunset",
+ "topic": "Evergreen: sunsets on Mars look blue. Fine dust scatters blue light forward near the Sun (NASA/JPL, Curiosity Mastcam sunset, Apr 15 2015; Spirit 2005). Twilight glow can last up to ~2 hours. Sun looks smaller from Mars.",
+ "angle": "evergreen",
+ "sources": [
+  "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/",
+  "https://www.pbs.org/newshour/science/nasas-curiosity-captures-blue-sunset-red-planet",
+  "https://science.nasa.gov/photojournal/sunset-in-mars-gale-crater"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Mars pe sunset neela hota hai!",
+   "score": 21
+  },
+  {
+   "line": "Lal planet ka sunset neela kyun?",
+   "score": 19
+  },
+  {
+   "line": "Mars pe shaam ka rang tumhe hairaan kar dega!",
+   "score": 14
+  },
+  {
+   "line": "NASA ne Mars pe neela sooraj dekha!",
+   "score": 18
+  },
+  {
+   "line": "Earth ulta, Mars pe sunset neela!",
+   "score": 17
+  }
+ ],
+ "hook": "Mars pe sunset neela hota hai!",
+ "title_card": "NEELA SUNSET",
+ "hook_tag": "END MEIN CHAI",
+ "cliffhanger_question": "Neela sunset ya laal sunset? Ek word mein batao!",
+ "summary": "Evergreen reel: sunsets on Mars look blue because fine dust scatters blue light forward near the Sun, as photographed by NASA's Curiosity rover.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "Mars pe sunset neela hota hai!",
+   "speech": "[shocked] Mars पे sunset नीला होता है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars sunset Gale crater Curiosity",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA19400"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Lal planet, par uska sunset neela!",
+   "speech": "[curious] लाल planet, पर उसका sunset नीला!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars red planet",
+    "fit": "contain",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Earth pe sunset laal-narangi hota hai, yaad hai?",
+   "speech": "[sarcastic] Earth पे sunset लाल-नारंगी होता है, याद है?",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "sunset Earth from space",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Wajah hai Mars ki dhool, bohot baarik.",
+   "speech": "[curious] वजह है Mars की धूल, बहुत बारीक।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars dust storm",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA10789"
+   }
+  },
+  {
+   "id": 5,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Yeh dhool neeli roshni ko sooraj ke paas failati hai.",
+   "speech": "[excited] ये धूल नीली रोशनी को सूरज के पास फैलाती है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Sunset on Mars from Pathfinder",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA07453"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Natural Instagram filter, bilkul free mein!",
+   "speech": "[laughs] Natural Instagram filter, बिल्कुल free में!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "sun",
+       "mood": "cool",
+       "say": "Filter nahi, physics hai"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "fire",
+    "text": "FREE FILTER"
+   }
+  },
+  {
+   "id": 7,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Curiosity rover ne 2015 mein yeh rang pakda.",
+   "speech": "[curious] Curiosity rover ने 2015 में ये रंग पकड़ा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Curiosity rover Mars selfie",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 8,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Wahan sooraj chhota dikhta hai, jaise discount wala.",
+   "speech": "[laughs] वहाँ सूरज छोटा दिखता है, जैसे discount वाला।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "compare",
+     "a": {
+      "label": "EARTH SE SOORAJ",
+      "size": 3,
+      "look": "sun"
+     },
+     "b": {
+      "label": "MARS SE SOORAJ",
+      "size": 2,
+      "look": "sun"
+     }
+    }
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Aur sunset ke baad do ghante aasmaan chamakta rehta hai.",
+   "speech": "[excited] और sunset के बाद दो घंटे आसमान चमकता रहता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars twilight sky",
+    "fit": "cover",
+    "camera": "pan_up"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Chai ke saath dekho, bas oxygen apna laana.",
+   "speech": "[laughs] चाय के साथ देखो, बस oxygen अपना लाना।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "astronaut",
+       "mood": "cool",
+       "say": "Chai mein cheeni kam"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "OXYGEN APNA"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Neela sunset ya laal sunset? Ek word mein batao!",
+   "speech": "[curious] नीला sunset या लाल sunset? एक word में बताओ!",
+   "on_screen_text": "*NEELA* YA LAAL?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars sunset",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA19400"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Mars Pe Sunset Neela Kyun Hota Hai? NASA Curiosity 🔵",
+  "instagram_caption": "Mars pe sunset neela hota hai! 🔵\n\nLal planet, par shaam ka rang neela. Wajah sunke Instagram filter bhi sharma jayega 😂\n\nNeela ya laal? Comment karo 👇\nSend karo us dost ko jo Mars pe plot lena chahta hai 😂",
+  "description": "NASA ke Curiosity rover ne 2015 mein Mars ka neela sunset capture kiya. Mars ki baarik dhool neeli roshni ko sooraj ke paas failati hai, isliye sunset neela dikhta hai. Twilight do ghante tak chamak sakti hai.\nSources: NASA/JPL, PBS NewsHour.",
+  "pinned_comment": "Mars sunset pe kya karoge? A) Chai B) Selfie C) Proposal. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#mars",
+   "#curiosityrover",
+   "#sunset",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

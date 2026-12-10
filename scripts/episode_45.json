@@ -1,0 +1,267 @@
+{
+ "episode_number": 45,
+ "series_title": "cosmic_lifeee",
+ "title": "Saturn Paani Pe Tairega, Bhai",
+ "slug": "saturn-floats",
+ "topic": "Evergreen: Saturn's average density (~0.69 g/cm3) is less than water, so in a big enough bathtub it would float; it is mostly hydrogen and helium gas, with no solid surface.",
+ "angle": "evergreen",
+ "sources": [
+  "https://science.nasa.gov/saturn/facts",
+  "https://science.gsfc.nasa.gov/attic/huygensgcms/Saturn.htm",
+  "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Saturn paani pe tairega, bhai!",
+   "score": 21
+  },
+  {
+   "line": "Ek planet paani pe tair sakta hai!",
+   "score": 20
+  },
+  {
+   "line": "Bathtub mein Saturn? Tairega bilkul!",
+   "score": 18
+  },
+  {
+   "line": "Saturn itna bada, phir bhi halka!",
+   "score": 17
+  },
+  {
+   "line": "Is planet ko bathtub mein daalo!",
+   "score": 16
+  }
+ ],
+ "hook": "Saturn paani pe tairega, bhai!",
+ "title_card": "SATURN TAIRTA HAI",
+ "hook_tag": "LAST MEIN BILL",
+ "cliffhanger_question": "Saturn ko kis cheez mein tairaoge? Ek word mein batao!",
+ "summary": "Evergreen reel: Saturn is less dense than water so it would float in a big enough bathtub.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "Saturn paani pe tairega, bhai!",
+   "speech": "[shocked] Saturn पानी पे तैरेगा, भाई!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn rings Cassini",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "PIA14934"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Itna bada planet, par paani se halka hai.",
+   "speech": "[curious] इतना बड़ा planet, पर पानी से हल्का है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn global view Cassini",
+    "fit": "contain",
+    "camera": "zoom_out",
+    "nasa_id": "PIA05391"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Earth se nau guna chauda, phir bhi halka!",
+   "speech": "[excited] Earth से नौ गुना चौड़ा, फिर भी हल्का!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "compare",
+     "a": {
+      "label": "EARTH",
+      "size": 1,
+      "look": "planet"
+     },
+     "b": {
+      "label": "SATURN",
+      "size": 9,
+      "look": "ring_planet"
+     }
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Wajah? Yeh zyada tar gas hai, patthar nahi.",
+   "speech": "[curious] वजह? ये ज़्यादा तर gas है, पत्थर नहीं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn atmosphere clouds Cassini",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 5,
+   "role": "reveal",
+   "delivery": "excited",
+   "narration": "Paani ka wazan ek, Saturn ka sirf aadha-sa.",
+   "speech": "[excited] पानी का वज़न एक, Saturn का सिर्फ़ आधा-सा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "DENSITY (g/cm3)",
+     "unit": "g/cm3",
+     "items": [
+      {
+       "label": "SATURN",
+       "value": 0.69
+      },
+      {
+       "label": "PAANI",
+       "value": 1
+      },
+      {
+       "label": "EARTH",
+       "value": 5.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Matlab Saturn ek bada sa pool toy hai.",
+   "speech": "[laughs] मतलब Saturn एक बड़ा सा pool toy है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "saturn",
+       "mood": "cool",
+       "say": "Main toh float karta hoon"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "POOL TOY"
+   }
+  },
+  {
+   "id": 7,
+   "role": "twist",
+   "delivery": "normal",
+   "narration": "Bas ek problem: itna bada bathtub kahan se laoge?",
+   "speech": "[sarcastic] बस एक problem: इतना बड़ा bathtub कहाँ से लाओगे?",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn rings Cassini backlit",
+    "fit": "contain",
+    "camera": "zoom_out",
+    "nasa_id": "PIA17144"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Uska bill dekh ke tumhara ghar bik jaayega.",
+   "speech": "[laughs] उसका bill देख के तुम्हारा घर बिक जाएगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "earth",
+       "mood": "scared",
+       "say": "Paani ka bill?!"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Aur Saturn pe khade nahi ho paoge, surface hi nahi hai.",
+   "speech": "[serious] और Saturn पे खड़े नहीं हो पाओगे, surface ही नहीं है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn storm north pole hexagon",
+    "fit": "cover",
+    "camera": "pan_up"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Neeche jaoge toh dabaav aur garmi kuchal denge.",
+   "speech": "[whispers] नीचे जाओगे तो दबाव और गर्मी कुचल देंगे।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn Cassini atmosphere",
+    "fit": "cover",
+    "camera": "pan_left",
+    "nasa_id": "PIA06507"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Saturn ko kis cheez mein tairaoge? Ek word mein batao!",
+   "speech": "[curious] Saturn को किस चीज़ में तैराओगे? एक word में बताओ!",
+   "on_screen_text": "*SATURN* KAHAN TAIREGA?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Saturn rings Cassini",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "PIA14934"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Saturn Paani Pe Tairega? NASA Ka Sach 🪐",
+  "instagram_caption": "Saturn paani pe tairega, bhai! 🪐\n\nItna bada planet, phir bhi paani se halka. Bathtub ka bill end mein, ghar bik jayega 😂\n\nSaturn ko kahan tairaoge? Comment karo 👇\nSend karo us dost ko jo bathtub mein bhi overthink karta hai 😂",
+  "description": "Saturn ki average density lagbhag 0.69 g/cm3 hai, yaani paani se kam. Isliye kaafi bade bathtub mein Saturn tair sakta hai. Yeh zyada tar hydrogen aur helium gas hai.\nSources: NASA, Sky at Night.",
+  "pinned_comment": "Saturn ko kahan tairaoge? A) Bathtub B) Samundar C) Chai ka cup. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#saturn",
+   "#saturnfacts",
+   "#planets",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

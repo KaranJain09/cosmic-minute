@@ -634,6 +634,32 @@
       "created_at": "2026-12-09T22:47:13.974633Z",
       "duration_sec": 35.9,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 44,
+      "title": "NASA Ka Mars Odyssey Ab Band Ho Gaya",
+      "topic": "News: NASA announced Dec 8, 2026 that the 2001 Mars Odyssey orbiter ended its mission after ~25 years (record longest at Mars) after a reaction wheel failed and fuel was nearly gone.",
+      "angle": "news",
+      "hook": "NASA ka Mars wala robot band ho gaya!",
+      "cliffhanger_question": "Odyssey ko retirement mein kya milna chahiye? Ek word!",
+      "summary": "News reel: NASA ended the 25-year Mars Odyssey orbiter mission on Dec 8, 2026 after a reaction wheel failure and almost no fuel.",
+      "script_file": "scripts/episode_44.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-10T22:47:11.989334Z"
+    },
+    {
+      "episode_number": 45,
+      "title": "Saturn Paani Pe Tairega, Bhai",
+      "topic": "Evergreen: Saturn's average density (~0.69 g/cm3) is less than water, so in a big enough bathtub it would float; it is mostly hydrogen and helium gas, with no solid surface.",
+      "angle": "evergreen",
+      "hook": "Saturn paani pe tairega, bhai!",
+      "cliffhanger_question": "Saturn ko kis cheez mein tairaoge? Ek word mein batao!",
+      "summary": "Evergreen reel: Saturn is less dense than water so it would float in a big enough bathtub.",
+      "script_file": "scripts/episode_45.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-10T22:47:11.989497Z"
     }
   ]
 }

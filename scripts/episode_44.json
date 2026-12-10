@@ -1,0 +1,248 @@
+{
+ "episode_number": 44,
+ "series_title": "cosmic_lifeee",
+ "title": "NASA Ka Mars Odyssey Ab Band Ho Gaya",
+ "slug": "mars-odyssey-ends",
+ "topic": "News: NASA announced Dec 8, 2026 that the 2001 Mars Odyssey orbiter ended its mission after ~25 years (record longest at Mars) after a reaction wheel failed and fuel was nearly gone.",
+ "angle": "news",
+ "sources": [
+  "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+  "https://www.livescience.com/space/mars/nasa-shuts-down-mars-odyssey-orbiter-after-historic-25-year-mission",
+  "https://www.sciencetimes.com/articles/63031/20261210/nasa-shuts-down-mars-odyssey-orbiter-mission-after-25-years-exploring-red-planet.htm"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "NASA ka Mars wala robot band ho gaya!",
+   "score": 20
+  },
+  {
+   "line": "Mars pe NASA ka sabse purana dost gaya!",
+   "score": 19
+  },
+  {
+   "line": "Paccis saal baad NASA ne retire kar diya!",
+   "score": 18
+  },
+  {
+   "line": "NASA ne Mars ka postman retire kar diya!",
+   "score": 19
+  },
+  {
+   "line": "Mars ka record-holder ab band ho gaya!",
+   "score": 17
+  }
+ ],
+ "hook": "NASA ka Mars wala robot band ho gaya!",
+ "title_card": "ODYSSEY BAND",
+ "hook_tag": "END MEIN RETIREMENT",
+ "cliffhanger_question": "Odyssey ko retirement mein kya milna chahiye? Ek word!",
+ "summary": "News reel: NASA ended the 25-year Mars Odyssey orbiter mission on Dec 8, 2026 after a reaction wheel failure and almost no fuel.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "NASA ka Mars wala robot band ho gaya!",
+   "speech": "[shocked] NASA का Mars वाला robot बंद हो गया!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars Odyssey orbiter spacecraft",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA04816"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Naam tha Mars Odyssey, launch hua 2001 mein.",
+   "speech": "[curious] नाम था Mars Odyssey, launch हुआ 2001 में।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "2001 Mars Odyssey spacecraft artist concept",
+    "fit": "contain",
+    "camera": "zoom_out"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Paccis saal Mars ke chakkar, sabse lamba record!",
+   "speech": "[excited] पच्चीस साल Mars के चक्कर, सबसे लंबा record!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 25,
+     "label": "SAAL MARS PE"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Isne Mars ke neeche jamaa barf wala paani dhoondha.",
+   "speech": "[curious] इसने Mars के नीचे जमा बर्फ़ वाला पानी ढूँढा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars water ice map Odyssey",
+    "fit": "cover",
+    "camera": "pan_right",
+    "nasa_id": "PIA26045"
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Rovers ka postman bhi yehi tha, bina chhutti.",
+   "speech": "[laughs] Rovers का postman भी यही था, बिना छुट्टी।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars rover Curiosity",
+    "fit": "cover",
+    "camera": "pan_left",
+    "nasa_id": "PIA17068"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Paccis saal kaam, ek bhi hike nahi mila!",
+   "speech": "[sarcastic] पच्चीस साल काम, एक भी hike नहीं मिला!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "astronaut",
+       "mood": "sad",
+       "say": "Appraisal kab?"
+      },
+      {
+       "who": "mars",
+       "mood": "smug",
+       "say": "Mujhe kya pata"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "NO HIKE"
+   }
+  },
+  {
+   "id": 7,
+   "role": "twist",
+   "delivery": "shock",
+   "narration": "Phir ek reaction wheel kharab ho gaya.",
+   "speech": "[shocked] फिर एक reaction wheel ख़राब हो गया।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars orbiter spacecraft in orbit",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "serious",
+   "narration": "Fuel bhi bas ek-do din ka bacha tha.",
+   "speech": "[serious] Fuel भी बस एक-दो दिन का बचा था।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars Reconnaissance Orbiter Mars orbit",
+    "fit": "cover",
+    "camera": "pan_up"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Toh NASA ne bheja aakhri command: ab retire ho jao.",
+   "speech": "[sighs] तो NASA ने भेजा आख़िरी command: अब retire हो जाओ।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "astronaut",
+       "mood": "sad",
+       "say": "Alvida, dost"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Ab woh bina control ke Mars ke upar ghoomta rahega.",
+   "speech": "[curious] अब वो बिना control के Mars के ऊपर घूमता रहेगा।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars from orbit surface",
+    "fit": "cover",
+    "camera": "pan_left",
+    "nasa_id": "PIA22115"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Odyssey ko retirement mein kya milna chahiye? Ek word!",
+   "speech": "[curious] Odyssey को retirement में क्या मिलना चाहिए? एक word!",
+   "on_screen_text": "*RETIRE* GIFT?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Mars planet",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "PIA01253"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Mars Odyssey Band: NASA Ka 25 Saal Purana Robot? 🔴",
+  "instagram_caption": "NASA ka Mars wala robot band ho gaya! 🔴\n\nPaccis saal, ek bhi chhutti nahi. Retirement ka twist end mein, aur hike toh mila hi nahi 😂\n\nOdyssey ko kya gift dein? Comment karo 👇\nSend karo us dost ko jo 25 saal se bina hike ke kaam kar raha hai 😂",
+  "description": "NASA ne 8 December 2026 ko 2001 Mars Odyssey orbiter ka mission khatam kiya. 25 saal se zyada Mars pe kaam karne ke baad reaction wheel kharab hua aur fuel bahut kam bacha tha. Odyssey ne Mars pe barf wala paani dhoondha aur rovers ke messages Earth tak pahunchaye.\nSources: NASA, Live Science, Science Times.",
+  "pinned_comment": "Odyssey ko retirement mein kya milna chahiye? A) Chai B) Hike C) Mars pe plot. Mera vote B 😂 Tumhara?",
+  "hashtags": [
+   "#marsodyssey",
+   "#nasa",
+   "#mars",
+   "#space",
+   "#astronomy",
+   "#news",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

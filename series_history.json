@@ -644,9 +644,11 @@
       "cliffhanger_question": "Odyssey ko retirement mein kya milna chahiye? Ek word!",
       "summary": "News reel: NASA ended the 25-year Mars Odyssey orbiter mission on Dec 8, 2026 after a reaction wheel failure and almost no fuel.",
       "script_file": "scripts/episode_44.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-10T22:47:11.989334Z"
+      "output_file": "upload videos/ep_044_mars-odyssey-ends.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-10T22:47:11.989334Z",
+      "duration_sec": 35.2,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 45,
@@ -657,9 +659,11 @@
       "cliffhanger_question": "Saturn ko kis cheez mein tairaoge? Ek word mein batao!",
       "summary": "Evergreen reel: Saturn is less dense than water so it would float in a big enough bathtub.",
       "script_file": "scripts/episode_45.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-10T22:47:11.989497Z"
+      "output_file": "upload videos/ep_045_saturn-floats.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-10T22:47:11.989497Z",
+      "duration_sec": 34.13,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

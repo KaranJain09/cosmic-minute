@@ -673,10 +673,12 @@
       "cliffhanger_question": "Is jodi ka naam kya rakhein? Ek word batao!",
       "summary": "News reel: Chandra confirmed a record-tight pair of supermassive black holes ~570 light-years apart in the early universe (Dec 9, 2026).",
       "script_file": "scripts/episode_46.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_046_black-hole-pair.mp4",
+      "status": "rendered",
       "angle": "news",
-      "created_at": "2026-12-11T22:37:20.311144+00:00"
+      "created_at": "2026-12-11T22:37:20.311144+00:00",
+      "duration_sec": 36.07,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 47,
@@ -686,10 +688,12 @@
       "cliffhanger_question": "Agle chakkar mein insaan kahan hoga? Ek word batao!",
       "summary": "Evergreen reel: one galactic year is ~230 million years; the Sun has done ~20 laps around the Milky Way.",
       "script_file": "scripts/episode_47.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_047_galactic-year.mp4",
+      "status": "rendered",
       "angle": "evergreen",
-      "created_at": "2026-12-11T22:37:20.311292+00:00"
+      "created_at": "2026-12-11T22:37:20.311292+00:00",
+      "duration_sec": 34.77,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

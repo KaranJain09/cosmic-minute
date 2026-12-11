@@ -1,0 +1,255 @@
+{
+ "episode_number": 46,
+ "series_title": "cosmic_lifeee",
+ "title": "Do Black Hole Ki Jodi Pakdi Gayi",
+ "slug": "black-hole-pair",
+ "topic": "News: On Dec 9, 2026 NASA's Chandra confirmed two growing supermassive black holes only ~570 light-years apart in lensed system MG B2016+112, seen when the universe was ~2 billion years old; one is hidden behind gas; not yet gravitationally bound.",
+ "angle": "news",
+ "sources": [
+  "https://chandra.si.edu/press/26_releases/press_120926.html",
+  "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+  "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "NASA ne pakdi black holes ki jodi!",
+   "score": 21
+  },
+  {
+   "line": "Do black hole ek hi flat mein!",
+   "score": 20
+  },
+  {
+   "line": "Sirf 570 light-years door hain yeh do!",
+   "score": 18
+  },
+  {
+   "line": "NASA ko mile do chhupe monster!",
+   "score": 18
+  },
+  {
+   "line": "Black holes ki shaadi pakdi gayi!",
+   "score": 17
+  }
+ ],
+ "hook": "NASA ne pakdi black holes ki jodi!",
+ "title_card": "BLACK HOLE JODI",
+ "hook_tag": "END MEIN FLAT SHARE",
+ "cliffhanger_question": "Is jodi ka naam kya rakhein? Ek word batao!",
+ "summary": "News reel: Chandra confirmed a record-tight pair of supermassive black holes ~570 light-years apart in the early universe (Dec 9, 2026).",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "NASA ne pakdi black holes ki jodi!",
+   "speech": "[shocked] NASA ने पकड़ी black holes की जोड़ी!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole accretion disk",
+    "fit": "contain",
+    "camera": "zoom_in"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Do monster black hole, bas 570 light-years door.",
+   "speech": "[curious] दो monster black hole, बस पाँच सौ सत्तर light-years दूर।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 570,
+     "label": "LIGHT-YEARS APART"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Space ke hisaab se yeh padosi hain, bhai.",
+   "speech": "[laughs] Space के हिसाब से ये पड़ोसी हैं, भाई।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "galaxy merger Hubble",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Chandra X-ray telescope ne confirm kiya.",
+   "speech": "[excited] Chandra X-ray telescope ने confirm किया।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Cassiopeia A Chandra supernova remnant",
+    "fit": "contain",
+    "camera": "zoom_out",
+    "nasa_id": "9907459"
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Ek black hole gas ke parde mein chhupa tha.",
+   "speech": "[whispers] एक black hole gas के परदे में छुपा था।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "quasar black hole gas",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Pehle laga tha, yeh ek hi ka jet hai.",
+   "speech": "[sarcastic] पहले लगा था, ये एक ही का jet है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "black_hole",
+       "mood": "smug",
+       "say": "Main akela hoon!"
+      },
+      {
+       "who": "black_hole",
+       "mood": "cool",
+       "say": "Jhooth mat bol"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "eyes",
+    "text": "SUS"
+   }
+  },
+  {
+   "id": 7,
+   "role": "reveal",
+   "delivery": "shock",
+   "narration": "Roshni tab nikli jab universe do arab saal ka tha.",
+   "speech": "[shocked] रोशनी तब निकली जब universe दो अरब साल का था।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Hubble Ultra Deep Field galaxies",
+    "fit": "cover",
+    "camera": "zoom_in"
+   }
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Do black hole, ek flat, jaise do rishtedaar.",
+   "speech": "[laughs] दो black hole, एक flat, जैसे दो रिश्तेदार।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "black_hole",
+       "mood": "angry",
+       "say": "Meri jagah hai!"
+      },
+      {
+       "who": "black_hole",
+       "mood": "smug",
+       "say": "Rent kaun dega?"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 9,
+   "role": "twist",
+   "delivery": "serious",
+   "narration": "Scientists sochte hain, ek din yeh takraa sakte hain.",
+   "speech": "[curious] Scientists सोचते हैं, एक दिन ये टकरा सकते हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Black Holes Collide",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "GSFC_20171208_Archive_e000415"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Tab poore space mein lehrein uthengi.",
+   "speech": "[whispers] तब पूरे space में लहरें उठेंगी।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole with jet",
+    "fit": "cover",
+    "camera": "pan_up",
+    "nasa_id": "PIA22085"
+   },
+   "sticker": {
+    "kind": "fire",
+    "text": "BAWAAL"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Is jodi ka naam kya rakhein? Ek word batao!",
+   "speech": "[curious] इस जोड़ी का नाम क्या रखें? एक word बताओ!",
+   "on_screen_text": "*JODI* KA NAAM?",
+   "visual": {
+    "backend": "nasa",
+    "query": "black hole accretion disk",
+    "fit": "contain",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Chandra Ne Pakdi Black Holes Ki Jodi? NASA 🕳️",
+  "instagram_caption": "NASA ne pakdi black holes ki jodi! 🕳️\n\nDo monster, sirf 570 light-years door, aur ek toh gas ke parde mein chhupa tha. Flat share ka drama end mein 😂\n\nInka naam kya rakhein? Comment karo 👇\nSend karo us dost ko jo rent ke liye roommate dhoondh raha hai 😂",
+  "description": "NASA ke Chandra X-ray Observatory ne 9 December 2026 ko confirm kiya ki MG B2016+112 system mein do supermassive black hole sirf lagbhag 570 light-years door hain. Roshni tab nikli thi jab universe lagbhag do arab saal ka tha. Scientists ke hisaab se abhi yeh ek doosre se bandhe nahi hain.\nSources: NASA/Chandra, Phys.org.",
+  "pinned_comment": "Is jodi ka naam kya rakhein? A) Kaala-Kaali B) Flatmates C) Dono Rishtedaar. Mera vote B 😂 Tumhara?",
+  "hashtags": [
+   "#blackhole",
+   "#chandra",
+   "#supermassiveblackhole",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

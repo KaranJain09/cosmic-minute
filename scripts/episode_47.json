@@ -1,0 +1,249 @@
+{
+ "episode_number": 47,
+ "series_title": "cosmic_lifeee",
+ "title": "Sooraj Ka Ek Saal 23 Crore Saal Ka",
+ "slug": "galactic-year",
+ "topic": "Evergreen: the Sun orbits the Milky Way's centre once every ~225-250 million years (a galactic year) at ~230 km/s (~830,000 km/h); ~20 laps so far; last at this point, early dinosaurs were appearing; humans are well under 1% of one lap.",
+ "angle": "evergreen",
+ "sources": [
+  "https://science.nasa.gov/universe/galaxies/milky-way/",
+  "https://www.space.com/galactic-year",
+  "https://www.britannica.com/science/galactic-year"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Sooraj ka ek saal, lagbhag 23 crore saal!",
+   "score": 21
+  },
+  {
+   "line": "Tum Milky Way mein 8 lakh kmph ghoom rahe ho!",
+   "score": 19
+  },
+  {
+   "line": "Last baar yahan dinosaur the!",
+   "score": 19
+  },
+  {
+   "line": "Sooraj bhi ghoomta hai, 23 crore saal mein!",
+   "score": 17
+  },
+  {
+   "line": "Tumhari galaxy tumhe ghuma rahi hai!",
+   "score": 16
+  }
+ ],
+ "hook": "Sooraj ka ek saal, lagbhag 23 crore saal!",
+ "title_card": "SOORAJ KA SAAL",
+ "hook_tag": "DINOSAUR WALA TWIST",
+ "cliffhanger_question": "Agle chakkar mein insaan kahan hoga? Ek word batao!",
+ "summary": "Evergreen reel: one galactic year is ~230 million years; the Sun has done ~20 laps around the Milky Way.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "Sooraj ka ek saal, lagbhag 23 crore saal!",
+   "speech": "[shocked] सूरज का एक साल, लगभग तेईस करोड़ साल!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way galaxy spiral",
+    "fit": "contain",
+    "camera": "zoom_in"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Sooraj poori Milky Way ke center ka chakkar lagata hai.",
+   "speech": "[curious] सूरज पूरी Milky Way के center का चक्कर लगाता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way galactic center",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Ek chakkar mein lagte hain 23 crore saal.",
+   "speech": "[excited] एक चक्कर में लगते हैं तेईस करोड़ साल।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 230000000,
+     "label": "SAAL EK CHAKKAR"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Raftaar? Lagbhag aath lakh kilometre per ghanta!",
+   "speech": "[shocked] रफ़्तार? लगभग आठ लाख किलोमीटर per घंटा!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "SPEED (KM/H)",
+     "unit": "km/h",
+     "items": [
+      {
+       "label": "JET",
+       "value": 900
+      },
+      {
+       "label": "ROCKET",
+       "value": 40000
+      },
+      {
+       "label": "SOORAJ",
+       "value": 828000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Last time yahan the, toh dinosaur abhi shuru ho rahe the.",
+   "speech": "[curious] Last time यहाँ थे, तो dinosaur अभी शुरू हो रहे थे।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Sun solar flare SDO",
+    "fit": "cover",
+    "camera": "zoom_out"
+   },
+   "sticker": {
+    "kind": "shock",
+    "text": "DINOSAUR ERA"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Sooraj ab tak lagbhag 20 chakkar laga chuka hai.",
+   "speech": "[excited] सूरज अब तक लगभग बीस चक्कर लगा चुका है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "sun",
+       "mood": "cool",
+       "say": "Bees baar, bhai"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 7,
+   "role": "twist",
+   "delivery": "serious",
+   "narration": "Insaan ka time? Ek chakkar ka ek percent bhi nahi.",
+   "speech": "[sarcastic] इंसान का time? एक चक्कर का एक percent भी नहीं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth from space night",
+    "fit": "cover",
+    "camera": "zoom_in"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Matlab hum cosmos ke naye joiner hain, probation wale.",
+   "speech": "[laughs] मतलब हम cosmos के नए joiner हैं, probation वाले।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "earth",
+       "mood": "scared",
+       "say": "Mera appraisal?"
+      },
+      {
+       "who": "sun",
+       "mood": "smug",
+       "say": "Pehle 20 saal"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "PROBATION"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Aur is raftaar mein kisi ne seat belt nahi lagayi.",
+   "speech": "[sarcastic] और इस रफ़्तार में किसी ने seat belt नहीं लगाई।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way night sky over observatory",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 10,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Agle chakkar mein insaan kahan hoga? Ek word batao!",
+   "speech": "[curious] अगले चक्कर में इंसान कहाँ होगा? एक word बताओ!",
+   "on_screen_text": "*AGLA* CHAKKAR?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way galaxy spiral",
+    "fit": "contain",
+    "camera": "zoom_in"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Sooraj Ka Ek Saal Kitna Lamba Hota Hai? NASA 🌌",
+  "instagram_caption": "Sooraj ka ek saal, lagbhag 23 crore saal! 🌌\n\nMilky Way ka ek chakkar, aur last baar yahan dinosaur abhi shuru hue the. Insaan toh probation pe hain 😂\n\nInsaan agle chakkar mein kahan hoga? Comment karo 👇\nSend karo us dost ko jo har cheez mein late aata hai 😂",
+  "description": "Sooraj Milky Way ke center ka ek chakkar lagbhag 23 crore saal mein poora karta hai, ise galactic year kehte hain. Uski raftaar lagbhag 8 lakh km per ghanta hai. Scientists ke hisaab se woh ab tak lagbhag 20 chakkar laga chuka hai.\nSources: NASA, Space.com, Britannica.",
+  "pinned_comment": "Agle chakkar mein insaan kahan hoga? A) Mars B) Mars pe EMI C) Gaayab. Mera vote B 😂 Tumhara?",
+  "hashtags": [
+   "#galacticyear",
+   "#milkyway",
+   "#sun",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

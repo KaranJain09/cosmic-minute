@@ -694,6 +694,32 @@
       "created_at": "2026-12-11T22:37:20.311292+00:00",
       "duration_sec": 34.77,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 48,
+      "title": "Saal Ka Last Meteor Shower, Chaand Villain",
+      "topic": "Event: Ursid meteor shower peaks Dec 21-22, 2026 (~10 meteors/hour, parent comet 8P/Tuttle); a nearly full supermoon (full moon 01:28 UTC Dec 24) washes out faint meteors; best before dawn when the Moon is low.",
+      "angle": "event",
+      "hook": "Saal ka last meteor shower, Chaand villain!",
+      "cliffhanger_question": "Chaand ya meteor, kaun jeetega? Ek word batao!",
+      "summary": "Event reel: Ursids peak Dec 21-22 but a near-full supermoon drowns faint meteors; watch before dawn.",
+      "script_file": "scripts/episode_48.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-12T22:38:28.814139Z"
+    },
+    {
+      "episode_number": 49,
+      "title": "Venus Pe Din, Saal Se Lamba Hota Hai",
+      "topic": "Evergreen: Venus rotates once in ~243 Earth days (sidereal) but orbits the Sun in ~225 Earth days, so its rotation is longer than its year; it spins backwards so the Sun rises in the west; sunrise-to-sunrise (solar day) is ~117 Earth days; surface ~465C.",
+      "angle": "evergreen",
+      "hook": "Venus pe din, saal se lamba hota hai!",
+      "cliffhanger_question": "Venus pe rehna padta toh? Ek word batao!",
+      "summary": "Evergreen reel: Venus spins once in 243 Earth days, longer than its 225-day year; Sun rises in the west; sunrise to sunrise ~117 days.",
+      "script_file": "scripts/episode_49.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-12T22:38:28.814139Z"
     }
   ]
 }

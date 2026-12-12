@@ -1,0 +1,268 @@
+{
+ "episode_number": 49,
+ "series_title": "cosmic_lifeee",
+ "title": "Venus Pe Din, Saal Se Lamba Hota Hai",
+ "slug": "venus-day-longer-than-year",
+ "topic": "Evergreen: Venus rotates once in ~243 Earth days (sidereal) but orbits the Sun in ~225 Earth days, so its rotation is longer than its year; it spins backwards so the Sun rises in the west; sunrise-to-sunrise (solar day) is ~117 Earth days; surface ~465C.",
+ "angle": "evergreen",
+ "sources": [
+  "https://science.nasa.gov/venus/facts",
+  "https://spaceplace.nasa.gov/all-about-venus/",
+  "https://www.rmg.co.uk/explore/interesting-facts-about-venus"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Venus pe din, saal se lamba hota hai!",
+   "score": 21
+  },
+  {
+   "line": "Venus pe Sooraj pashchim se ugta hai!",
+   "score": 18
+  },
+  {
+   "line": "Venus ka Monday kabhi khatam nahi hota!",
+   "score": 19
+  },
+  {
+   "line": "Venus pe ek din = 243 din!",
+   "score": 16
+  },
+  {
+   "line": "Venus pe saal pehle khatam, din baad mein!",
+   "score": 18
+  }
+ ],
+ "hook": "Venus pe din, saal se lamba hota hai!",
+ "title_card": "DIN > SAAL",
+ "hook_tag": "LAST TWIST PAGAL",
+ "cliffhanger_question": "Venus pe rehna padta toh? Ek word batao!",
+ "summary": "Evergreen reel: Venus spins once in 243 Earth days, longer than its 225-day year; Sun rises in the west; sunrise to sunrise ~117 days.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "Venus pe din, saal se lamba hota hai!",
+   "speech": "[shocked] Venus पे दिन, साल से लंबा होता है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Venus surface",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "S91-50687"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Venus ko ek baar ghoomne mein lagte do sau taintalis din",
+   "speech": "[curious] Venus को एक बार घूमने में लगते दो सौ तैंतालीस दिन।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 243,
+     "label": "DIN EK GHOOMNA"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Aur Sooraj ka ek chakkar? Sirf do sau pachchis din.",
+   "speech": "[excited] और सूरज का एक चक्कर? सिर्फ़ दो सौ पच्चीस दिन।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "bars",
+     "title": "DIN (EARTH)",
+     "unit": "din",
+     "items": [
+      {
+       "label": "VENUS KA SAAL",
+       "value": 225
+      },
+      {
+       "label": "VENUS KA GHOOMNA",
+       "value": 243
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Matlab saal khatam, aur din abhi chal raha hai!",
+   "speech": "[laughs] मतलब साल ख़तम, और दिन अभी चल रहा है!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "sun",
+       "mood": "cool",
+       "say": "Happy new year"
+      },
+      {
+       "who": "alien",
+       "mood": "dizzy",
+       "say": "Subah kahan hai?"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "MONDAY HAI"
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Woh ulta bhi ghoomta hai, Sooraj pashchim se ugta hai.",
+   "speech": "[shocked] वो उल्टा भी घूमता है, सूरज पश्चिम से उगता है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "media": "video",
+    "query": "Venus",
+    "fit": "cover",
+    "nasa_id": "GSFC_20140911_Venus_m11440_Ionospheric"
+   }
+  },
+  {
+   "id": 6,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Upar se garmi chaar sau paintheis degree.",
+   "speech": "[sighs] ऊपर से गर्मी चार सौ पैंसठ degree।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 465,
+     "label": "DEGREE CELSIUS"
+    }
+   }
+  },
+  {
+   "id": 7,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Oven bhi bolega, bhai, itni garmi mujhse nahi hoti.",
+   "speech": "[sarcastic] oven भी बोलेगा, भाई, इतनी गर्मी मुझसे नहीं होती।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "sun",
+       "mood": "smug",
+       "say": "Mera bhi bada"
+      },
+      {
+       "who": "earth",
+       "mood": "scared",
+       "say": "Main toh pighal jaun"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "fire",
+    "text": "OVEN OFF"
+   }
+  },
+  {
+   "id": 8,
+   "role": "twist",
+   "delivery": "serious",
+   "narration": "Waise sunrise se sunrise lagbhag ek sau satrah din.",
+   "speech": "[serious] वैसे sunrise से sunrise लगभग एक सौ सत्रह दिन।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Venus Magellan",
+    "fit": "contain",
+    "camera": "zoom_out",
+    "nasa_id": "PIA00248"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Phir bhi log ise Earth ki twin bolte hain!",
+   "speech": "[sarcastic] फिर भी लोग इसे Earth की twin बोलते हैं!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "earth",
+       "mood": "cool",
+       "say": "Twin? Kaun?"
+      },
+      {
+       "who": "moon",
+       "mood": "laugh",
+       "say": "Rishta wapas lo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 10,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Venus pe rehna padta toh? Ek word batao!",
+   "speech": "[curious] Venus पे रहना पड़ता तो? एक word बताओ!",
+   "on_screen_text": "*VENUS* PE RAHOGE?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Venus",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "PIA13001"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Venus Pe Din Saal Se Lamba Kyun Hai? NASA 🪐",
+  "instagram_caption": "Venus pe din, saal se lamba hota hai! 🪐\n\nVenus ghoomta bhi ulta hai, aur wahan Sooraj pashchim se ugta hai. Twist end mein hai, Monday wahan khatam hi nahi hota 😂\n\nVenus pe rehna padta toh? Comment karo 👇\nSend karo us dost ko jo Monday se nafrat karta hai 😂",
+  "description": "Venus apni axis par ek baar ghoomne mein lagbhag 243 Earth days leta hai, jabki Sooraj ka ek chakkar lagbhag 225 din mein poora karta hai. Woh ulta ghoomta hai, isliye Sooraj wahan pashchim se ugta hai. Sunrise se sunrise lagbhag 117 din. Surface ka temperature lagbhag 465 degree Celsius.\nSources: NASA, Royal Museums Greenwich.",
+  "pinned_comment": "Venus pe rehna padta toh? A) Ek din bhi nahi B) Monday skip karta C) AC leke jaata. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#venus",
+   "#nasa",
+   "#planet",
+   "#space",
+   "#science",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

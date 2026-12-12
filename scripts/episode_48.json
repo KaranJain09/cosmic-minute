@@ -1,0 +1,258 @@
+{
+ "episode_number": 48,
+ "series_title": "cosmic_lifeee",
+ "title": "Saal Ka Last Meteor Shower, Chaand Villain",
+ "slug": "ursids-moon-villain",
+ "topic": "Event: Ursid meteor shower peaks Dec 21-22, 2026 (~10 meteors/hour, parent comet 8P/Tuttle); a nearly full supermoon (full moon 01:28 UTC Dec 24) washes out faint meteors; best before dawn when the Moon is low.",
+ "angle": "event",
+ "sources": [
+  "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/",
+  "https://www.rmg.co.uk/stories/space-astronomy/ursid-meteor-shower-when-where-see-it-uk",
+  "https://astronomia.ign.es/en/web/guest/ursidas",
+  "https://starwalk.space/ay/en/ursids"
+ ],
+ "trends": [],
+ "hook_options": [
+  {
+   "line": "Saal ka last meteor shower, Chaand villain!",
+   "score": 20
+  },
+  {
+   "line": "21 December ki raat, aasmaan se taare girenge!",
+   "score": 18
+  },
+  {
+   "line": "Sirf das shooting stars per ghanta, bas?",
+   "score": 16
+  },
+  {
+   "line": "Chaand ne meteor shower ka plot bigaad diya!",
+   "score": 19
+  },
+  {
+   "line": "Saal ka aakhri shower, aur Chaand toh spoiler hai!",
+   "score": 17
+  }
+ ],
+ "hook": "Saal ka last meteor shower, Chaand villain!",
+ "title_card": "CHAAND VILLAIN",
+ "hook_tag": "TIP END MEIN",
+ "cliffhanger_question": "Chaand ya meteor, kaun jeetega? Ek word batao!",
+ "summary": "Event reel: Ursids peak Dec 21-22 but a near-full supermoon drowns faint meteors; watch before dawn.",
+ "voice": {},
+ "scenes": [
+  {
+   "id": 1,
+   "role": "hook",
+   "delivery": "shock",
+   "narration": "Saal ka last meteor shower, Chaand villain!",
+   "speech": "[shocked] साल का last meteor shower, चाँद villain!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "meteor",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "NHQ202508030001"
+   },
+   "sfx": "boom"
+  },
+  {
+   "id": 2,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Ikkis-bais December ki raat, Ursids aa rahe hain.",
+   "speech": "[excited] इक्कीस-बाईस December की रात, Ursids आ रहे हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Perseid meteor",
+    "fit": "cover",
+    "camera": "pan_right",
+    "nasa_id": "NHQ202108110003"
+   }
+  },
+  {
+   "id": 3,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Yeh comet Tuttle ke bichhde hue tukde hain.",
+   "speech": "[curious] ये comet Tuttle के बिछड़े हुए टुकड़े हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "comet",
+    "fit": "cover",
+    "camera": "pan_right"
+   }
+  },
+  {
+   "id": 4,
+   "role": "build",
+   "delivery": "shock",
+   "narration": "Per ghanta sirf lagbhag das shooting stars!",
+   "speech": "[shocked] per घंटा सिर्फ़ लगभग दस shooting stars!",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "anim",
+    "anim": {
+     "type": "counter",
+     "value": 10,
+     "label": "METEOR PER GHANTA"
+    }
+   }
+  },
+  {
+   "id": 5,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Geminids ke saamne yeh bechare chhote bhai hain.",
+   "speech": "[laughs] Geminids के सामने ये बेचारे छोटे भाई हैं।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "asteroid",
+       "mood": "sad",
+       "say": "Main bhi chhota"
+      },
+      {
+       "who": "comet",
+       "mood": "smug",
+       "say": "Bhai ka bhai"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "laugh",
+    "text": "CHHOTA BHAI"
+   }
+  },
+  {
+   "id": 6,
+   "role": "twist",
+   "delivery": "serious",
+   "narration": "Aur chaubis December ko supermoon hai, bhai.",
+   "speech": "[sarcastic] और चौबीस December को supermoon है, भाई।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "supermoon",
+    "fit": "contain",
+    "camera": "zoom_in",
+    "nasa_id": "GSFC_20171208_Archive_e001433"
+   },
+   "sfx": "scratch"
+  },
+  {
+   "id": 7,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Matlab aasmaan mein Chaand ki tubelight on hai.",
+   "speech": "[laughs] मतलब आसमान में चाँद की tubelight on है।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "cartoon",
+    "cartoon": {
+     "type": "talk",
+     "cast": [
+      {
+       "who": "moon",
+       "mood": "smug",
+       "say": "Light bandh nahi"
+      },
+      {
+       "who": "comet",
+       "mood": "angry",
+       "say": "Meri entry!"
+      }
+     ]
+    }
+   },
+   "sticker": {
+    "kind": "skull",
+    "text": "TUBELIGHT"
+   }
+  },
+  {
+   "id": 8,
+   "role": "build",
+   "delivery": "normal",
+   "narration": "Dhundhle taare ghayab, sirf chamakdar meteor dikhenge.",
+   "speech": "[sighs] धुंधले तारे ग़ायब, सिर्फ़ चमकदार meteor दिखेंगे।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Milky Way night sky",
+    "fit": "cover",
+    "camera": "pan_left"
+   }
+  },
+  {
+   "id": 9,
+   "role": "build",
+   "delivery": "excited",
+   "narration": "Tip: Chaand ki chhaon mein khade ho jao.",
+   "speech": "[excited] Tip: चाँद की छाँव में खड़े हो जाओ।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Perseid meteor",
+    "fit": "cover",
+    "camera": "zoom_out",
+    "nasa_id": "NHQ202108110001"
+   }
+  },
+  {
+   "id": 10,
+   "role": "build",
+   "delivery": "curious",
+   "narration": "Subah se pehle dekho, jab Chaand neeche ho.",
+   "speech": "[curious] सुबह से पहले देखो, जब चाँद नीचे हो।",
+   "on_screen_text": null,
+   "visual": {
+    "backend": "nasa",
+    "query": "Earth at night ISS",
+    "fit": "cover",
+    "camera": "pan_up"
+   }
+  },
+  {
+   "id": 11,
+   "role": "cta",
+   "delivery": "question",
+   "narration": "Chaand ya meteor, kaun jeetega? Ek word batao!",
+   "speech": "[curious] चाँद या meteor, कौन जीतेगा? एक word बताओ!",
+   "on_screen_text": "*CHAAND* YA METEOR?",
+   "visual": {
+    "backend": "nasa",
+    "query": "Perseid meteor",
+    "fit": "cover",
+    "camera": "zoom_in",
+    "nasa_id": "NHQ202108110005"
+   },
+   "sfx": "ding"
+  }
+ ],
+ "upload": {
+  "youtube_title": "Ursids Meteor Shower 2026 Kab Dikhega? Chaand Villain 🌠",
+  "instagram_caption": "Saal ka last meteor shower, aur Chaand villain! 🌠\n\n21-22 December ko Ursids aa rahe hain, par supermoon ne sab bigaad diya. Ek tip end mein hai, dhyaan se dekho 😂\n\nChaand ya meteor, kaun jeetega? Comment karo 👇\nSend karo us dost ko jo hamesha spoiler deta hai 😂",
+  "description": "Ursids meteor shower 21-22 December 2026 ko peak par hoga, lagbhag 10 meteor per ghanta. Chaand lagbhag poora hoga (supermoon 24 December), isliye dhundhle meteor nahi dikhenge. Subah se pehle, Chaand neeche hone par dekhna best hai.\nSources: EarthSky, Royal Museums Greenwich, IGN.",
+  "pinned_comment": "Chaand ya meteor? A) Chaand B) Meteor C) Main toh so jaunga. Mera vote C 😂 Tumhara?",
+  "hashtags": [
+   "#ursids",
+   "#meteorshower",
+   "#supermoon",
+   "#space",
+   "#nasa",
+   "#astronomy",
+   "#hindi",
+   "#spacefactshindi",
+   "#sciencehindi"
+  ]
+ }
+}

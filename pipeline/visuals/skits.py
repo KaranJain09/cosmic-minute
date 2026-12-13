@@ -306,14 +306,14 @@ class SkitBackend(VisualBackend):
         for i in range(ctx.n_frames):
             t = i / ctx.fps
             frame = bg.copy().convert("RGBA")
-            y = 580
+            y = 520
             shown = [k for k, tt in enumerate(times) if t >= tt]
             for k in reversed(shown):  # newest on top
                 c = cards[k]
                 e = ease_out_back((t - times[k]) / 0.35)
                 yy = y - (1 - e) * 260
                 frame.alpha_composite(c, (int((W - c.width) / 2), int(yy)))
-                y += c.height - 20
+                y += c.height - 64
                 if y > 1080:
                     break
             yield frame.convert("RGB")

@@ -104,6 +104,60 @@ def compress_gaps(a: np.ndarray, sr: int, words: list, max_gap: float = 0.2, kee
     return res, [W(w.text, shift(w.start), shift(w.end)) for w in words]
 
 
+def trim_silences(a: np.ndarray, sr: int, words: list, max_sil: float = 0.22, keep: float = 0.13,
+                   thresh: float = 0.012) -> tuple[np.ndarray, list]:
+    """Cut real silences (measured on the audio, not the engine's word timings) longer than max_sil down to keep.
+
+    Word timings after each cut shift left by the removed amount."""
+    win = int(0.01 * sr)
+    if len(a) < win * 4:
+        return a, words
+    n = len(a) // win
+    rms = np.sqrt(np.mean(a[: n * win].reshape(n, win) ** 2, axis=1))
+    quiet = rms < thresh
+    cuts, i = [], 0
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]:
+                j += 1
+            dur = (j - i) * win / sr
+            if dur > max_sil and i > 0 and j < n:  # inner silences only
+                rem = dur - keep
+                mid = (i + j) / 2 * win
+                cuts.append((int(mid - rem * sr / 2), int(mid + rem * sr / 2)))
+            i = j
+        else:
+            i += 1
+    if not cuts:
+        return a, words
+    xf = int(0.008 * sr)
+    parts, prev = [], 0
+    for s, e in cuts:
+        parts.append(a[prev:s])
+        prev = e
+    parts.append(a[prev:])
+    out = parts[0]
+    for p in parts[1:]:
+        if len(out) > xf and len(p) > xf:
+            r = np.linspace(0, 1, xf, dtype=a.dtype)
+            p = p.copy()
+            p[:xf] = out[-xf:] * (1 - r) + p[:xf] * r
+            out = out[:-xf]
+        out = np.concatenate([out, p])
+
+    def shift(t: float) -> float:
+        d = 0.0
+        for s, e in cuts:
+            if t * sr >= e:
+                d += (e - s + xf) / sr
+            elif t * sr > s:
+                d += (t * sr - s) / sr
+        return max(0.0, t - d)
+    W = type(words[0]) if words else None
+    return out, [W(w.text, shift(w.start), max(shift(w.start), shift(w.end))) for w in words]
+
+
 def apply_bleeps(a: np.ndarray, sr: int, words: list, bleeps: set[int], freq: float = 1000.0) -> np.ndarray:
     """Replace the bleeped words' audio with a classic TV beep at a matching loudness."""
     if not bleeps:

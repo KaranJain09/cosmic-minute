@@ -19,7 +19,7 @@ from .ffmpeg import decode_audio, open_encoder
 from .metadata import write_caption_file
 from .tts import get_tts
 from .tts.base import relabel
-from .speech import TAG_RE as TAG_ONLY, apply_bleeps, caption_text, compress_gaps, drop_tag_words, spoken_text
+from .speech import TAG_RE as TAG_ONLY, apply_bleeps, caption_text, compress_gaps, drop_tag_words, spoken_text, trim_silences
 from .visuals import SceneCtx, get_visual
 from .visuals.cartoon import photo_face, talk_level
 from .visuals.overlay import SceneOverlay
@@ -93,6 +93,7 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
             a = apply_bleeps(a, sr, words, bleeps)
             if not joined:
                 a, words = compress_gaps(a, sr, words)  # no dead air inside a line
+                a, words = trim_silences(a, sr, words)
             words = relabel(words, caption_text(s["narration"]))
             # trim leading/trailing silence the engine adds (keep 40 ms); a one-take reel keeps its natural joins
             nz = np.nonzero(np.abs(a) > 0.003)[0]
@@ -270,6 +271,7 @@ def _voice_continuous(ep: dict, cfg: dict, engine: str, cache: Path, sr: int):
         return None
     a = decode_audio(path, sr)
     a, words = compress_gaps(a, sr, words, max_gap=0.24, keep=0.16)
+    a, words = trim_silences(a, sr, words)
     nz = np.nonzero(np.abs(a) > 0.003)[0]
     if len(nz):
         lead = max(0, nz[0] - int(0.04 * sr))

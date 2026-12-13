@@ -47,10 +47,11 @@ def upload_fields(ep: dict, cfg: dict) -> dict:
             f"Instagram: {ig_handle}\n\n{' '.join(tags[:5])}"
         ),
         "instagram_caption": (
-            f"{up['instagram_caption']}\n\nFollow {ig_handle} , roz ek naya space fact 🚀"
+            f"{up['instagram_caption']}\n\nFollow {ig_handle}, roz ek naya space fact 🚀"
             f"\n\n{' '.join(tags[:15])}"
         ),
         "pinned_comment": up["pinned_comment"],
+        "music": up.get("music_suggestion") or "Pick a trending audio in the app, volume about 30%",
         "hashtags": " ".join(tags),
     }
 
@@ -85,6 +86,9 @@ CAPTION:
 Follow {ig_handle}, roz ek naya space fact 🚀
 
 {ig_tags}
+
+=============== TRENDING AUDIO (add in the app, ~30% volume) ===============
+{up.get('music_suggestion') or 'Pick a trending audio in the app'}
 
 =============== PINNED COMMENT (both) ===============
 {up['pinned_comment']}

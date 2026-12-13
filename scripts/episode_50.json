@@ -16,7 +16,7 @@
     {
       "ref": "Delhi AQI stuck in 'very poor' (300+) this week",
       "source": "https://openthemagazine.com/india/delhi-aqi-stays-very-poor-at-330-as-winter-chill-sets-in",
-      "used_in_scene": 11
+      "used_in_scene": 10
     }
   ],
   "hook_options": [
@@ -45,7 +45,7 @@
   "hook": "Space mein bina suit ke, tum kitne second zinda rahoge?",
   "title_card": "KITNE SECOND?",
   "hook_tag": "ANSWER BEECH MEIN",
-  "answer_scene": 6,
+  "answer_scene": 5,
   "cliffhanger_question": "Abhi saans rok ke dekho, stopwatch on karke: kitne second hue?",
   "summary": "Survival format: without a suit you don't explode (skin holds), you swell, holding breath wrecks the lungs; about 15 s of consciousness (answer mid-reel); twist: NASA vacuum-chamber accident, last memory was saliva boiling on the tongue, he survived. Ending roast: Delhi AQI 'practice'.",
   "review": {
@@ -77,43 +77,26 @@
     {
       "id": 2,
       "role": "build",
-      "delivery": "excited",
-      "timer": 3,
-      "narration": "Teen, do, ek... 'turant phat jaoge', yahi socha na?",
-      "speech": "तीन, दो, एक... [laughs] 'तुरंत फट जाओगे', यही सोचा ना?",
-      "on_screen_text": "GUESS *KARO*",
-      "visual": {
-        "backend": "nasa",
-        "media": "video",
-        "query": "Earth views from the ISS",
-        "nasa_id": "NHQ_2020_1221_Earth Views",
-        "fit": "cover"
-      }
-    },
-    {
-      "id": 3,
-      "role": "build",
       "delivery": "normal",
-      "sfx": "scratch",
-      "narration": "Galat. Hollywood jhooth bolta hai, skin pakad ke rakhti hai.",
-      "speech": "[sarcastic] ग़लत. Hollywood झूठ बोलता है, skin पकड़ के रखती है.",
+      "narration": "Log sochte hain turant phat jaoge, movies ki tarah.",
+      "speech": "लोग सोचते हैं तुरंत फट जाओगे, movies की तरह.",
       "on_screen_text": null,
       "visual": {
         "backend": "cartoon",
         "cartoon": {
           "type": "reaction",
           "who": "astronaut",
-          "mood": "cool",
-          "say": "Skin hai, polythene nahi"
+          "mood": "scared",
+          "text": "MOVIES WALA SCENE?"
         }
       }
     },
     {
-      "id": 4,
+      "id": 3,
       "role": "build",
-      "delivery": "excited",
-      "narration": "Haan, gubbare ki tarah thoda phool zaroor jaoge.",
-      "speech": "[laughs] हाँ, गुब्बारे की तरह थोड़ा फूल ज़रूर जाओगे.",
+      "delivery": "normal",
+      "narration": "Par aisa nahi hota, body bas gubbare jaisi phoolti hai.",
+      "speech": "पर ऐसा नहीं होता, body बस गुब्बारे जैसी फूलती है.",
       "on_screen_text": null,
       "visual": {
         "backend": "cartoon",
@@ -135,32 +118,31 @@
       }
     },
     {
-      "id": 5,
+      "id": 4,
       "role": "twist",
       "delivery": "serious",
-      "narration": "Par saans roki, toh phephde phat jayenge.",
-      "speech": "[serious] पर साँस रोकी, तो फेफड़े फट जाएँगे.",
+      "narration": "Haan, saans roki toh phephde zaroor phat jaayenge.",
+      "speech": "[serious] हाँ, साँस रोकी तो फेफड़े ज़रूर फट जाएँगे.",
       "on_screen_text": "SAANS *MAT ROKNA*",
-      "sticker": {
-        "kind": "skull",
-        "text": "HERO MAT BANO",
-        "at": 0.45
-      },
       "visual": {
         "backend": "nasa",
         "query": "spacewalk astronaut ISS",
         "nasa_id": "iss006-307-012",
         "fit": "cover",
         "camera": "zoom_in"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "SAANS CHHODO",
+        "at": 0.45
       }
     },
     {
-      "id": 6,
+      "id": 5,
       "role": "reveal",
-      "delivery": "shock",
-      "sfx": "ding",
-      "narration": "Asli answer? Sirf pandrah second tak hosh rahega.",
-      "speech": "[shocked] असली answer? सिर्फ़ पंद्रह second तक होश रहेगा.",
+      "delivery": "excited",
+      "narration": "Toh asli answer? Sirf pandrah second tak hosh rahega.",
+      "speech": "[excited] तो असली answer? सिर्फ़ पंद्रह second तक होश रहेगा.",
       "on_screen_text": "SIRF *15* SECOND",
       "visual": {
         "backend": "nasa",
@@ -171,47 +153,48 @@
           "motion": "count"
         },
         "nasa_id": "iss023e057948"
-      }
+      },
+      "sfx": "ding"
     },
     {
-      "id": 7,
+      "id": 6,
       "role": "build",
       "delivery": "normal",
-      "narration": "Pandrah second... yaani tumhari ek reel jitna attention.",
-      "speech": "[sarcastic] पंद्रह second... यानी तुम्हारी एक reel जितना attention.",
+      "narration": "Yaani bas ek reel dekhne jitna time.",
+      "speech": "यानी बस एक reel देखने जितना time.",
       "on_screen_text": null,
       "visual": {
         "backend": "cartoon",
         "cartoon": {
           "type": "reaction",
           "who": "emoji",
-          "mood": "dizzy",
-          "text": "RELATABLE"
+          "mood": "shock",
+          "text": "ITNA HI?!"
         }
       }
     },
     {
-      "id": 8,
+      "id": 7,
       "role": "twist",
       "delivery": "serious",
-      "sfx": "riser",
-      "narration": "Ab darawna part: NASA ke test mein suit leak hua.",
-      "speech": "[serious] अब डरावना part: NASA के test में suit leak हुआ.",
-      "on_screen_text": "NASA *TEST* LEAK",
+      "narration": "Aur yeh sach mein hua hai, NASA ke ek test mein.",
+      "speech": "और ये सच में हुआ है, NASA के एक test में.",
+      "on_screen_text": "SACH MEIN *HUA*",
       "visual": {
         "backend": "nasa",
         "query": "vacuum chamber spacesuit test",
         "fit": "cover",
         "camera": "zoom_in",
         "nasa_id": "jsc2022e045234"
-      }
+      },
+      "sfx": "riser"
     },
     {
-      "id": 9,
+      "id": 8,
       "role": "reveal",
       "delivery": "shock",
-      "narration": "Uski aakhri yaad? Zubaan pe thook ubal raha tha.",
-      "speech": "[shocked] उसकी आख़िरी याद? ज़ुबान पे थूक उबल रहा था.",
+      "narration": "Suit leak hua, aakhri yaad thi zubaan pe ubalta thook.",
+      "speech": "Suit leak हुआ, आख़िरी याद थी ज़ुबान पे उबलता थूक.",
       "on_screen_text": null,
       "visual": {
         "backend": "cartoon",
@@ -224,11 +207,11 @@
       }
     },
     {
-      "id": 10,
+      "id": 9,
       "role": "build",
       "delivery": "normal",
-      "narration": "Hawa jaldi bhari, toh woh bach gaya.",
-      "speech": "[sighs] हवा जल्दी भरी, तो वो बच गया.",
+      "narration": "Hawa jaldi wapas bhari, isliye woh bach gaya.",
+      "speech": "हवा जल्दी वापस भरी, इसलिए वो बच गया.",
       "on_screen_text": "PHEW...",
       "visual": {
         "backend": "nasa",
@@ -239,23 +222,23 @@
       }
     },
     {
-      "id": 11,
+      "id": 10,
       "role": "cta",
       "delivery": "excited",
-      "narration": "Waise Delhi wale bina saaf hawa, roz practice kar rahe hain.",
-      "speech": "[laughs] वैसे Delhi वाले बिना साफ़ हवा, रोज़ practice कर रहे हैं.",
+      "narration": "Delhi wale toh bina saaf hawa, roz practice karte hain.",
+      "speech": "[playful] Delhi वाले तो बिना साफ़ हवा, रोज़ practice करते हैं.",
       "on_screen_text": "DELHI = *TRAINING*",
-      "sticker": {
-        "kind": "skull",
-        "text": "AQI 330",
-        "at": 0.5
-      },
       "visual": {
         "backend": "nasa",
         "query": "haze smoke northern India satellite",
         "fit": "contain",
         "camera": "zoom_in",
         "nasa_id": "PIA21100"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "AQI 330",
+        "at": 0.5
       }
     }
   ],
@@ -276,6 +259,7 @@
       "#sciencehindi",
       "#delhiaqi",
       "#shorts"
-    ]
+    ],
+    "music_suggestion": "Gozalo (Slowed): suspense build, minimal lyrics; or Bole Mora Kangna (Jhankar) for a funny contrast (both trending on Reels India: tracygram.com/instagram-trending-audio, insights.vaizle.com). Volume ~30%; before posting, tap the audio in Instagram and pick one with the trending arrow."
   }
 }

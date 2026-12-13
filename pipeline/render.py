@@ -19,7 +19,7 @@ from .ffmpeg import decode_audio, open_encoder
 from .metadata import write_caption_file
 from .tts import get_tts
 from .tts.base import relabel
-from .speech import apply_bleeps, caption_text, drop_tag_words, spoken_text
+from .speech import TAG_RE as TAG_ONLY, apply_bleeps, caption_text, compress_gaps, drop_tag_words, spoken_text
 from .visuals import SceneCtx, get_visual
 from .visuals.cartoon import photo_face, talk_level
 from .visuals.overlay import SceneOverlay
@@ -72,29 +72,37 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
         # config.yaml decides the engine; if it fails (no key, no credits) the fallback engine voices the whole reel
         engine = tts_override or cfg["tts"]["engine"]
         cache = resolve(cfg["paths"]["build_dir"]) / "cache" / "tts"
+        def voice(eng):
+            if cfg["tts"].get("continuous", True) and len(ep["scenes"]) > 1:
+                one = _voice_continuous(ep, cfg, eng, cache, sr)
+                if one is not None:
+                    return one, True
+            return _voice_scenes(ep, cfg, eng, cache), False
         try:
-            raw = _voice_scenes(ep, cfg, engine, cache)
+            raw, joined = voice(engine)
         except Exception as e:
             fb = cfg["tts"].get("fallback")
             if tts_override or not fb or fb == engine:
                 raise
             print(f"  ! {engine} voice failed ({str(e)[:160]}); using fallback voice '{fb}'")
             engine = fb
-            raw = _voice_scenes(ep, cfg, engine, cache)
+            raw, joined = voice(engine)
         clips, words_per_scene, n_frames = [], [], []
-        for s, (path, words, bleeps) in zip(ep["scenes"], raw):
-            a = decode_audio(path, sr)
+        for s, (src, words, bleeps) in zip(ep["scenes"], raw):
+            a = src if isinstance(src, np.ndarray) else decode_audio(src, sr)
             a = apply_bleeps(a, sr, words, bleeps)
+            if not joined:
+                a, words = compress_gaps(a, sr, words)  # no dead air inside a line
             words = relabel(words, caption_text(s["narration"]))
-            # trim leading/trailing silence the engine adds (keep 40 ms)
+            # trim leading/trailing silence the engine adds (keep 40 ms); a one-take reel keeps its natural joins
             nz = np.nonzero(np.abs(a) > 0.003)[0]
             lead = 0
-            if len(nz):
+            if len(nz) and not joined:
                 lead = max(0, nz[0] - int(0.04 * sr))
                 a = a[lead : nz[-1] + int(0.08 * sr)]
             shift = lead / sr
             words = [type(w)(w.text, max(0.0, w.start - shift), max(0.0, w.end - shift)) for w in words]
-            pad = float(s.get("pad_after", acfg.get("pad_after_default", 0.15)))
+            pad = 0.0 if joined else float(s.get("pad_after", acfg.get("pad_after_default", 0.15)))
             nf = math.ceil((len(a) / sr + pad) * FPS)
             clips.append(a)
             words_per_scene.append(words)
@@ -231,6 +239,55 @@ def _voice_scenes(ep: dict, cfg: dict, engine: str, cache: Path) -> list[tuple[P
         text, bleeps = spoken_text((s.get("speech") or "").strip() or s["narration"], keep_tags)
         path, words = tts.cached(text, cache, scene_voice)
         out.append((path, drop_tag_words(words), bleeps))
+    return out
+
+
+def _voice_continuous(ep: dict, cfg: dict, engine: str, cache: Path, sr: int):
+    """Voice the whole reel in ONE take (natural flow, no per-line restarts), then split it at the scene borders.
+
+    Returns [(audio array, scene-relative words, bleeps)] per scene, or None if the word timings can't be matched
+    to the scenes (then the caller voices scene by scene)."""
+    if engine not in ("elevenlabs", "edge", "dummy"):
+        return None
+    voice = dict(ep.get("voice") or {})
+    if voice.get("engine") != engine:
+        voice = {}
+    voice.pop("engine", None)
+    tts = get_tts(engine, cfg["tts"])
+    keep_tags = engine == "elevenlabs" and "v3" in str(cfg["tts"]["elevenlabs"].get("model_id", ""))
+    texts, bleeps, counts = [], [], []
+    for s in ep["scenes"]:
+        text, bl = spoken_text((s.get("speech") or "").strip() or s["narration"], keep_tags)
+        texts.append(text)
+        bleeps.append(bl)
+        counts.append(len([t for t in text.split() if not TAG_ONLY.fullmatch(t.strip(".,!?"))]))
+    full = " ".join(texts)
+    print(f"→ voice: {engine} (one take, {sum(counts)} words)")
+    path, words = tts.cached(full, cache, voice)
+    words = drop_tag_words(words)
+    if len(words) != sum(counts):
+        print(f"  ! one-take timing has {len(words)} words, script has {sum(counts)}; voicing scene by scene")
+        return None
+    a = decode_audio(path, sr)
+    a, words = compress_gaps(a, sr, words, max_gap=0.24, keep=0.16)
+    nz = np.nonzero(np.abs(a) > 0.003)[0]
+    if len(nz):
+        lead = max(0, nz[0] - int(0.04 * sr))
+        a = a[lead: nz[-1] + int(0.25 * sr)]
+        words = [type(w)(w.text, max(0.0, w.start - lead / sr), max(0.0, w.end - lead / sr)) for w in words]
+    # scene borders: halfway through the pause between scenes
+    idx = np.cumsum([0] + counts).tolist()
+    bounds = [0]
+    for k in range(1, len(counts)):
+        prev_end, nxt = words[idx[k] - 1].end, words[idx[k]].start
+        bounds.append(int(((prev_end + nxt) / 2) * sr))
+    bounds.append(len(a))
+    out = []
+    for k in range(len(counts)):
+        b0, b1 = bounds[k], bounds[k + 1]
+        t0 = b0 / sr
+        ws = [type(w)(w.text, max(0.0, w.start - t0), max(0.0, w.end - t0)) for w in words[idx[k]: idx[k + 1]]]
+        out.append((a[b0:b1], ws, bleeps[k]))
     return out
 
 

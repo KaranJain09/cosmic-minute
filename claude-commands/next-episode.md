@@ -47,11 +47,11 @@ Never repeat a topic or angle in `series_history.json`. Verify every fact/date i
 |---|---|---|
 | `what_if` | "Agar Chaand kal gayab ho jaye, toh sabse pehle kya hoga?" | question -> 2 funny wrong guesses -> chain of consequences, each worse -> ANSWER mid -> twist worse than the answer -> sting |
 | `myth_buster` | "Grahan mein khana khaya toh sach mein zeher ban jaata hai?" | the belief everyone heard (from mummy/nani) -> "chalo test karte hain" -> what science says (ANSWER mid) -> the surprising true part -> respectful but funny sting. Never mock religion or people; question the claim, not the faith |
-| `survival` | "Space mein bina suit ke tum kitne second zinda rahoge?" | question + countdown timer -> guesses -> second-by-second timeline -> ANSWER mid -> creepiest detail -> sting |
-| `price_tag` | "NASA ke ek spacesuit ki keemat kitni hai? Guess karo." | question + timer -> desi price comparisons ascending -> ANSWER mid -> "aur sabse mehenga part..." twist -> sting |
+| `survival` | "Space mein bina suit ke tum kitne second zinda rahoge?" | question -> the popular wrong guess -> second-by-second timeline -> ANSWER mid -> creepiest detail -> sting |
+| `price_tag` | "NASA ke ek spacesuit ki keemat kitni hai? Guess karo." | question -> desi price comparisons ascending -> ANSWER mid -> "aur sabse mehenga part..." twist -> sting |
 | `news_personal` | "Kal NASA ne jo kiya, uska tumhare phone se kya lena dena?" | news as a question -> why YOU should care -> ANSWER mid -> what happens next / the catch -> sting |
 | `countdown` | "Solar system ki 3 jagah jahan tum 1 second bhi nahi tikoge. Number 1?" | promise -> #3 quick, #2 worse, #1 ANSWER mid-late with biggest visual -> sting |
-| `guess` | "Yeh photo kis cheez ki hai? 3 second mein guess karo." | mystery visual + timer -> wrong-guess jokes -> clues -> ANSWER mid -> mind-blow fact about it -> sting |
+| `guess` | "Yeh photo kis cheez ki hai? 3 second mein guess karo." | mystery visual -> wrong-guess jokes -> clues -> ANSWER mid -> mind-blow fact about it -> sting |
 | `sitcom` | "Agar planets ek hostel mein rehte, toh sabse toxic roommate kaun hota?" | question -> cartoon characters act it out (3-4 cartoon scenes of different types) with real facts as punchlines -> ANSWER mid -> plot twist -> sting |
 
 ## 5. Write the script (`scripts/episode_{N}.json`, schema in CLAUDE.md §3)
@@ -60,8 +60,8 @@ Never repeat a topic or angle in `series_history.json`. Verify every fact/date i
 - Scene 1 (`role: "hook"`) is a **question the viewer cannot answer but badly wants to**, max 12 words, ~3-4 s.
   It must make them guess in their head. Good: "Space mein bina suit ke tum kitne second zinda rahoge?"
   Bad (old style, gives the answer away): "Venus pe din, saal se lamba hota hai!"
-- Scene 2 raises the stakes or invites a guess, e.g. "Zyada log bolte hain 'turant phat jaoge'. Galat." /
-  "Socho... teen, do, ek." Add `"timer": 3` on that scene for a ticking 3-2-1 ring.
+- Scene 2 raises the stakes or invites a guess in ONE quick line, e.g. "Zyada log bolte hain 'turant phat jaoge'."
+  No countdowns, no "socho...": the user found the 3-2-1 timer slow and boring (reel 50).
 - `title_card` (frame 1, 2-4 words) = the question in short: "KITNE SECOND?", "SACH YA JHOOTH?", "GUESS KARO".
 - `hook_tag` (red sticker) = the promise: "ANSWER BEECH MEIN", "LAST WALA DARAWNA", "90 SEC CHALLENGE"...
   Write 5 hook questions, score each (curiosity, personal stakes, guessability, desi feel, shock) and keep the
@@ -74,6 +74,21 @@ Never repeat a topic or angle in `series_history.json`. Verify every fact/date i
   the strongest moment: a boom cartoon, a real NASA clip, a reaction face, `sfx: "boom"` or `"ding"`.
 - After the answer comes a **twist that is even better** ("par asli darawni baat yeh hai..."). This keeps them till
   the end and is what people repeat to friends.
+
+### 5b-2. ONE flowing story, told like a real person (the most important rule)
+Reel 50 felt fragmented: 11 separate one-liners, forced laughs, dead pauses. A viewer must understand the reel in
+one go. So:
+- **Write the narration first as one paragraph** you would say to a friend in one breath, then cut it into scenes.
+  Read the whole paragraph out loud: it must make sense to a 14-year-old with no pauses to think.
+- **Every line connects to the one before** ("aur", "lekin", "toh", "kyunki", "isliye", "ab socho"), cause -> effect.
+  No standalone one-liners, no jumping between ideas, no line that only exists for a joke.
+- **Genuine tone**: curious and amazed, like telling a friend something wild you just read. Not a stand-up act,
+  not a news anchor. Humour comes from the story itself (a sharp comparison, a roast that is also true), 2-3 times
+  per reel, never forced. If a joke breaks the flow, cut it.
+- **No dead air**: no "...", no countdowns, no whispered asides. The whole reel is voiced in one continuous take.
+- Voice tags: only tone tags that make no sound: `[excited]`, `[curious]`, `[serious]`, `[sarcastic]`, `[calm]`,
+  `[playful]` (max 1 per 2-3 scenes). Never `[laughs]`, `[sighs]`, `[whispers]`, `[gasps]`: the code strips them,
+  they produced fake laughs and pauses.
 
 ### 5c. The ending: a sting, never a survey
 The last scene (`role: "cta"`) is a **punchline that makes people laugh, feel something, or rewatch**. Types:
@@ -89,13 +104,15 @@ any question asking people to comment. The comment invitation lives in the pinne
 ### 5d. Comedy that people actually share
 **Personality: your funniest dost explaining space** (backchodi, roasts, desi specifics). Facts 100% real.
 Write every joke with a real technique, and use at least 3 different ones per reel:
-- **Misdirection**: setup leads one way, punchline flips it ("NASA ne 20 saal research kiya... aur result? Thook ubalta hai.")
+- **Misdirection**: setup leads one way, punchline flips it ("NASA ne 20 saal research kiya, aur result? Thook ubalta hai.")
 - **Desi specificity** beats generic: not "ghar bik jayega" but "Papa bolenge, isse achha toh Kota bhej dete".
   Pull from: mummy ki chappal, Sharma ji ka beta, rishta aunty, Jio recharge, UPSC aspirant, Bangalore traffic,
   shaadi season, Delhi AQI, hostel mess, EMI, appraisal, group project, Swiggy delivery time, cricket heartbreak.
 - **Exaggeration to absurd**, **roasting the object like a person** (Venus = toxic ex, Saturn = show-off with rings),
   **self-roast of the viewer** (attention span, procrastination), **callback** at the end.
-- **Topical reference from this week** (step 2) when it fits; record it in `trends` with the source URL.
+- **This week's trending dialogue / topic** (step 2): search it EVERY day, but use it only where the story
+  naturally passes by it, the way a friend would drop it in conversation. If you have to bend the story to fit it,
+  skip it (`"trends": []`). Record what you used in `trends` with the source URL.
 For each joke write 3 versions and keep the funniest. Cut any line that only restates the fact with "matlab"/"bhai".
 Ban list (overused in reels 34-49): "X bhi bolega...", "Matlab ...", "probation", "EMI" twice, "Mera vote",
 "bhai" more than twice per reel. Cheeky/adult double meaning is fine; never explicit, never caste, religion-mocking,
@@ -105,23 +122,22 @@ narration and speech (voice says it, beep covers it, caption shows `#@$%!`). Max
 
 ### 5e. Language: Hinglish
 Every scene has the same line twice, with the SAME number of words:
-- `narration`: Roman Hinglish (captions). `speech`: Hindi in Devanagari, English in Latin, plus ElevenLabs v3 tags
-  `[excited]`, `[laughs]`, `[whispers]`, `[sarcastic]`, `[shocked]`, `[sighs]`, `[curious]` (1-2 per scene where they help).
+- `narration`: Roman Hinglish (captions). `speech`: Hindi in Devanagari, English in Latin, plus an occasional tone tag
+  (`[excited]`, `[curious]`, `[serious]`, `[sarcastic]`, `[calm]`, `[playful]`; see 5b-2).
   Numbers as Hindi words in speech, digits only in on_screen_text.
 - Everyday words; English science words people know (NASA, gravity, black hole). No shuddh Hindi. 4-11 words per
   scene, max 12 per sentence. Vary `delivery` (never the same three scenes in a row).
-- 70-90 spoken words, 9-13 scenes, 25-40 s. The Viraj voice speaks ~2.2 words/s and every "...", `[whispers]` and
-  countdown adds a pause: reel 50's first draft (104 words) ran 48.7 s. Keep "..." and whispers to 1-2 per reel.
+- 70-90 spoken words, 9-13 scenes, 25-40 s. The Viraj voice speaks ~2.2 words/s and pauses add up: reel 50's first draft (104 words) ran 48.7 s.
 
 ### 5f. Visuals: every reel must LOOK different from the last one
-- The format decides the look: `guess` opens on a mystery NASA close-up + timer; `survival` uses a timer and an
-  astronaut cartoon; `sitcom` is mostly cartoon; `news_personal` leads with real NASA footage; `countdown` uses big
+- The format decides the look: `guess` opens on a mystery NASA close-up; `survival` uses an astronaut cartoon
+  and real NASA footage; `sitcom` is mostly cartoon; `news_personal` leads with real NASA footage; `countdown` uses big
   number cards between NASA clips; `what_if` uses boom/chase cartoons for consequences.
 - No 3 scenes in a row with the same backend. Max 2 `anim` scenes (counter/bars/compare look alike; use them only
   for a truly crazy number or size). Cartoon scenes must mix types (talk, chase, boom, reaction), never 2 "talk"
   in a row. At most 1 googly `face` per reel. 1-2 stickers, only on photo/video scenes.
 - The hook frame must be bright, striking and readable on frame 1. Check every NASA video start frame in the preview.
-- Backends (details below): NASA video/photo, anim, cartoon, googly face, stickers, stock, timer.
+- Backends (details below): NASA video/photo, anim, cartoon, googly face, stickers, stock.
 
 ### 5g. Self-review (mandatory; store it in `"review"`)
 Before saving, read the narration out loud as a bored 19-year-old scrolling at 1 AM. Score 1-5 honestly:
@@ -143,6 +159,11 @@ blocks < 32). "share_trigger" = there is a specific person the viewer will think
   - **next-video vote with a twist**: "Agla reel: Venus pe 1 din ya Jupiter pe 1 minute? Jo jeeta, woh banega."
   Never "Mera vote", never A) B) C), never "ek word mein batao" (validation blocks them).
 - `description`: line 1 keyword sentence; 2-3 lines of facts; "Sources: ...".
+- `music_suggestion`: the reel is rendered WITHOUT music; the user adds a trending audio in the Instagram/YouTube
+  app at ~30% volume (familiar trending sounds bring reach). Search what audio is trending on Instagram Reels in
+  India THIS week, pick one whose mood fits (instrumental or light lyrics, not a full song), and write e.g.
+  "Song/audio name - artist (trending this week: <source>). Mood: suspense build, drop at the answer."
+  Give a second option in the same line. Never put copyrighted music in the video file itself.
 - `hashtags` 8-12: 3 topic-specific first (they go in the YouTube title), then #space #nasa #astronomy, then
   #hindi #spacefactshindi #sciencehindi.
 
@@ -170,7 +191,7 @@ blocks < 32). "share_trigger" = there is a specific person the viewer will think
   on a `fit: contain` NASA photo of one round object; it talks with the voice. Check placement in preview frames.
 - **Sticker**: scene `"sticker": {"kind": "skull", "text": "BRUH"}` (kinds: moods, skull, fire, eyes; optional
   "at", "x", "y"). Photo/video scenes only.
-- **Timer**: scene `"timer": 3` shows a ticking 3-2-1 ring with clock ticks (guess / survival / price moments).
+- **Timer**: scene `"timer": 3` (ticking 3-2-1 ring) exists but DON'T use it: it made reel 50 feel slow.
 - **Stock video**: `{"backend": "stock", "query": "..."}` only if a Pexels/Pixabay key exists (falls back to animation).
 - Never use movie clips, Bollywood scenes, celebrity footage, memes made by others or any non-free footage.
 - **Sound effects** (`"sfx"` per scene): boom, scratch, pop, ding, riser, boing, whistle, whistle_up, none.

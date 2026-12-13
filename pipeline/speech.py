@@ -13,12 +13,19 @@ import numpy as np
 TAG_RE = re.compile(r"\[[A-Za-z][A-Za-z \-']{1,30}\]")
 BLEEP_RE = re.compile(r"\{\{([^{}]+)\}\}")
 BLEEP_CAPTION = "#@$%!"
+# tone tags only: they colour the delivery without adding sounds. Tags like [laughs] [sighs] [whispers] [gasps]
+# made the voice laugh/sigh/pause between words (user feedback 2026-12-14: "unwanted laughs and pauses"), so they
+# are removed before the text reaches the voice.
+TONE_TAGS = {"excited", "curious", "serious", "sarcastic", "calm", "playful", "confident", "mischievously", "shocked"}
 
 
 def spoken_text(text: str, keep_tags: bool) -> tuple[str, set[int]]:
     """Return (text to send to the voice, indices of words to bleep among the non-tag words)."""
     if not keep_tags:
         text = TAG_RE.sub(" ", text)
+    else:
+        text = TAG_RE.sub(lambda m: m.group(0) if m.group(0)[1:-1].strip().lower() in TONE_TAGS else " ", text)
+    text = re.sub(r"\.\.\.+|…", ",", text)  # "..." makes long dead pauses; a comma keeps a short natural beat
     tokens = [t for t in re.split(r"\s+", text.strip()) if t]
     out, bleeps, idx = [], set(), 0
     for t in tokens:
@@ -43,6 +50,58 @@ def caption_text(text: str) -> str:
 def drop_tag_words(words: list) -> list:
     """Remove timing entries the engine produced for emotion tags."""
     return [w for w in words if not TAG_RE.fullmatch(w.text.strip(".,!?"))]
+
+
+def compress_gaps(a: np.ndarray, sr: int, words: list, max_gap: float = 0.2, keep: float = 0.14) -> tuple[np.ndarray, list]:
+    """Shorten every silence between words that is longer than max_gap down to `keep` seconds.
+
+    Cuts from the middle of the gap with a 10 ms crossfade, and shifts the later word timings to match."""
+    if len(words) < 2:
+        return a, words
+    W = type(words[0])
+    cuts = []  # (start_sample, end_sample) to remove
+    for w0, w1 in zip(words, words[1:]):
+        gap = w1.start - w0.end
+        if gap > max_gap:
+            mid = (w0.end + w1.start) / 2
+            rem = gap - keep
+            cuts.append((int((mid - rem / 2) * sr), int((mid + rem / 2) * sr)))
+    if not cuts:
+        return a, words
+    xf = int(0.01 * sr)
+    parts, prev = [], 0
+    for s, e in cuts:
+        s, e = max(prev + xf, s), min(len(a) - xf, e)
+        if e <= s:
+            continue
+        parts.append((prev, s, e))
+        prev = e
+    out = []
+    removed = []  # (time_of_cut_start, seconds_removed)
+    for k, (p0, s, e) in enumerate(parts):
+        seg = a[p0:s].copy()
+        if out and xf:  # crossfade into the previous segment
+            tail = out[-1][-xf:]
+            ramp = np.linspace(0, 1, xf, dtype=a.dtype)
+            seg[:xf] = tail * (1 - ramp) + seg[:xf] * ramp
+            out[-1] = out[-1][:-xf]
+        out.append(seg)
+        removed.append((s / sr, (e - s) / sr))
+    last = a[prev:].copy()
+    if out and xf and len(last) > xf:
+        ramp = np.linspace(0, 1, xf, dtype=a.dtype)
+        last[:xf] = out[-1][-xf:] * (1 - ramp) + last[:xf] * ramp
+        out[-1] = out[-1][:-xf]
+    out.append(last)
+    res = np.concatenate(out)
+
+    def shift(t: float) -> float:
+        d = 0.0
+        for at, r in removed:
+            if t >= at:
+                d += r + (xf / sr)
+        return max(0.0, t - d)
+    return res, [W(w.text, shift(w.start), shift(w.end)) for w in words]
 
 
 def apply_bleeps(a: np.ndarray, sr: int, words: list, bleeps: set[int], freq: float = 1000.0) -> np.ndarray:

@@ -51,7 +51,7 @@ video{display:block;width:100%;aspect-ratio:9/16;max-height:72vh;background:#000
 const FIELDS = {
   youtube: [["Title", "youtube_title"], ["Description", "youtube_description"]],
   instagram: [["Caption", "instagram_caption"]],
-  comment: [["Pinned comment", "pinned_comment"], ["All hashtags", "hashtags"]]
+  comment: [["Trending audio (add in app, ~30%)", "music"], ["Pinned comment", "pinned_comment"], ["All hashtags", "hashtags"]]
 };
 const STATES = {ready: "Ready", archived: "Archived", scripted: "Rendering", failed: "Failed"};
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };

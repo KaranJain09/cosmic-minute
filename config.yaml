@@ -22,6 +22,7 @@ video:
   audio_bitrate: "192k"
 
 tts:
+  continuous: true                # voice the whole reel in one take, then split per scene (no per-line restarts)
   engine: "elevenlabs"            # elevenlabs (paid Starter, main) | edge (free, also the fallback) | kokoro | dummy
   kokoro:                         # run voice_samples.py to hear the options
     voice: "am_michael"           # US: am_michael am_fenrir am_puck af_heart af_bella | UK: bm_george bm_fable bf_emma
@@ -81,7 +82,7 @@ audio:
   music_dir: "assets/music"       # drop royalty-free .mp3/.wav here
   music_under_speech_db: -17      # music level relative to voice while speaking
   music_gaps_db: -14              # music level relative to voice in pauses
-  fallback_music: "beat"          # beat (generated upbeat loop) | ambient (generated drone) | none
+  fallback_music: "none"          # none (2026-12-14: you add a trending audio in the Instagram/YouTube app at ~30%) | beat | ambient
   whoosh: true                    # soft whoosh on each scene cut
   whoosh_db: -24
   loudness_lufs: -14

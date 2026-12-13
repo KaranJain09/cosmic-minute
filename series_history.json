@@ -751,9 +751,11 @@
       "format": "myth_buster",
       "angle": "event",
       "script_file": "scripts/episode_51.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-13T22:40:26+00:00"
+      "output_file": "upload videos/ep_051_tootta-tara-asal-mein-kya-hai.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-13T22:40:26+00:00",
+      "duration_sec": 27.27,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 52,
@@ -765,9 +767,11 @@
       "format": "price_tag",
       "angle": "evergreen",
       "script_file": "scripts/episode_52.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-13T22:40:26+00:00"
+      "output_file": "upload videos/ep_052_nasa-space-toilet-keemat.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-13T22:40:26+00:00",
+      "duration_sec": 30.9,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

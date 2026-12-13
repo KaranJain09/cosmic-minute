@@ -740,6 +740,34 @@
       "created_at": "2026-12-13T18:28:08+00:00",
       "duration_sec": 28.73,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 51,
+      "title": "Tootta Tara Dekh Ke Wish Maangte Ho? Woh Hai Kya?",
+      "topic": "Shooting stars during this week's Geminid meteor shower (active about Dec 4-20, 2026, peak night Dec 13-14; parent body asteroid 3200 Phaethon): a 'tootta tara' is not a star but a sand-grain-sized bit of rock hitting the air at about 35 km/s (30+ times a rifle bullet) and vaporising 65-90 km up. Twist: about 5,200 tons of space dust reach Earth's surface every year, and micrometeorites have been found in rooftop gutter dust in Paris, Oslo and Berlin.",
+      "hook": "Tootta tara dekh ke wish maangte ho? Woh hai kya?",
+      "cliffhanger_question": "Tumne last tootte taare pe kya wish maangi thi? Poori hui?",
+      "summary": "Myth buster: the 'tootta tara' wish everyone's mummy taught. Answer mid-reel: it is a sand-grain pebble hitting the air 30x faster than a bullet and turning to vapour (this week's Geminids). Twist: ~5,200 tons of space dust land on Earth every year, even on city rooftops. Sting: tell mummy sweeping is space research.",
+      "format": "myth_buster",
+      "angle": "event",
+      "script_file": "scripts/episode_51.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-13T22:40:26+00:00"
+    },
+    {
+      "episode_number": 52,
+      "title": "NASA Ke Space Toilet Ki Keemat Kya Hai? Guess Karo",
+      "topic": "Price tag: NASA's titanium Universal Waste Management System (space toilet, sent to the ISS in 2020) took six years and about $23 million (more than Rs 200 crore at ~Rs 94/$) for the design and two units. In microgravity everything floats, so the toilet uses airflow like a vacuum cleaner. Twist: the ISS recycles urine and sweat/humidity back into drinking water, reaching ~98% water recovery with the Brine Processor Assembly.",
+      "hook": "NASA ke space toilet ki keemat kya hogi? Guess karo.",
+      "cliffhanger_question": "Tum astronaut banne ke liye recycled paani piyoge ya nahi?",
+      "summary": "Price tag: the NASA space toilet. Guesses climb from 'six-seven lakh' (67 meme) to a Mumbai flat; it sucks waste with air like a vacuum cleaner because everything floats; answer mid-reel: $23M, over Rs 200 crore. Twist: urine and sweat are recycled into drinking water, ~98% recovered. Sting: and you make faces at RO water.",
+      "format": "price_tag",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_52.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-13T22:40:26+00:00"
     }
   ]
 }

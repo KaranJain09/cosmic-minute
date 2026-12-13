@@ -1,0 +1,298 @@
+{
+  "episode_number": 52,
+  "series_title": "cosmic_lifeee",
+  "format": "price_tag",
+  "title": "NASA Ke Space Toilet Ki Keemat Kya Hai? Guess Karo",
+  "slug": "nasa-space-toilet-keemat",
+  "topic": "Price tag: NASA's titanium Universal Waste Management System (space toilet, sent to the ISS in 2020) took six years and about $23 million (more than Rs 200 crore at ~Rs 94/$) for the design and two units. In microgravity everything floats, so the toilet uses airflow like a vacuum cleaner. Twist: the ISS recycles urine and sweat/humidity back into drinking water, reaching ~98% water recovery with the Brine Processor Assembly.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.smithsonianmag.com/science-nature/nasa-just-sent-new-23-million-space-toilet-international-space-station-180976037/",
+    "https://www.cbsnews.com/texas/news/potty-training-nasa-tests-new-23m-titanium-space-toilet",
+    "https://www.nasa.gov/humans-in-space/boldly-go-nasas-new-space-toilet-offers-more-comfort-improved-efficiency-for-deep-space-missions",
+    "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station",
+    "https://www.space.com/astronaut-pee-iss-water-recycling-98-percent-milestone",
+    "https://abc7.com/post/nasa-recycle-urine-sweat/13433546/",
+    "https://www.ofx.com/en-us/exchange-rates/inr/"
+  ],
+  "trends": [
+    {
+      "ref": "'67' (six-seven) meme: Google India Year in Search 2026, top trending meme",
+      "source": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+      "used_in_scene": 2
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "NASA ke space toilet ki keemat kya hogi? Guess karo.",
+      "score": 23
+    },
+    {
+      "line": "Space mein astronaut potty kaise karte hain?",
+      "score": 20,
+      "note": "old question, answer widely known"
+    },
+    {
+      "line": "Duniya ka sabse mehenga toilet kahan hai?",
+      "score": 19
+    },
+    {
+      "line": "Astronaut roz kya peete hain? Sunke ulti aayegi.",
+      "score": 20,
+      "note": "gives away the twist"
+    },
+    {
+      "line": "Ek toilet do sau crore ka kaise ho sakta hai?",
+      "score": 18,
+      "note": "gives away the answer"
+    }
+  ],
+  "hook": "NASA ke space toilet ki keemat kya hogi? Guess karo.",
+  "title_card": "GUESS KARO",
+  "hook_tag": "PRICE SUNKE HILOGE",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tum astronaut banne ke liye recycled paani piyoge ya nahi?",
+  "summary": "Price tag: the NASA space toilet. Guesses climb from 'six-seven lakh' (67 meme) to a Mumbai flat; it sucks waste with air like a vacuum cleaner because everything floats; answer mid-reel: $23M, over Rs 200 crore. Twist: urine and sweat are recycled into drinking water, ~98% recovered. Sting: and you make faces at RO water.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "NASA ke space toilet ki keemat kya hogi? Guess karo.",
+      "speech": "[curious] NASA के space toilet की कीमत क्या होगी? Guess करो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Universal Waste Management System space toilet",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "iss064e012310"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Six-seven lakh? Itne mein toh nayi car aa jaati.",
+      "speech": "[playful] Six-seven लाख? इतने में तो नई car आ जाती.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "laugh",
+          "text": "SIX SEVEN?",
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Mumbai ka flat, do crore? Abhi bhi kam hai.",
+      "speech": "Mumbai का flat, दो करोड़? अभी भी कम है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "MUMBAI FLAT",
+            "nasa_id": "iss068e036000"
+          },
+          "b": {
+            "label": "SPACE TOILET",
+            "nasa_id": "iss064e012310"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Space mein gravity nahi, toh sab kuch udta hai.",
+      "speech": "Space में gravity नहीं, तो सब कुछ उड़ता है.",
+      "on_screen_text": "SAB KUCH *UDTA HAI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "water bubble float ISS",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "cam",
+        "nasa_id": "iss034e031694"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "SAB KUCH?",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Isliye toilet hawa se kheenchta hai, vacuum cleaner jaisa.",
+      "speech": "इसलिए toilet हवा से खींचता है, vacuum cleaner जैसा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "scared",
+              "say": "Kas ke pakdo!"
+            },
+            {
+              "who": "earth",
+              "mood": "laugh",
+              "say": "Dyson wali feeling"
+            }
+          ],
+          "bg": "grid"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Answer: NASA ne toilet pe do sau crore se zyada lagaye!",
+      "speech": "[excited] Answer: NASA ने toilet पे दो सौ करोड़ से ज़्यादा लगाए!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 200,
+          "label": "CRORE RUPAYE+"
+        }
+      },
+      "sfx": "ding",
+      "transition": "flash"
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Par asli twist: pishaab waste nahi hota.",
+      "speech": "[serious] पर असली twist: पिशाब waste नहीं होता.",
+      "on_screen_text": "WASTE? *NAHI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "water recovery system International Space Station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "tv",
+        "nasa_id": "iss072e143163"
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 8,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Woh saaf hoke, wapas peene ka paani ban jaata hai.",
+      "speech": "वो साफ़ होके, वापस पीने का पानी बन जाता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "ISS Water Plant",
+          "who": "astronaut",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Aaj ka paani ready hai"
+            },
+            {
+              "from": "me",
+              "text": "Kahan se aaya?"
+            },
+            {
+              "from": "them",
+              "text": "Kal tumne hi diya tha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Pishaab aur paseena milake, aththanve percent paani wapas.",
+      "speech": "पिशाब और पसीना मिलाके, अट्ठानवे percent पानी वापस.",
+      "on_screen_text": "*98%* WAPAS",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut drinking water bubble space station",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "iss019e018486"
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur tum RO ka paani bhi naak sikod ke peete ho.",
+      "speech": "[sarcastic] और तुम RO का पानी भी नाक सिकोड़ के पीते हो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "smug",
+          "text": "NAKHRE BAND",
+          "bg": "comic"
+        }
+      },
+      "sfx": "pop"
+    }
+  ],
+  "upload": {
+    "youtube_title": "NASA Ke Space Toilet Ki Keemat Kya Hai? Guess Karo 🚽",
+    "instagram_caption": "NASA ke space toilet ki keemat kya hogi? Guess karo 🚽\n\nHint: Mumbai ka flat bhi sasta pad jaayega. Aur astronaut roz jo peete hain, woh sunke tum RO ko thank you bologe 💀\n\nUs dost ko bhejo jo washroom mein 40 minute lagata hai 😂",
+    "description": "NASA ke titanium space toilet (Universal Waste Management System) ka design aur do units banane mein 6 saal aur lagbhag $23 million (200 crore rupaye se zyada) lage; yeh 2020 mein ISS pahuncha. Space mein gravity nahi hoti, isliye toilet hawa ke flow se waste kheenchta hai.\nISS pe pishaab aur hawa ki nami (saans, paseena) saaf karke wapas peene ka paani banta hai; Brine Processor ke saath lagbhag 98% paani recover hota hai.\nSources: Smithsonian, AP/CBS, NASA, Space.com.",
+    "pinned_comment": "Hot take: agar free mein ISS jaane mile, main recycled paani bhi khushi se pee lunga. Tum? Sach bolna, RO wale nakhre chhodoge? 👇",
+    "hashtags": [
+      "#spacetoilet",
+      "#iss",
+      "#astronaut",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "In-app check first: pick audio with the trending arrow this week (no verified India-only chart found today). Candidates: 'Deck The Halls' jazz version - Global Genius (top trending Reels audio Dec 2-10, 2026, socialpilot.co/blog/instagram-reels-trends) for funny contrast, or a quirky pizzicato 'price reveal' instrumental. Mood: playful guessing, hit on the answer (scene 6). Volume ~30%."
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "episode_number": 51,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "Tootta Tara Dekh Ke Wish Maangte Ho? Woh Hai Kya?",
+  "slug": "tootta-tara-asal-mein-kya-hai",
+  "topic": "Shooting stars during this week's Geminid meteor shower (active about Dec 4-20, 2026, peak night Dec 13-14; parent body asteroid 3200 Phaethon): a 'tootta tara' is not a star but a sand-grain-sized bit of rock hitting the air at about 35 km/s (30+ times a rifle bullet) and vaporising 65-90 km up. Twist: about 5,200 tons of space dust reach Earth's surface every year, and micrometeorites have been found in rooftop gutter dust in Paris, Oslo and Berlin.",
+  "angle": "event",
+  "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+    "https://starwalk.space/en/news/geminid-meteor-shower",
+    "https://windows2universe.org/our_solar_system/meteors/geminid_shower.html",
+    "https://www.nasa.gov/blogs/watch-the-skies/2012/12/13/geminids-how-low-do-they-go",
+    "https://www.space.com/extraterrestrial-dust-falls-on-earth",
+    "https://www.sciencenews.org/article/earth-extraterrestrial-space-dust-weight-meteorite",
+    "https://www.imperial.ac.uk/news/176236/imperial-researcher-amateur-science-sleuth-find/",
+    "https://www.smithsonianmag.com/smart-news/scientists-pull-cosmic-dust-out-city-gutters-180961339/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Tootta tara dekh ke wish maangte ho? Woh hai kya?",
+      "score": 23
+    },
+    {
+      "line": "Tootta tara sach mein taara hota hai?",
+      "score": 20
+    },
+    {
+      "line": "Tumhari wish asal mein kaun sun raha hai?",
+      "score": 19,
+      "note": "too vague without the shooting star"
+    },
+    {
+      "line": "Aasmaan se girta tara kitna bada hota hai?",
+      "score": 20
+    },
+    {
+      "line": "Is hafte aasmaan se kya gir raha hai?",
+      "score": 18,
+      "note": "sounds like news, low personal stakes"
+    }
+  ],
+  "hook": "Tootta tara dekh ke wish maangte ho? Woh hai kya?",
+  "title_card": "SACH YA JHOOTH?",
+  "hook_tag": "MUMMY VS SCIENCE",
+  "answer_scene": 5,
+  "cliffhanger_question": "Tumne last tootte taare pe kya wish maangi thi? Poori hui?",
+  "summary": "Myth buster: the 'tootta tara' wish everyone's mummy taught. Answer mid-reel: it is a sand-grain pebble hitting the air 30x faster than a bullet and turning to vapour (this week's Geminids). Twist: ~5,200 tons of space dust land on Earth every year, even on city rooftops. Sting: tell mummy sweeping is space research.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Tootta tara dekh ke wish maangte ho? Woh hai kya?",
+      "speech": "[curious] टूटता तारा देख के wish माँगते हो? वो है क्या?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Perseid meteor shower night sky",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "NHQ202108110003"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Mummy kehti thi, jaldi wish maango, poori hogi.",
+      "speech": "मम्मी कहती थी, जल्दी wish माँगो, पूरी होगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Mummy",
+          "who": "earth",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Tootta tara dikhe toh wish maangna"
+            },
+            {
+              "from": "me",
+              "text": "Kya maangu?"
+            },
+            {
+              "from": "them",
+              "text": "Achhe marks. Aur jaldi, warna cancel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Aur is hafte Geminids chal rahe hain, khoob dikhenge.",
+      "speech": "[excited] और इस हफ़्ते Geminids चल रहे हैं, ख़ूब दिखेंगे.",
+      "on_screen_text": "GEMINIDS *IS HAFTE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "meteor shower",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "phone",
+        "nasa_id": "NHQ202508030001"
+      },
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 4,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Par yeh taara hai hi nahi.",
+      "speech": "[serious] पर ये तारा है ही नहीं.",
+      "on_screen_text": "TAARA? *NAHI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun full disk SDO",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "duotone",
+        "nasa_id": "GSFC_20171208_Archive_e001770"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "WAIT WHAT",
+        "at": 0.35
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Yeh ret ke daane jitna kankad hai, jalta hua.",
+      "speech": "[excited] ये रेत के दाने जितना कंकड़ है, जलता हुआ.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "expect",
+          "a": {
+            "label": "EXPECTATION: TAARA",
+            "nasa_id": "GSFC_20171208_Archive_e000256"
+          },
+          "b": {
+            "label": "REALITY: KANKAD",
+            "nasa_id": "S70-20417"
+          }
+        }
+      },
+      "sfx": "ding",
+      "transition": "flash"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Goli se tees guna tez aata hai, aur bhaap.",
+      "speech": "गोली से तीस गुना तेज़ आता है, और भाप.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "SPEED",
+          "unit": "km/s",
+          "items": [
+            {
+              "label": "GOLI",
+              "value": 1
+            },
+            {
+              "label": "TOOTTA TARA",
+              "value": 35
+            }
+          ]
+        }
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Yaani tumhari wish ek jalte kankad ne suni.",
+      "speech": "[playful] यानी तुम्हारी wish एक जलते कंकड़ ने सुनी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "asteroid",
+              "mood": "dizzy",
+              "say": "Wish? Main jal raha hoon!"
+            },
+            {
+              "who": "astronaut",
+              "mood": "laugh",
+              "say": "Full marks cancel"
+            }
+          ],
+          "bg": "rays"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur twist? Yeh dhool tumhari chhat pe bhi girti hai.",
+      "speech": "[serious] और twist? ये धूल तुम्हारी छत पे भी गिरती है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "PIA03186",
+              "label": "ASLI SPACE DUST"
+            },
+            {
+              "nasa_id": "iss072e789833",
+              "label": "PARIS KI CHHAT PE"
+            },
+            {
+              "nasa_id": "iss073e0685684",
+              "label": "TUMHARI CHHAT?"
+            }
+          ]
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Har saal paanch hazaar ton space dust zameen pe girti hai.",
+      "speech": "हर साल पाँच हज़ार टन space dust ज़मीन पे गिरती है.",
+      "on_screen_text": "*5000* TON / SAAL",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from space Artemis II",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "tv",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "art002e000192"
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Toh mummy jhaadu bole, toh kehna: space research chal rahi hai.",
+      "speech": "[playful] तो मम्मी झाड़ू बोले, तो कहना: space research चल रही है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "smug",
+          "text": "SPACE RESEARCH",
+          "bg": "comic"
+        }
+      },
+      "sfx": "boing"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Tootta Tara Dekh Ke Wish Maangte Ho? Woh Asal Mein Hai Kya? 🌠",
+    "instagram_caption": "Tootta tara dekh ke wish maangte ho? Woh asal mein hai kya? 🌠\n\nHint: tumhari wish jisne suni, woh ret ke daane jitna hai. Aur uska bhai abhi tumhari chhat pe pada hai 💀\n\nUs dost ko bhejo jo har tootte taare pe ex wapas maangta hai 😂",
+    "description": "Tootta tara (shooting star) asal mein taara nahi hai: yeh ret ke daane jitna space rock hota hai jo lagbhag 35 km/s (goli se 30 guna tez) hawa se takra ke 65-90 km upar bhaap ban jaata hai. Is hafte Geminid meteor shower chal raha hai (peak 13-14 December 2026, parent: asteroid 3200 Phaethon); shehar ki light se door, raat ko dekho.\nHar saal lagbhag 5,200 ton space dust zameen tak pahunchti hai, aur scientists ne Paris, Oslo aur Berlin ki chhaton ki dhool mein micrometeorites dhoondhe hain.\nSources: EarthSky, Space.com, NASA, Science News, Imperial College London.",
+    "pinned_comment": "Confession: maine ek baar tootte taare pe board exam mein 95% maanga tha. 71 aaye 💀 Tumne last time kya maanga tha? Poora hua?",
+    "hashtags": [
+      "#geminids",
+      "#shootingstar",
+      "#meteorshower",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "In-app check first: tap Reels audio with the trending arrow this week (no verified India-only chart found today). Candidates: 'Dracula (JENNIE Remix)' - Tame Impala x JENNIE (dreamy night-sky mood, socialpilot.co/blog/instagram-reels-trends) or a soft lo-fi 'night sky' instrumental. Mood: dreamy start, drop on the answer (scene 5). Volume ~30%."
+  }
+}

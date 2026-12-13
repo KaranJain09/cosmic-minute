@@ -110,7 +110,8 @@ Every scene has the same line twice, with the SAME number of words:
   Numbers as Hindi words in speech, digits only in on_screen_text.
 - Everyday words; English science words people know (NASA, gravity, black hole). No shuddh Hindi. 4-11 words per
   scene, max 12 per sentence. Vary `delivery` (never the same three scenes in a row).
-- 70-105 spoken words, 9-15 scenes, 25-40 s.
+- 70-90 spoken words, 9-13 scenes, 25-40 s. The Viraj voice speaks ~2.2 words/s and every "...", `[whispers]` and
+  countdown adds a pause: reel 50's first draft (104 words) ran 48.7 s. Keep "..." and whispers to 1-2 per reel.
 
 ### 5f. Visuals: every reel must LOOK different from the last one
 - The format decides the look: `guess` opens on a mystery NASA close-up + timer; `survival` uses a timer and an

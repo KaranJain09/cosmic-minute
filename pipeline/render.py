@@ -225,7 +225,7 @@ def _energy(frame: Image.Image, idx: int, i: int, n: int, fps: int, backend: str
         return frame
     if i < 5:  # quick punch-in on every cut
         return _zoom(frame, 1.0 + 0.07 * (1 - i / 5) ** 2)
-    if backend != "anim" and n / fps >= 2.4 and i >= n // 2:  # jump cut: hard 12% punch-in halfway through
+    if backend not in ("anim", "skit") and n / fps >= 2.4 and i >= n // 2:  # jump cut: hard 12% punch-in halfway through
         return _zoom(frame, 1.12, 0.5, 0.45)
     return frame
 

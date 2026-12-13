@@ -22,6 +22,7 @@ from .tts.base import relabel
 from .speech import TAG_RE as TAG_ONLY, apply_bleeps, caption_text, compress_gaps, drop_tag_words, spoken_text, trim_silences
 from .visuals import SceneCtx, get_visual
 from .visuals.cartoon import photo_face, talk_level
+from .visuals.looks import LOOKS, TRANS_FRAMES, apply_look, apply_transition, transition_for
 from .visuals.overlay import SceneOverlay
 
 
@@ -142,12 +143,15 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
         enc = open_encoder(tmp_mp4, mix_wav, vcfg, log)
         assert enc.stdin is not None
         frame_no = 0
+        prev_bg = None
         try:
             for idx, s in enumerate(ep["scenes"]):
                 backend_name = (s.get("visual") or {}).get("backend") or cfg["visuals"]["default_backend"]
                 ctx = SceneCtx(ep=ep, scene=s, index=idx, n_frames=n_frames[idx], fps=FPS, w=W, h=H, cfg=cfg, work=work,
                                words=words_per_scene[idx])
                 face = (s.get("visual") or {}).get("face")
+                look = (s.get("visual") or {}).get("look")
+                trans = transition_for(s, idx, ctx.seed) if idx > 0 else "cut"
                 overlay = SceneOverlay(ctx)
                 ts = time.time()
                 count = 0
@@ -159,7 +163,13 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
                     if face:  # googly cartoon face on the photo, lips move with the voice
                         frame = frame.copy()
                         photo_face(frame, face, i / FPS, talk_level(ctx.words, i / FPS))
+                    if look in LOOKS:
+                        frame = apply_look(look, frame, i, FPS, ctx.seed)
                     frame = _energy(frame, idx, i, ctx.n_frames, FPS, backend_name)
+                    if i < TRANS_FRAMES:
+                        frame = apply_transition(trans, frame, prev_bg, i)
+                    if i == ctx.n_frames - 1:
+                        prev_bg = frame.copy()
                     overlay.draw(frame, i)
                     caps.draw(frame, (frame_no + 0.5) / FPS)
                     enc.stdin.write(frame.tobytes())

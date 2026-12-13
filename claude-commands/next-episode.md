@@ -129,15 +129,23 @@ Every scene has the same line twice, with the SAME number of words:
   scene, max 12 per sentence. Vary `delivery` (never the same three scenes in a row).
 - 70-90 spoken words, 9-13 scenes, 25-40 s. The Viraj voice speaks ~2.2 words/s and pauses add up: reel 50's first draft (104 words) ran 48.7 s.
 
-### 5f. Visuals: every reel must LOOK different from the last one
-- The format decides the look: `guess` opens on a mystery NASA close-up; `survival` uses an astronaut cartoon
-  and real NASA footage; `sitcom` is mostly cartoon; `news_personal` leads with real NASA footage; `countdown` uses big
-  number cards between NASA clips; `what_if` uses boom/chase cartoons for consequences.
-- No 3 scenes in a row with the same backend. Max 2 `anim` scenes (counter/bars/compare look alike; use them only
-  for a truly crazy number or size). Cartoon scenes must mix types (talk, chase, boom, reaction), never 2 "talk"
-  in a row. At most 1 googly `face` per reel. 1-2 stickers, only on photo/video scenes.
-- The hook frame must be bright, striking and readable on frame 1. Check every NASA video start frame in the preview.
-- Backends (details below): NASA video/photo, anim, cartoon, googly face, stickers, stock.
+### 5f. Visuals: every reel must LOOK different (user, 2026-12-14: "same to same routine, same drawing, boring")
+Think like an editor, not a slideshow. For EVERY scene ask: "what would a creative human editor show here so the
+line hits harder?" The picture should ACT OUT the line (a chat for a conversation, a notification for a warning,
+a search bar for "log sochte hain", a split for myth vs reality, a reveal for a mystery), not just illustrate it.
+- **At least 2 wow visuals per reel** (validation blocks less): `skit` scenes (chat, notify, search, breaking,
+  split, reveal, polaroids) and/or photo `look`s (tv, comic, phone, film, duotone, cam). Never the same skit type
+  twice in one reel. Rotate skits/looks across reels: check the last 3 scripts and use different ones first.
+- **Max 3 cartoon scenes** (validation blocks more). Pick a cartoon `bg` that fits the mood (comic, diagonal, grid,
+  stars, rays, photo); don't use the same bg twice in a reel. Mix types (talk, chase, boom, reaction).
+- Real NASA footage/photos still carry the facts: 3-5 scenes. Give 1-2 of them a `look` that matches the mood
+  (cam = creepy/secret, tv = old footage / "1960s", film = nostalgic/emotional, comic = action/danger,
+  duotone = poster moment, phone = "you are watching this on your phone" moments).
+- Max 2 `anim` scenes, 1-2 stickers (photo/video scenes only), at most 1 googly `face`.
+- Transitions rotate automatically (whip, zoom, glitch, slide_up, flash); set `"transition"` on a scene only when
+  it means something (flash on the answer, glitch on a twist, slide_up for "aur phir...").
+- The hook frame must be bright, striking and readable on frame 1. Check the preview sheet.
+- Skit text = real dialogue in the reel's voice (Roman Hinglish, short, funny), no emoji (fonts can't draw them).
 
 ### 5g. Self-review (mandatory; store it in `"review"`)
 Before saving, read the narration out loud as a bored 19-year-old scrolling at 1 AM. Score 1-5 honestly:
@@ -168,6 +176,22 @@ blocks < 32). "share_trigger" = there is a specific person the viewer will think
   #hindi #spacefactshindi #sciencehindi.
 
 ## 6. Visual backends reference
+- **skit** (familiar phone/internet formats, generic UI, no logos): `{"backend": "skit", "skit": {...}}`,
+  on_screen_text null, no stickers.
+  - `chat`: `{"type": "chat", "name": "Moon", "who": "moon", "status": "online", "messages": [{"from": "them",
+    "text": "..."}, {"from": "me", "text": "..."}]}` (2-4 short messages, they pop in across the scene)
+  - `notify`: `{"type": "notify", "time": "3:14", "query": "<wallpaper>", "notes": [{"app": "SUIT SYSTEM",
+    "title": "Pressure: 0%", "body": "..."}]}` (1-3 notifications; funny app names: Mummy, ISRO, Your Lungs)
+  - `search`: `{"type": "search", "query": "space mein bina suit", "suggest": ["...", "...", "..."]}`
+    (autocomplete jokes; suggestions should start with the query)
+  - `breaking`: `{"type": "breaking", "headline": "<= 6 words", "ticker": "...", "nasa_id"/"query"}`
+  - `split`: `{"type": "split", "style": "vs"|"expect", "a": {"label", "nasa_id"/"query"/"who"+"mood"},
+    "b": {...}}` (expect = EXPECTATION / REALITY, the bottom half slams in halfway)
+  - `reveal`: `{"type": "reveal", "nasa_id"/"query", "focus": [x, y], "frame": [x, y], "label": "..."}` (frame picks the part of a wide picture that fills the screen; starts zoomed into a blurred
+    detail with "?", pulls back to the full picture at ~60% of the scene)
+  - `polaroids`: `{"type": "polaroids", "photos": [{"nasa_id"/"query", "label"}]}` (1-3 prints drop in)
+- **look** on nasa/stock/kenburns scenes: `"visual": {..., "look": "tv|comic|phone|film|duotone|cam"}`.
+- **cartoon bg**: `"cartoon": {..., "bg": "comic|diagonal|grid|stars|rays|photo"}` (photo = blurred `visual.query`).
 - **NASA video**: `{"backend": "nasa", "media": "video", "query": "Sun solar flare SDO"}` real moving clip, cropped
   vertical. Pin with `nasa_id`; `"video_start": 12.5` skips intros (default 30% in); `"fit": "contain"` for wide
   shots. `preview_visuals.py` column [0] shows the EXACT start frame: if it is black, a title card, people talking

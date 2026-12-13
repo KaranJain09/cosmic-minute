@@ -56,7 +56,7 @@
     "share_trigger": 4,
     "comment_trigger": 5,
     "ending_sting": 4,
-    "visual_variety": 4
+    "visual_variety": 5
   },
   "voice": {},
   "scenes": [
@@ -82,12 +82,15 @@
       "speech": "लोग सोचते हैं तुरंत फट जाओगे, movies की तरह.",
       "on_screen_text": null,
       "visual": {
-        "backend": "cartoon",
-        "cartoon": {
-          "type": "reaction",
-          "who": "astronaut",
-          "mood": "scared",
-          "text": "MOVIES WALA SCENE?"
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "space mein bina suit",
+          "suggest": [
+            "space mein bina suit turant phat jaoge?",
+            "space mein bina suit kitne second",
+            "space mein bina suit selfie le sakte hai"
+          ]
         }
       }
     },
@@ -113,7 +116,8 @@
               "mood": "laugh",
               "say": "Ab family pack"
             }
-          ]
+          ],
+          "bg": "diagonal"
         }
       }
     },
@@ -129,7 +133,8 @@
         "query": "spacewalk astronaut ISS",
         "nasa_id": "iss006-307-012",
         "fit": "cover",
-        "camera": "zoom_in"
+        "camera": "zoom_in",
+        "look": "comic"
       },
       "sticker": {
         "kind": "skull",
@@ -154,7 +159,8 @@
         },
         "nasa_id": "iss023e057948"
       },
-      "sfx": "ding"
+      "sfx": "ding",
+      "transition": "flash"
     },
     {
       "id": 6,
@@ -169,7 +175,8 @@
           "type": "reaction",
           "who": "emoji",
           "mood": "shock",
-          "text": "ITNA HI?!"
+          "text": "ITNA HI?!",
+          "bg": "comic"
         }
       }
     },
@@ -179,15 +186,17 @@
       "delivery": "serious",
       "narration": "Aur yeh sach mein hua hai, NASA ke ek test mein.",
       "speech": "और ये सच में हुआ है, NASA के एक test में.",
-      "on_screen_text": "SACH MEIN *HUA*",
+      "on_screen_text": null,
       "visual": {
-        "backend": "nasa",
-        "query": "vacuum chamber spacesuit test",
-        "fit": "cover",
-        "camera": "zoom_in",
-        "nasa_id": "jsc2022e045234"
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "NASA test mein suit leak",
+          "ticker": "Asli kissa  |  Aadmi bach gaya  |  Par yaad sunke daroge",
+          "nasa_id": "jsc2022e045234"
+        }
       },
-      "sfx": "riser"
+      "transition": "glitch"
     },
     {
       "id": 8,
@@ -197,12 +206,24 @@
       "speech": "Suit leak हुआ, आख़िरी याद थी ज़ुबान पे उबलता थूक.",
       "on_screen_text": null,
       "visual": {
-        "backend": "cartoon",
-        "cartoon": {
-          "type": "reaction",
-          "who": "astronaut",
-          "mood": "scared",
-          "text": "BINA GAS KA UBAAL"
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "0:14",
+          "date": "Vacuum chamber",
+          "query": "astronaut spacesuit vacuum chamber test",
+          "notes": [
+            {
+              "app": "Suit System",
+              "title": "Pressure: 0%",
+              "body": "Hosh: 14 second baaki"
+            },
+            {
+              "app": "Your Body",
+              "title": "Zubaan pe thook ubal raha hai",
+              "body": "Yeh normal nahi hai bhai"
+            }
+          ]
         }
       }
     },
@@ -218,7 +239,8 @@
         "query": "astronaut floating cupola International Space Station",
         "fit": "cover",
         "camera": "pan_up",
-        "nasa_id": "iss050e033912"
+        "nasa_id": "iss050e033912",
+        "look": "film"
       }
     },
     {
@@ -227,18 +249,22 @@
       "delivery": "excited",
       "narration": "Delhi wale toh bina saaf hawa, roz practice karte hain.",
       "speech": "[playful] Delhi वाले तो बिना साफ़ हवा, रोज़ practice करते हैं.",
-      "on_screen_text": "DELHI = *TRAINING*",
+      "on_screen_text": null,
       "visual": {
-        "backend": "nasa",
-        "query": "haze smoke northern India satellite",
-        "fit": "contain",
-        "camera": "zoom_in",
-        "nasa_id": "PIA21100"
-      },
-      "sticker": {
-        "kind": "skull",
-        "text": "AQI 330",
-        "at": 0.5
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA21100",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "label": "DELHI = *TRAINING*",
+          "frame": [
+            0.3,
+            0.5
+          ]
+        }
       }
     }
   ],

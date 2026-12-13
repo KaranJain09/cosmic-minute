@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 ROLES = {"hook", "build", "reveal", "twist", "cta"}
-BACKENDS = {"kinetic", "kenburns", "stock", "nasa", "anim", "cartoon"}
+BACKENDS = {"kinetic", "kenburns", "stock", "nasa", "anim", "cartoon", "skit"}
 CAMERAS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "still"}
 FITS = {"auto", "cover", "contain"}
 MOTIONS = {"pop", "zoom_in", "zoom_out", "shake", "slide_up", "words", "count", "pan_left", "pan_right", "pan_up"}
@@ -15,7 +15,7 @@ REQUIRED = [
 ]
 ANGLES = {"news", "event", "evergreen"}
 DELIVERIES = {"normal", "excited", "curious", "shock", "serious", "question"}
-SFX = {"none", "boom", "pop", "ding", "riser", "scratch", "boing", "whistle", "whistle_up"}
+SFX = {"none", "boom", "pop", "ding", "riser", "scratch", "boing", "whistle", "whistle_up", "whoosh"}
 ANIMS = {"compare", "counter", "bars"}
 # openers that only make sense to someone who saw a previous reel, or that waste the first second
 WEAK_OPENERS = ("yes", "no", "maybe", "so ", "so,", "today", "hey", "hi ", "welcome", "in this video",
@@ -115,7 +115,45 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
                         warns.append(f"{tag}: bubble '{c['say']}' over 5 words; keep it a punchline")
                 if s.get("on_screen_text"):
                     warns.append(f"{tag}: cartoon scenes look best with on_screen_text null (bubbles/words collide)")
-        if s.get("sticker") and (s.get("visual") or {}).get("backend") in ("cartoon", "anim"):
+        vis0 = s.get("visual") or {}
+        if vis0.get("backend") == "skit":
+            from .visuals.skits import SKIT_TYPES
+
+            sk = vis0.get("skit")
+            if not isinstance(sk, dict) or sk.get("type") not in SKIT_TYPES:
+                errors.append(f"{tag}: skit backend needs visual.skit with type in {sorted(SKIT_TYPES)}")
+            else:
+                need = {"chat": "messages", "notify": "notes", "search": "query", "breaking": "headline",
+                        "split": "a", "polaroids": "photos"}.get(sk["type"])
+                if need and not sk.get(need):
+                    errors.append(f"{tag}: skit '{sk['type']}' needs '{need}'")
+                if sk["type"] == "split" and not sk.get("b"):
+                    errors.append(f"{tag}: skit 'split' needs 'b'")
+                if sk["type"] in ("reveal", "breaking") and not (sk.get("query") or sk.get("nasa_id")):
+                    errors.append(f"{tag}: skit '{sk['type']}' needs a picture: 'query' or 'nasa_id'")
+                txt = " ".join(str(m.get("text", "")) for m in sk.get("messages") or [])
+                if re.search(r"[🌀-🫿☀-➿]", txt + str(sk.get("suggest", "")) + str(sk.get("notes", ""))):
+                    errors.append(f"{tag}: no emoji inside skits (the fonts can't draw them)")
+                if s.get("on_screen_text"):
+                    warns.append(f"{tag}: skit scenes carry their own text; set on_screen_text null")
+        if vis0.get("look"):
+            from .visuals.looks import LOOKS
+
+            if vis0["look"] not in LOOKS:
+                errors.append(f"{tag}: look '{vis0['look']}' not in {sorted(LOOKS)}")
+            elif vis0.get("backend") not in ("nasa", "stock", "kenburns"):
+                warns.append(f"{tag}: look only restyles photo/video scenes (nasa/stock/kenburns)")
+        if s.get("transition"):
+            from .visuals.looks import TRANSITIONS
+
+            if s["transition"] not in TRANSITIONS:
+                errors.append(f"{tag}: transition '{s['transition']}' not in {sorted(TRANSITIONS)}")
+        if vis0.get("cartoon", {}).get("bg") if isinstance(vis0.get("cartoon"), dict) else False:
+            from .visuals.looks import BGS
+
+            if vis0["cartoon"]["bg"] not in BGS:
+                errors.append(f"{tag}: cartoon bg '{vis0['cartoon']['bg']}' not in {sorted(BGS)}")
+        if s.get("sticker") and (s.get("visual") or {}).get("backend") in ("cartoon", "anim", "skit"):
             errors.append(f"{tag}: no stickers on cartoon/anim scenes (they cover the characters); put it on a photo/video scene")
         if s.get("timer") is not None and not (1 <= float(s["timer"]) <= 5):
             errors.append(f"{tag}: timer must be 1-5 seconds")
@@ -248,6 +286,14 @@ def _v2_checks(ep: dict, scenes: list, errors: list, warns: list) -> None:
         if a == b == c:
             warns.append(f"three '{a}' scenes in a row: vary the visuals")
             break
+    skits = [(s.get("visual") or {}).get("skit", {}).get("type") for s in scenes if (s.get("visual") or {}).get("backend") == "skit"]
+    looks = [(s.get("visual") or {}).get("look") for s in scenes if (s.get("visual") or {}).get("look")]
+    if len(skits) + len(set(looks)) < 2:
+        errors.append("v2 visuals: use at least 2 'wow' visuals per reel (skit scenes and/or photo looks); see playbook 5f")
+    if len(skits) != len(set(skits)):
+        errors.append("v2 visuals: don't repeat the same skit type in one reel")
+    if backs.count("cartoon") > 3:
+        errors.append("v2 visuals: max 3 cartoon scenes per reel (they were getting repetitive)")
     if sum(1 for b in backs if b == "anim") > 2:
         warns.append("more than 2 anim (counter/bars/compare) scenes: they all look alike, keep 1-2")
 

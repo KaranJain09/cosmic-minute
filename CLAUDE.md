@@ -36,6 +36,8 @@ Uploading_Videos/                 # project root (Windows: C:\Users\Karan\Upload
 │   │   ├── overlay.py            # badge, hook title card, on-screen text motion, CTA pills (all backends)
 │   │   ├── nasa.py               # DEFAULT: real NASA Image Library photos (no key), cached in build/cache/nasa
 │   │   ├── cartoon.py            # cartoon space characters with faces (talk/chase/boom/reaction), stickers
+│   │   ├── skits.py              # phone/internet formats: chat, notify, search, breaking, split, reveal, polaroids
+│   │   ├── looks.py              # photo looks (tv/comic/phone/film/duotone/cam), transitions, cartoon backgrounds
 │   │   ├── kinetic.py            # drifting nebula/starfield + planet/moon/sun/black-hole decor (fallback)
 │   │   ├── kenburns.py           # cinematic still: cover/contain, grade, vignette, zoom/pan camera
 │   │   └── stock.py              # OPTIONAL: Pexels/Pixabay clip fetch (needs free API key)

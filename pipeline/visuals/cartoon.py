@@ -500,6 +500,10 @@ def scene_events(scene: dict, dur: float) -> list[tuple[float, str]]:
         for k in range(int(float(scene["timer"]))):
             ev.append((k + 0.0, "tick"))
     vis = scene.get("visual") or {}
+    if vis.get("backend") == "skit":
+        from .skits import skit_events
+
+        ev += skit_events(vis.get("skit") or {}, dur)
     if vis.get("backend") == "cartoon":
         cs = vis.get("cartoon") or {}
         kind = cs.get("type")
@@ -532,7 +536,15 @@ class CartoonBackend(VisualBackend):
         self.accent2 = hex_rgb(pal["accent2"])
         self.words = getattr(ctx, "words", None)
         self._bubbles: dict = {}
-        bg = space_background(ctx.w, ctx.h, pal, ctx.seed, 300)
+        from .looks import cartoon_bg, cartoon_bg_kind
+
+        self.bgkind = cartoon_bg_kind(spec, ctx.seed, ctx.index)
+        photo = None
+        if self.bgkind == "photo":
+            from .skits import photo_for
+
+            photo = photo_for(ctx.scene.get("visual") or {})
+        bg = cartoon_bg(self.bgkind, ctx.w, ctx.h, ctx.seed, pal, photo)
         draw = {"talk": self._talk, "chase": self._chase, "boom": self._boom, "reaction": self._reaction}.get(kind, self._reaction)
         for i in range(ctx.n_frames):
             p = i / max(1, ctx.n_frames - 1)
@@ -705,7 +717,10 @@ class CartoonBackend(VisualBackend):
         W, H, dur = ctx.w, ctx.h, ctx.duration
         c = {"who": spec.get("who", "emoji"), "mood": spec.get("mood", "shock"), "then": spec.get("then")}
         x, y, r = W / 2, H * 0.44, 300
-        action_lines(frame, x, y, t, self.accent, 40)
+        if self.bgkind in ("rays", "stars"):
+            action_lines(frame, x, y, t, self.accent, 40)
+        elif self.bgkind in ("comic", "diagonal"):
+            action_lines(frame, x, y, t, (255, 255, 255), 45)
         mood = self._mood(c, t, dur)
         s = ease_out_back(t / 0.3)
         ang = 0.0

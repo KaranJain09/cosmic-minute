@@ -141,6 +141,8 @@ def sfx_sound(kind: str, sr: int, seed: int) -> np.ndarray:
         f = (1700 - 1300 * x) if kind == "whistle" else (500 + 1300 * x)
         f = f * (1 + 0.02 * np.sin(2 * np.pi * 7 * t))
         sig = (np.sin(2 * np.pi * np.cumsum(f) / sr) + 0.15 * _smooth(rng.standard_normal(len(t)), 6)) * np.minimum(1, (1 - x) * 4) * np.minimum(1, x * 30)
+    elif kind == "whoosh":
+        return (whoosh(sr, seed, 0.4) / (np.max(np.abs(whoosh(sr, seed, 0.4))) + 1e-9)).astype(np.float32)
     else:
         return np.zeros(1, dtype=np.float32)
     return (sig / (np.max(np.abs(sig)) + 1e-9)).astype(np.float32)
@@ -148,7 +150,7 @@ def sfx_sound(kind: str, sr: int, seed: int) -> np.ndarray:
 
 AUTO_SFX = {"hook": "boom", "twist": "scratch", "cta": "ding"}
 SFX_DB = {"boom": -6, "pop": -12, "ding": -12, "riser": -14, "scratch": -10, "boing": -12, "whistle": -15,
-          "whistle_up": -15, "tick": -14}
+          "whistle_up": -15, "tick": -14, "whoosh": -12}
 
 
 def pick_music(acfg: dict, ep: dict) -> Path | None:

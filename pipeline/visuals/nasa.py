@@ -201,7 +201,8 @@ class NasaBackend(VisualBackend):
 
             yield from StockBackend().frames(ctx)
             return
-        yield from still_frames(ctx, path, vis.get("fit", "auto"), image_motion(ctx))
+        fit = vis.get("fit") or ("cover" if vis.get("look") else "auto")  # looks frame the picture themselves
+        yield from still_frames(ctx, path, fit, image_motion(ctx))
 
     def _video(self, ctx: SceneCtx, vis: dict) -> Iterator[Image.Image]:
         from .video import cut_clip, video_frames

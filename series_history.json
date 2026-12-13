@@ -724,6 +724,20 @@
       "created_at": "2026-12-12T22:38:28.814139Z",
       "duration_sec": 34.2,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 50,
+      "title": "Space Mein Bina Suit Kitne Second Zinda Rahoge?",
+      "topic": "What happens to a human in the vacuum of space without a suit: you do not explode (skin holds you together) but swell; holding your breath damages the lungs; about 15 seconds of consciousness; in a NASA vacuum-chamber accident the subject's last memory was the water on his tongue starting to boil, and he survived because pressure was restored quickly.",
+      "hook": "Space mein bina suit ke, tum kitne second zinda rahoge?",
+      "cliffhanger_question": "Abhi saans rok ke dekho, stopwatch on karke: kitne second hue?",
+      "summary": "Survival format: without a suit you don't explode (skin holds), you swell, holding breath wrecks the lungs; about 15 s of consciousness (answer mid-reel); twist: NASA vacuum-chamber accident, last memory was saliva boiling on the tongue, he survived. Ending roast: Delhi AQI 'practice'.",
+      "format": "survival",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_50.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-13T18:28:08+00:00"
     }
   ]
 }

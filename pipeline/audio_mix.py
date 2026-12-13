@@ -128,6 +128,9 @@ def sfx_sound(kind: str, sr: int, seed: int) -> np.ndarray:
     elif kind == "scratch":  # record-scratch style "wait, what?"
         t = np.arange(int(0.35 * sr)) / sr
         sig = _smooth(rng.standard_normal(len(t)), 3) * np.abs(np.sin(2 * np.pi * 9 * t)) * np.exp(-t * 4)
+    elif kind == "tick":  # clock tick for countdowns
+        t = np.arange(int(0.06 * sr)) / sr
+        sig = (np.sin(2 * np.pi * 2400 * t) + 0.6 * _smooth(rng.standard_normal(len(t)), 2)) * np.exp(-t * 90)
     elif kind == "boing":  # cartoon spring
         t = np.arange(int(0.55 * sr)) / sr
         f = 170 + 140 * np.exp(-t * 5) + 35 * np.sin(2 * np.pi * 16 * t) * np.exp(-t * 3)
@@ -145,7 +148,7 @@ def sfx_sound(kind: str, sr: int, seed: int) -> np.ndarray:
 
 AUTO_SFX = {"hook": "boom", "twist": "scratch", "cta": "ding"}
 SFX_DB = {"boom": -6, "pop": -12, "ding": -12, "riser": -14, "scratch": -10, "boing": -12, "whistle": -15,
-          "whistle_up": -15}
+          "whistle_up": -15, "tick": -14}
 
 
 def pick_music(acfg: dict, ep: dict) -> Path | None:

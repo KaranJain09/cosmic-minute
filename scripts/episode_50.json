@@ -1,0 +1,281 @@
+{
+  "episode_number": 50,
+  "series_title": "cosmic_lifeee",
+  "format": "survival",
+  "title": "Space Mein Bina Suit Kitne Second Zinda Rahoge?",
+  "slug": "space-bina-suit-kitne-second",
+  "topic": "What happens to a human in the vacuum of space without a suit: you do not explode (skin holds you together) but swell; holding your breath damages the lungs; about 15 seconds of consciousness; in a NASA vacuum-chamber accident the subject's last memory was the water on his tongue starting to boil, and he survived because pressure was restored quickly.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/",
+    "https://www.livescience.com/space/space-exploration/how-long-could-a-person-survive-in-space-without-a-spacesuit",
+    "https://www.space.com/how-long-could-you-survive-in-space-without-spacesuit",
+    "https://gizmodo.com/what-would-really-happen-if-you-were-exposed-to-vacuum-5709637"
+  ],
+  "trends": [
+    {
+      "ref": "Delhi AQI stuck in 'very poor' (300+) this week",
+      "source": "https://openthemagazine.com/india/delhi-aqi-stays-very-poor-at-330-as-winter-chill-sets-in",
+      "used_in_scene": 11
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Space mein bina suit ke, tum kitne second zinda rahoge?",
+      "score": 23
+    },
+    {
+      "line": "Space mein suit phat gaya toh pehle kya hoga?",
+      "score": 19
+    },
+    {
+      "line": "Space mein tumhara thook kyun ubalne lagega?",
+      "score": 18,
+      "note": "gives away the twist"
+    },
+    {
+      "line": "Kya space mein insaan sach mein phat jaata hai?",
+      "score": 20
+    },
+    {
+      "line": "NASA ke test mein ek aadmi ka suit phata, phir?",
+      "score": 19
+    }
+  ],
+  "hook": "Space mein bina suit ke, tum kitne second zinda rahoge?",
+  "title_card": "KITNE SECOND?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 6,
+  "cliffhanger_question": "Abhi saans rok ke dekho, stopwatch on karke: kitne second hue?",
+  "summary": "Survival format: without a suit you don't explode (skin holds), you swell, holding breath wrecks the lungs; about 15 s of consciousness (answer mid-reel); twist: NASA vacuum-chamber accident, last memory was saliva boiling on the tongue, he survived. Ending roast: Delhi AQI 'practice'.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 5,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Space mein bina suit ke, tum kitne second zinda rahoge?",
+      "speech": "[curious] Space में बिना suit के, तुम कितने second ज़िंदा रहोगे?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk Earth background",
+        "fit": "cover",
+        "nasa_id": "s125e007563"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "timer": 3,
+      "narration": "Socho... teen, do, ek. 'Turant phat jaoge', yahi socha na?",
+      "speech": "[whispers] सोचो... तीन, दो, एक. [laughs] 'तुरंत फट जाओगे', यही सोचा ना?",
+      "on_screen_text": "GUESS *KARO*",
+      "visual": {
+        "backend": "nasa",
+        "media": "video",
+        "query": "Earth views from the ISS",
+        "nasa_id": "NHQ_2020_1221_Earth Views",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "sfx": "scratch",
+      "narration": "Galat. Hollywood jhooth bolta hai, skin tumhe pakad ke rakhegi.",
+      "speech": "[sarcastic] ग़लत. Hollywood झूठ बोलता है, skin तुम्हें पकड़ के रखेगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "cool",
+          "say": "Skin hai, polythene nahi"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Haan, gubbare ki tarah thoda phool zaroor jaoge.",
+      "speech": "[laughs] हाँ, गुब्बारे की तरह थोड़ा फूल ज़रूर जाओगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "shock",
+              "say": "Mera six-pack?!"
+            },
+            {
+              "who": "earth",
+              "mood": "laugh",
+              "say": "Ab family pack"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Aur galti se saans roki, toh phephde phat jayenge.",
+      "speech": "[serious] और ग़लती से साँस रोकी, तो फेफड़े फट जाएँगे.",
+      "on_screen_text": "SAANS *MAT ROKNA*",
+      "sticker": {
+        "kind": "skull",
+        "text": "HERO MAT BANO",
+        "at": 0.45
+      },
+      "visual": {
+        "backend": "nasa",
+        "query": "spacewalk astronaut ISS",
+        "nasa_id": "iss006-307-012",
+        "fit": "cover",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "sfx": "ding",
+      "narration": "Asli answer? Sirf pandrah second tak hosh rahega.",
+      "speech": "[shocked] असली answer? सिर्फ़ पंद्रह second तक होश रहेगा.",
+      "on_screen_text": "SIRF *15* SECOND",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth limb orbital sunrise from space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "count"
+        },
+        "nasa_id": "iss023e057948"
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Pandrah second... yaani tumhari ek reel jitna attention.",
+      "speech": "[sarcastic] पंद्रह second... यानी तुम्हारी एक reel जितना attention.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "dizzy",
+          "text": "RELATABLE"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "serious",
+      "sfx": "riser",
+      "narration": "Ab darawna part. NASA ke test mein ek suit leak hua.",
+      "speech": "[whispers] अब डरावना part. NASA के test में एक suit leak हुआ.",
+      "on_screen_text": "NASA *TEST* LEAK",
+      "visual": {
+        "backend": "nasa",
+        "query": "vacuum chamber spacesuit test",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "jsc2022e045234"
+      }
+    },
+    {
+      "id": 9,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Uski aakhri yaad? Zubaan pe thook ubal raha tha.",
+      "speech": "[shocked] उसकी आख़िरी याद? ज़ुबान पे थूक उबल रहा था.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "scared",
+          "text": "BINA GAS KA UBAAL"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Woh bach gaya, kyunki hawa jaldi wapas bhar di gayi.",
+      "speech": "[sighs] वो बच गया, क्योंकि हवा जल्दी वापस भर दी गई.",
+      "on_screen_text": "PHEW...",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut floating cupola International Space Station",
+        "fit": "cover",
+        "camera": "pan_up",
+        "nasa_id": "iss050e033912"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Waise Delhi wale bina saaf hawa, roz practice kar rahe hain.",
+      "speech": "[laughs] वैसे Delhi वाले बिना साफ़ हवा, रोज़ practice कर रहे हैं.",
+      "on_screen_text": "DELHI = *TRAINING*",
+      "sticker": {
+        "kind": "skull",
+        "text": "AQI 330",
+        "at": 0.5
+      },
+      "visual": {
+        "backend": "nasa",
+        "query": "haze smoke northern India satellite",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "nasa_id": "PIA21100"
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Mein Bina Suit Kitne Second Zinda Rahoge? 😳",
+    "instagram_caption": "Space mein bina suit ke tum kitne second zinda rahoge? 😳\n\nHint: Hollywood ne tumse jhooth bola hai. Aur NASA ke ek test mein jo hua, sunke thook atak jayega 💀\n\nUs dost ko bhejo jo bolta hai 'main toh astronaut banunga' 😂",
+    "description": "Space mein bina spacesuit ke kya hoga? Tum phatoge nahi (skin tumhe pakad ke rakhti hai), par body phool jaati hai, saans roke toh phephde damage ho jaate hain, aur lagbhag 15 second mein hosh chala jaata hai. NASA ke ek vacuum chamber test mein suit leak hua tha: test subject ki aakhri yaad thi zubaan pe paani ka ubalna, aur hawa jaldi wapas bharne se woh bach gaya.\nSources: Scientific American, Live Science, Space.com.",
+    "pinned_comment": "Challenge: abhi saans rok ke dekho, stopwatch on karke ⏱️ Kitne second hue? Sach bolna 😭 Delhi walon ko bonus points.",
+    "hashtags": [
+      "#astronaut",
+      "#spacesuit",
+      "#survival",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#delhiaqi",
+      "#shorts"
+    ]
+  }
+}

@@ -496,6 +496,9 @@ def scene_events(scene: dict, dur: float) -> list[tuple[float, str]]:
     st = sticker_spec(scene)
     if st and st["sfx"] not in (None, "none"):
         ev.append((st["at"] * dur, st["sfx"]))
+    if scene.get("timer"):  # clock ticks under the countdown ring
+        for k in range(int(float(scene["timer"]))):
+            ev.append((k + 0.0, "tick"))
     vis = scene.get("visual") or {}
     if vis.get("backend") == "cartoon":
         cs = vis.get("cartoon") or {}

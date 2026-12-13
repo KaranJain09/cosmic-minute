@@ -6,7 +6,7 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
-FIELDS = ["episode_number", "title", "topic", "hook", "cliffhanger_question", "summary"]
+FIELDS = ["episode_number", "title", "topic", "hook", "cliffhanger_question", "summary", "format", "angle"]
 
 
 def load(path: Path) -> dict:

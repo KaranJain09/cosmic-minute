@@ -146,14 +146,15 @@ When the user says "make the next episode" (or "make today's 2 episodes"):
 | Rule | Value |
 |---|---|
 | Length | 25–40 s, 70–105 spoken words total (voice at +12%) |
-| Hook (scene 1) | ≤ 8 words, ≤ 2.5 s; the most shocking specific claim + 2–4 word title card readable on frame 1. Never "Yes/No/Maybe/So/Did you know" |
+| Hook (scene 1) | v2 (2026-12-13): a QUESTION the viewer wants answered, ≤ 12 words, ~3–4 s, + 2–4 word title card on frame 1. The answer lands mid-reel (`answer_scene`), then a bigger twist. Never "Yes/No/Maybe/So/Did you know" |
 | Seconds 2–5 | Why it matters to the viewer + an open loop paid off near the end |
 | Scenes | 9–15; each 1.5–3.5 s (4–11 words), one idea per scene |
-| Last scene | `role: "cta"`; one easy question answerable in a word (stored in `cliffhanger_question`) |
+| Last scene | `role: "cta"`; a punchline/sting (callback, roast, loop, hot take). Never "ek word mein batao"/"comment karo" (blocked). Comment bait goes in the human-style pinned comment |
 | On-screen text | ≤ 5 words, never a copy of the caption line |
 | Language | Sentences ≤ 12 words, everyday words a 12-year-old knows, second person, concrete comparisons |
 | Standalone | No part/episode numbers, no answering a previous reel. `episode_number` is an internal ID only |
 | Topics | `angle`: news (last 7 days) / event (next 14 days) / evergreen; news and event need `sources` URLs |
+| Format | `format` rotates (what_if, myth_buster, survival, price_tag, news_personal, countdown, guess, sitcom); not one of the last 3. `review` self-score ≥ 32/40 |
 
 ---
 

@@ -57,7 +57,8 @@ class SceneOverlay:
         self.cta = self.follow = None
         if self.role == "cta":
             nxt = int(ep["episode_number"]) + 1
-            self.cta = pill(cfg["overlay"]["cta_text"], self.fu, 44, self.accent + (255,), (10, 10, 16, 255))
+            txt = cfg["overlay"].get("cta_text") or ""
+            self.cta = pill(txt, self.fu, 44, self.accent + (255,), (10, 10, 16, 255)) if txt else None
             self.follow = pill(cfg["overlay"]["follow_text"].format(next=nxt), self.fu, 36, (255, 255, 255, 235), (10, 10, 16, 255))
         self.sticker = None  # funny reaction sticker (laughing emoji, skull, side-eye...) that pops in mid-scene
         st = sticker_spec(ctx.scene)
@@ -66,6 +67,7 @@ class SceneOverlay:
 
             self.st = st
             self.sticker = sticker_image(st["kind"], st.get("text"), self.fu)
+        self.timer = float(ctx.scene.get("timer") or 0)
         self.num = number_tokens(self.text) if self.motion == "count" else None
         # darken a soft band behind the headline when the background is a real photo/video
         backend = (ctx.scene.get("visual") or {}).get("backend") or cfg["visuals"]["default_backend"]
@@ -79,6 +81,22 @@ class SceneOverlay:
             a = 175 * np.exp(-((yy - yc) / (ctx.h * 0.13)) ** 2)
             self.band = Image.fromarray(np.repeat(a[:, None], ctx.w, axis=1).astype(np.uint8), "L")
             self.band_y = y0
+
+    def _draw_timer(self, frame: Image.Image, left: float, W: int) -> None:
+        import math as _m
+        S = 230
+        img = Image.new("RGBA", (S * 2, S * 2), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        c, r = S, S - 20
+        d.ellipse([c - r, c - r, c + r, c + r], fill=(10, 10, 16, 215))
+        frac = left / self.timer
+        d.arc([c - r + 14, c - r + 14, c + r - 14, c + r - 14], -90, -90 + 360 * frac, fill=(229, 57, 53, 255), width=30)
+        num = str(max(1, _m.ceil(left))) if left > 0 else "!"
+        f = font(self.fd, 230)
+        d.text((c, c + 6), num, font=f, fill=self.accent + (255,), anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+        img = img.resize((S, S), Image.LANCZOS)
+        beat = 1 + 0.08 * max(0.0, 1 - ((self.timer - left) % 1) / 0.25)
+        paste_center(frame, scaled(img, beat), W * 0.80, self.ctx.h * 0.205)
 
     def _text_img(self, text: str, size: int = 132) -> Image.Image:
         key = f"{size}|{text}"
@@ -165,7 +183,14 @@ class SceneOverlay:
             pulse = 1 + 0.045 * math.sin(t * 6.5)
             paste_center(frame, scaled(self.cta, pulse * ease_out_back((t - 0.25) / 0.35)), W / 2, ctx.h * 0.435,
                          alpha=clamp((t - 0.25) / 0.1))
-            paste_center(frame, self.follow, W / 2, ctx.h * 0.515, alpha=clamp((t - 0.6) / 0.2))
+        if self.follow is not None:  # small follow pill late in the last scene, after the punchline lands
+            t0 = max(0.6, dur - 1.6)
+            paste_center(frame, self.follow, W / 2, ctx.h * 0.74, alpha=clamp((t - t0) / 0.25))
+
+        if self.timer:  # "socho..." countdown ring: 3, 2, 1 with ticking arc
+            left = self.timer - t
+            if left > -0.25:
+                self._draw_timer(frame, max(0.0, left), W)
 
         if self.role == "hook" and 0 < t < 0.1:  # light flash after frame 1, so frame 1 stays clean and readable
             flash = Image.new("RGB", frame.size, (255, 255, 255))

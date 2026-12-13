@@ -88,5 +88,5 @@ audio:
 
 overlay:
   badge: true                     # small channel name at top (no episode number)
-  cta_text: "COMMENT YOUR ANSWER"
-  follow_text: "FOLLOW FOR DAILY SPACE"
+  cta_text: ""                    # v2: no "comment your answer" pill; the ending is a punchline
+  follow_text: "FOLLOW @cosmic_lifeee"

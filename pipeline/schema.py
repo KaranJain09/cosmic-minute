@@ -23,6 +23,13 @@ WEAK_OPENERS = ("yes", "no", "maybe", "so ", "so,", "today", "hey", "hi ", "welc
                 "toh", "dosto", "namaste", "hello", "kya aap jaante", "aaj hum")
 UPLOAD_REQUIRED = ["youtube_title", "instagram_caption", "description", "pinned_comment", "hashtags"]
 
+# v2 reels (2026-12-13): question hook, answer revealed mid-reel, rotating formats, human endings
+FORMATS = {"what_if", "myth_buster", "survival", "price_tag", "news_personal", "countdown", "guess", "sitcom"}
+# endings/pins that killed comments on reels 34-49: never again
+BANNED_ENDINGS = ("ek word", "1 word", "one word", "word mein", "comment karo", "comment mein", "comment kar",
+                  "batao!", "batao?", "kya lagta hai", "follow karo", "like karo", "share karo")
+BANNED_PINS = ("mera vote", "a)", "b)", "ek word", "1 word")
+
 MIN_WORDS, MAX_WORDS = 70, 105   # 25-40 s at a fast, clear pace
 MIN_SCENES, MAX_SCENES = 9, 15
 
@@ -108,6 +115,10 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
                         warns.append(f"{tag}: bubble '{c['say']}' over 5 words; keep it a punchline")
                 if s.get("on_screen_text"):
                     warns.append(f"{tag}: cartoon scenes look best with on_screen_text null (bubbles/words collide)")
+        if s.get("sticker") and (s.get("visual") or {}).get("backend") in ("cartoon", "anim"):
+            errors.append(f"{tag}: no stickers on cartoon/anim scenes (they cover the characters); put it on a photo/video scene")
+        if s.get("timer") is not None and not (1 <= float(s["timer"]) <= 5):
+            errors.append(f"{tag}: timer must be 1-5 seconds")
         if s.get("sticker"):
             from .visuals.cartoon import STICKER_KINDS
 
@@ -153,10 +164,13 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
             errors.append("scene 1 must have role 'hook'")
         if scenes[-1].get("role") != "cta":
             errors.append("last scene must have role 'cta'")
-        if "?" not in scenes[-1].get("narration", ""):
-            warns.append("last scene narration has no question mark; end on a direct question")
         hook = scenes[0].get("narration", "").strip()
-        if word_count(hook) > 8:
+        v2 = "format" in ep
+        if v2:
+            _v2_checks(ep, scenes, errors, warns)
+        elif "?" not in scenes[-1].get("narration", ""):
+            warns.append("last scene narration has no question mark; end on a direct question")
+        if not v2 and word_count(hook) > 8:
             warns.append("hook narration is long; it must land in <= 2.5 s (8 words max)")
         if hook.lower().startswith(WEAK_OPENERS):
             warns.append("hook opens weakly or depends on another reel; lead with the most shocking claim")
@@ -194,10 +208,54 @@ def validate(ep: dict) -> tuple[list[str], list[str]]:
     return errors, warns
 
 
-def timing_warnings(durations: list[float], total: float) -> list[str]:
+def _v2_checks(ep: dict, scenes: list, errors: list, warns: list) -> None:
+    """Rules for v2 reels: question hook, mid-reel answer, punchline ending, human pinned comment."""
+    if ep["format"] not in FORMATS:
+        errors.append(f"format '{ep['format']}' not in {sorted(FORMATS)}")
+    hook_lines = " ".join(s.get("narration", "") for s in scenes[:2])
+    if "?" not in hook_lines:
+        errors.append("v2: scene 1 (or 2) must ASK the question the reel answers (needs a '?')")
+    if word_count(scenes[0].get("narration", "")) > 12:
+        errors.append("v2: question hook over 12 words; it must land in ~3-4 s")
+    ans = ep.get("answer_scene")
+    n = len(scenes)
+    if not isinstance(ans, int) or not (1 <= ans <= n):
+        errors.append("v2: set 'answer_scene' = id of the scene that answers the hook question")
+    elif not (0.35 <= ans / n <= 0.75):
+        errors.append(f"v2: answer_scene {ans} of {n}: reveal the answer in the middle (35-75% through), then twist")
+    for s in scenes[-2:]:
+        low = s.get("narration", "").lower()
+        hit = [b for b in BANNED_ENDINGS if b in low]
+        if hit:
+            errors.append(f"scene {s.get('id')}: dead ending phrase {hit}; end on a punchline/sting, ask in the pinned comment")
+    pin = ep.get("upload", {}).get("pinned_comment", "").lower()
+    hit = [b for b in BANNED_PINS if b in pin]
+    if hit:
+        errors.append(f"pinned_comment uses the old poll template {hit}; write it like a real person (see playbook)")
+    if not ep.get("review"):
+        warns.append("no 'review' block: score the script (playbook step 3g) and rewrite until it passes")
+    else:
+        r = ep["review"]
+        tot = sum(v for v in r.values() if isinstance(v, (int, float)))
+        if tot < 32:
+            errors.append(f"review total {tot}/40 < 32: rewrite the weak parts before saving")
+    cartoon_types = [(s.get("visual") or {}).get("cartoon", {}).get("type") for s in scenes
+                     if (s.get("visual") or {}).get("backend") == "cartoon"]
+    if cartoon_types and len(set(cartoon_types)) == 1 and len(cartoon_types) > 1:
+        warns.append(f"all cartoon scenes are '{cartoon_types[0]}'; mix talk/chase/boom/reaction")
+    backs = [(s.get("visual") or {}).get("backend") for s in scenes]
+    for a, b, c in zip(backs, backs[1:], backs[2:]):
+        if a == b == c:
+            warns.append(f"three '{a}' scenes in a row: vary the visuals")
+            break
+    if sum(1 for b in backs if b == "anim") > 2:
+        warns.append("more than 2 anim (counter/bars/compare) scenes: they all look alike, keep 1-2")
+
+
+def timing_warnings(durations: list[float], total: float, hook_max: float = 2.7) -> list[str]:
     w = []
-    if durations and durations[0] > 2.7:
-        w.append(f"hook runs {durations[0]:.2f}s (target <= 2.5 s)")
+    if durations and durations[0] > hook_max:
+        w.append(f"hook runs {durations[0]:.2f}s (target <= {hook_max} s)")
     for i, d in enumerate(durations[1:], 2):
         if d < 1.2 or d > 4.0:
             w.append(f"scene {i} runs {d:.2f}s (target 1.5-3.5 s)")

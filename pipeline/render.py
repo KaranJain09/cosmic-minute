@@ -103,7 +103,7 @@ def build(script: Path, cfg: dict, *, force: bool = False, tts_override: str | N
 
         durations = [f / FPS for f in n_frames]
         total = sum(durations)
-        for w in schema.timing_warnings(durations, total):
+        for w in schema.timing_warnings(durations, total, 4.6 if "format" in ep else 2.7):
             print(f"  warn: {w}")
         print(f"→ runtime {total:.1f}s, {sum(n_frames)} frames")
 

@@ -736,9 +736,9 @@
       "angle": "evergreen",
       "script_file": "scripts/episode_50.json",
       "output_file": "upload videos/ep_050_space-bina-suit-kitne-second.mp4",
-      "status": "scripted",
+      "status": "rendered",
       "created_at": "2026-12-13T18:28:08+00:00",
-      "duration_sec": 48.73,
+      "duration_sec": 43.0,
       "voice_engine": "elevenlabs"
     }
   ]

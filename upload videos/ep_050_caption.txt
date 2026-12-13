@@ -30,5 +30,5 @@ Challenge: abhi saans rok ke dekho, stopwatch on karke ⏱️ Kitne second hue? 
 
 --------------------------------------------
 file: ep_050_space-bina-suit-kitne-second.mp4
-duration: 48.7s | 1080x1920 | 30fps
+duration: 43.0s | 1080x1920 | 30fps
 cliffhanger: Abhi saans rok ke dekho, stopwatch on karke: kitne second hue?

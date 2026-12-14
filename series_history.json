@@ -783,9 +783,11 @@
       "format": "what_if",
       "angle": "evergreen",
       "script_file": "scripts/episode_53.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-14T22:41:24+00:00"
+      "output_file": "upload videos/ep_053_chaand-gayab-ho-jaye-toh.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-14T22:41:24+00:00",
+      "duration_sec": 35.5,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 54,
@@ -797,9 +799,11 @@
       "format": "countdown",
       "angle": "evergreen",
       "script_file": "scripts/episode_54.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-14T22:41:24+00:00"
+      "output_file": "upload videos/ep_054_weight-sabse-kam-kahan.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-14T22:41:24+00:00",
+      "duration_sec": 34.07,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

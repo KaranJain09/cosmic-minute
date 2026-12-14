@@ -772,6 +772,34 @@
       "created_at": "2026-12-13T22:40:26+00:00",
       "duration_sec": 30.9,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 53,
+      "title": "Agar Chaand Aaj Raat Gayab Ho Jaye, Toh Kya Hoga?",
+      "topic": "What if the Moon vanished tonight: no explosion, Earth keeps orbiting. First thing you notice: nights become much darker. Tides shrink to roughly a third of today's range because the Moon pulls the oceans about twice as hard as the Sun (Sun's tidal force ~46% of the Moon's). Twist: the Moon steadies Earth's 23.5-degree tilt; without it scientists think the tilt would wobble far more over hundreds of thousands to millions of years, making seasons and climate extreme.",
+      "hook": "Agar Chaand aaj raat gayab ho jaye, sabse pehle kya hoga?",
+      "cliffhanger_question": "Bachpan mein Chaand ke baare mein tum kya ulta-seedha sochte the?",
+      "summary": "What if: the Moon vanishes tonight. Wrong guess: Earth explodes; reality: no bang. Answer: nights go dark (Karva Chauth chhalni sees only darkness) and tides drop to about a third, because the Moon out-pulls the Sun. Twist: the Moon steadies Earth's tilt; without it Earth wobbles like a top over ages and seasons go mad. Sting: 'Chanda mama door ke', ab bahut door ke.",
+      "format": "what_if",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_53.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-14T22:41:24+00:00"
+    },
+    {
+      "episode_number": 54,
+      "title": "Kahan Tumhara Weight Sabse Kam Hoga? Number 1 Pagal Hai",
+      "topic": "Countdown: three places where you would weigh the least. #3 the Moon (about 1/6 of Earth gravity: a 60 kg person weighs like 10 kg). #2 dwarf planet Ceres (about 0.029 g: under 2 kg). #1 a comet like 67P: ESA's 100 kg Philae lander weighed about as much as 1 gram does on Earth, so you would weigh a few grams. Twist: escape speed there is only about 0.4-0.5 m/s, slower than walking pace (~1.4 m/s), so a hard jump would send you off the comet for good.",
+      "hook": "Teen jagah jahan tumhara weight sabse kam hoga. Number one?",
+      "cliffhanger_question": "Chaand pe tumhara weight kitna aayega? Apna weight 6 se divide karo.",
+      "summary": "Countdown: where you'd weigh the least, opened with a post-shaadi-season laddoo joke. #3 Moon: 60 kg becomes 10 kg. #2 Ceres: under 2 kg, weighing machine confused. #1 answer mid-reel: a comet, just a few grams (ESA's 100 kg Philae weighed ~1 gram). Twist: escape speed is slower than your walk, jump hard and you never come back. Sting: diet chhodo, comet pakdo, return ticket mat bhoolna.",
+      "format": "countdown",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_54.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-14T22:41:24+00:00"
     }
   ]
 }

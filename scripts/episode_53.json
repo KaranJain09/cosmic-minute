@@ -1,0 +1,334 @@
+{
+  "episode_number": 53,
+  "series_title": "cosmic_lifeee",
+  "format": "what_if",
+  "title": "Agar Chaand Aaj Raat Gayab Ho Jaye, Toh Kya Hoga?",
+  "slug": "chaand-gayab-ho-jaye-toh",
+  "topic": "What if the Moon vanished tonight: no explosion, Earth keeps orbiting. First thing you notice: nights become much darker. Tides shrink to roughly a third of today's range because the Moon pulls the oceans about twice as hard as the Sun (Sun's tidal force ~46% of the Moon's). Twist: the Moon steadies Earth's 23.5-degree tilt; without it scientists think the tilt would wobble far more over hundreds of thousands to millions of years, making seasons and climate extreme.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+    "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow/",
+    "https://www.popsci.com/what-would-happen-if-moon-suddenly-disappeared/",
+    "https://physicsworld.com/a/whats-in-a-moon/",
+    "https://science.nasa.gov/moon/tides",
+    "https://www.livescience.com/29621-what-causes-the-tides.html",
+    "https://oceanservice.noaa.gov/education/tutorial_tides/media/supp_tide02.html"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Agar Chaand aaj raat gayab ho jaye, sabse pehle kya hoga?",
+      "score": 23
+    },
+    {
+      "line": "Chaand na hota toh tum zinda hote?",
+      "score": 19,
+      "note": "too heavy, answer is mostly yes"
+    },
+    {
+      "line": "Chaand ko ghar ka bijli ka bill kitna aata?",
+      "score": 15,
+      "note": "doesn't lead to a fact"
+    },
+    {
+      "line": "Chaand gayab hua toh samundar ka kya hoga?",
+      "score": 19,
+      "note": "gives away the main beat"
+    },
+    {
+      "line": "Karva Chauth se pehle Chaand chala gaya toh?",
+      "score": 18,
+      "note": "too narrow, risks the festival joke in the hook"
+    }
+  ],
+  "hook": "Agar Chaand aaj raat gayab ho jaye, sabse pehle kya hoga?",
+  "title_card": "CHAAND GAYAB?",
+  "hook_tag": "LAST WALA DARAWNA",
+  "answer_scene": 4,
+  "cliffhanger_question": "Bachpan mein Chaand ke baare mein tum kya ulta-seedha sochte the?",
+  "summary": "What if: the Moon vanishes tonight. Wrong guess: Earth explodes; reality: no bang. Answer: nights go dark (Karva Chauth chhalni sees only darkness) and tides drop to about a third, because the Moon out-pulls the Sun. Twist: the Moon steadies Earth's tilt; without it Earth wobbles like a top over ages and seasons go mad. Sting: 'Chanda mama door ke', ab bahut door ke.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Agar Chaand aaj raat gayab ho jaye, sabse pehle kya hoga?",
+      "speech": "[curious] अगर चाँद आज रात ग़ायब हो जाए, सबसे पहले क्या होगा?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "full moon",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "nasa_id": "GSFC_20171208_Archive_e001861"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Log sochte hain Earth phat jaayegi. Par koi dhamaka nahi.",
+      "speech": "[playful] लोग सोचते हैं Earth फट जाएगी. पर कोई धमाका नहीं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "boom",
+          "a": {
+            "who": "asteroid",
+            "mood": "angry"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "scared",
+            "then": "cool"
+          },
+          "text": "DHAMAKA?",
+          "debris": {
+            "who": "moon",
+            "mood": "shock",
+            "say": "Main toh gaya"
+          },
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Earth chupchaap ghoomti rahegi, jaise kuch hua hi nahi.",
+      "speech": "Earth चुपचाप घूमती रहेगी, जैसे कुछ हुआ ही नहीं.",
+      "on_screen_text": "SAB *NORMAL*?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Blue Marble Earth",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "film",
+        "nasa_id": "GSFC_20171208_Archive_e001386"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "SACH MEIN?",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 4,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Pehla jhatka aankhon ko: raatein ekdum kaali ho jaayengi.",
+      "speech": "[serious] पहला झटका आँखों को: रातें एकदम काली हो जाएँगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "11:47",
+          "query": "night sky Milky Way",
+          "notes": [
+            {
+              "app": "MOON",
+              "title": "Account deleted",
+              "body": "Ab torch se kaam chalao"
+            },
+            {
+              "app": "Mummy",
+              "title": "Chhat pe mat jaana",
+              "body": "Kuch dikhega bhi nahi"
+            }
+          ],
+          "nasa_id": "iss073e0982823"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Karva Chauth pe chhalni se dekhoge, toh sirf andhera.",
+      "speech": "करवा चौथ पे छलनी से देखोगे, तो सिर्फ़ अँधेरा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "earth",
+          "mood": "sad",
+          "text": "CHAAND KAHAN?",
+          "bg": "stars"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aur samundar ki lehrein, sirf ek tihaai reh jaayengi.",
+      "speech": "और समुंदर की लहरें, सिर्फ़ एक तिहाई रह जाएँगी.",
+      "on_screen_text": "TIDES *1/3*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Bay of Fundy tide",
+        "nasa_id": "PIA01912",
+        "fit": "cover",
+        "camera": "pan_up"
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Kyunki samundar ko Sooraj se zyada, Chaand kheenchta hai.",
+      "speech": "क्योंकि समुंदर को सूरज से ज़्यादा, चाँद खींचता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "SAMUNDAR KO KAUN KHEENCHE?",
+          "unit": "%",
+          "items": [
+            {
+              "label": "SOORAJ",
+              "value": 46
+            },
+            {
+              "label": "CHAAND",
+              "value": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Par darawni baat: Earth ka jhukaav Chaand hi sambhalta hai.",
+      "speech": "[serious] पर डरावनी बात: Earth का झुकाव चाँद ही संभालता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "EARTH KA BALANCE GAYA",
+          "ticker": "Chaand ne resign kiya. Jhukaav ab bina supervisor ke. Seasons ne kaha: ab hum apni marzi ke maalik.",
+          "nasa_id": "GSFC_20171208_Archive_e002131"
+        }
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Uske bina, laakhon saal mein Earth latoo jaisi dagmagayegi.",
+      "speech": "उसके बिना, लाखों साल में Earth लट्टू जैसी डगमगाएगी.",
+      "on_screen_text": "*LATOO* EARTH",
+      "visual": {
+        "backend": "nasa",
+        "query": "NASA Blue Marble 2007 East",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "comic",
+        "nasa_id": "GSFC_20171208_Archive_e002130"
+      },
+      "sticker": {
+        "kind": "dizzy",
+        "text": "CHAKKAR",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Scientists sochte hain, mausam ekdum pagal ho jaayenge.",
+      "speech": "Scientists सोचते हैं, मौसम एकदम पागल हो जाएँगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "query": "Dust Storm Sahara Desert",
+              "label": "MAHINO LOO",
+              "nasa_id": "s49-92-071"
+            },
+            {
+              "query": "Jakobshavn glacier ice",
+              "label": "MAHINO BARF",
+              "nasa_id": "GSFC_20171208_Archive_e001754"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur lori? Chanda mama door ke, ab bahut door ke.",
+      "speech": "[sarcastic] और लोरी? चंदा मामा दूर के, अब बहुत दूर के.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "sad",
+              "say": "Wapas aaja yaar"
+            },
+            {
+              "who": "moon",
+              "mood": "cool",
+              "say": "Seen at 2 AM"
+            }
+          ],
+          "bg": "comic"
+        }
+      },
+      "sfx": "pop"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Agar Chaand Aaj Raat Gayab Ho Jaye, Toh Kya Hoga? 🌕",
+    "instagram_caption": "Agar Chaand aaj raat gayab ho jaye, sabse pehle kya hoga? 🌕\n\nHint: dhamaka nahi hoga. Par jo dheere dheere hoga, woh dhamake se bhi darawna hai. Aur Karva Chauth wali aunties ka plan bhi gaya 💀\n\nUs dost ko bhejo jo har raat Chaand ki photo story pe daalta hai 😂",
+    "description": "Agar Chaand gayab ho jaye toh kya hoga? Koi dhamaka nahi, par raatein bahut kaali ho jaayengi.\nSamundar ki tides lagbhag ek tihaai reh jaayengi, kyunki tides banane mein Chaand ka khinchaav Sooraj se lagbhag do guna hai.\nChaand Earth ke 23.5 degree jhukaav ko sthir rakhta hai; scientists ke hisaab se uske bina laakhon saal mein jhukaav bahut zyada dagmagayega aur mausam extreme ho jaayenge.\nSources: Live Science, Astronomy.com, Popular Science, Physics World, NASA.",
+    "pinned_comment": "Confession: main 8 saal tak sach mein maanta tha ki Chaand meri car ke saath saath chal raha hai 😭 Tum bachpan mein Chaand ke baare mein kya ulta-seedha sochte the?",
+    "hashtags": [
+      "#moon",
+      "#chaand",
+      "#whatif",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "Pick from the in-app trending list this week (no verified India-only chart found today). Candidates: a soft lullaby-style music-box instrumental (fits the 'Chanda mama' sting) or 'Deck The Halls' jazz version - Global Genius (top trending Reels audio early Dec 2026, socialpilot.co/blog/instagram-reels-trends). Mood: calm, eerie drop at the twist (scene 8). Volume ~30%."
+  }
+}

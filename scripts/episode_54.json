@@ -1,0 +1,312 @@
+{
+  "episode_number": 54,
+  "series_title": "cosmic_lifeee",
+  "format": "countdown",
+  "title": "Kahan Tumhara Weight Sabse Kam Hoga? Number 1 Pagal Hai",
+  "slug": "weight-sabse-kam-kahan",
+  "topic": "Countdown: three places where you would weigh the least. #3 the Moon (about 1/6 of Earth gravity: a 60 kg person weighs like 10 kg). #2 dwarf planet Ceres (about 0.029 g: under 2 kg). #1 a comet like 67P: ESA's 100 kg Philae lander weighed about as much as 1 gram does on Earth, so you would weigh a few grams. Twist: escape speed there is only about 0.4-0.5 m/s, slower than walking pace (~1.4 m/s), so a hard jump would send you off the comet for good.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/The_Rosetta_lander",
+    "https://www.space.com/30088-philae-comet-landing-discoveries-rosetta-infographic.html",
+    "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "https://mathscinotes.com/2014/11/estimating-the-weight-of-philae-on-comet-67p",
+    "https://www.livescience.com/33356-weight-on-planets-mars-moon.html",
+    "https://en.wikipedia.org/wiki/Surface_gravity",
+    "https://ishvaram.com/blog/shaadi-muhurat-december-2026/"
+  ],
+  "trends": [
+    {
+      "ref": "Wedding season: December 2026 shaadi muhurats ran till Dec 12 (next window mid-January), so the post-shaadi laddoo weight joke is timely",
+      "source": "https://ishvaram.com/blog/shaadi-muhurat-december-2026/",
+      "used_in_scene": 2
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Teen jagah jahan tumhara weight sabse kam hoga. Number one?",
+      "score": 23
+    },
+    {
+      "line": "Bina gym ke 59 kilo kaise ghataoge?",
+      "score": 21,
+      "note": "clickbaity, answer feels like a trick"
+    },
+    {
+      "line": "Kahan tumhara weight ek sikke jitna hoga?",
+      "score": 20,
+      "note": "gives away the #1 answer"
+    },
+    {
+      "line": "Chaand pe tumhara weight kitna hoga?",
+      "score": 17,
+      "note": "old, most people know 1/6"
+    },
+    {
+      "line": "Solar system ka sabse best diet plan kya hai?",
+      "score": 19,
+      "note": "vague"
+    }
+  ],
+  "hook": "Teen jagah jahan tumhara weight sabse kam hoga. Number one?",
+  "title_card": "WEIGHT GAAYAB?",
+  "hook_tag": "NUMBER 1 PAGAL HAI",
+  "answer_scene": 6,
+  "cliffhanger_question": "Chaand pe tumhara weight kitna aayega? Apna weight 6 se divide karo.",
+  "summary": "Countdown: where you'd weigh the least, opened with a post-shaadi-season laddoo joke. #3 Moon: 60 kg becomes 10 kg. #2 Ceres: under 2 kg, weighing machine confused. #1 answer mid-reel: a comet, just a few grams (ESA's 100 kg Philae weighed ~1 gram). Twist: escape speed is slower than your walk, jump hard and you never come back. Sting: diet chhodo, comet pakdo, return ticket mat bhoolna.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 5,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Teen jagah jahan tumhara weight sabse kam hoga. Number one?",
+      "speech": "[curious] तीन जगह जहाँ तुम्हारा weight सबसे कम होगा. Number one?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut floats free of tether EVA",
+        "nasa_id": "STS064-45-014",
+        "fit": "cover",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Shaadi ke laddoo ke baad, yeh list zaroori hai.",
+      "speech": "[playful] शादी के लड्डू के बाद, यह list ज़रूरी है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "weight kam kaise kare",
+          "suggest": [
+            "weight kam kaise kare bina gym",
+            "weight kam kaise kare shaadi ke baad",
+            "weight kam kaise kare space mein"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Number three, Chaand: saath kilo wale tum, sirf das kilo.",
+      "speech": "Number three, चाँद: साठ किलो वाले तुम, सिर्फ़ दस किलो.",
+      "on_screen_text": "60 KG = *10 KG*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Aldrin walks on lunar surface",
+        "nasa_id": "as11-40-5903",
+        "fit": "cover",
+        "camera": "pan_right",
+        "look": "tv"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Number two, dwarf planet Ceres: do kilo se bhi kam.",
+      "speech": "Number two, dwarf planet Ceres: दो किलो से भी कम.",
+      "on_screen_text": "*1.7* KILO",
+      "visual": {
+        "backend": "nasa",
+        "query": "Ceres global view Dawn",
+        "nasa_id": "PIA19619",
+        "fit": "contain",
+        "camera": "still",
+        "look": "duotone"
+      },
+      "face": {
+        "mood": "smug",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.2
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Aur number one pe, weighing machine confuse ho jaayegi.",
+      "speech": "और number one पे, weighing machine confuse हो जाएगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "dizzy",
+          "text": "ERROR: KG?",
+          "bg": "grid"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Ek comet! Wahan tumhara weight bas kuch gram hoga.",
+      "speech": "[excited] एक comet! वहाँ तुम्हारा weight बस कुछ ग्राम होगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA18823",
+          "focus": [
+            0.35,
+            0.75
+          ],
+          "frame": [
+            0.5,
+            0.5
+          ],
+          "label": "COMET 67P"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "ESA ka sau kilo ka robot, wahan bas ek gram.",
+      "speech": "ESA का सौ किलो का robot, वहाँ बस एक ग्राम.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "EARTH PE 100 KG",
+            "who": "astronaut",
+            "mood": "smug"
+          },
+          "b": {
+            "label": "COMET PE 1 GRAM",
+            "nasa_id": "PIA18876"
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par twist: wahan zor se koode, toh wapas nahi aaoge.",
+      "speech": "[serious] पर twist: वहाँ ज़ोर से कूदे, तो वापस नहीं आओगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "comet",
+            "mood": "laugh",
+            "say": "Bye bye!"
+          },
+          "b": {
+            "who": "astronaut",
+            "mood": "scared",
+            "say": "Bachaooo"
+          },
+          "bg": "rays"
+        }
+      },
+      "transition": "glitch",
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Kyunki wahan escape speed, tumhari chaal se bhi dheemi hai.",
+      "speech": "क्योंकि वहाँ escape speed, तुम्हारी चाल से भी धीमी है.",
+      "on_screen_text": "*0.5* METER/SEC",
+      "visual": {
+        "backend": "nasa",
+        "query": "Comet from 40 Meters surface",
+        "nasa_id": "PIA18878",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "cam"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "ONE WAY",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Toh diet chhodo, comet pakdo. Bas return ticket mat bhoolna.",
+      "speech": "[sarcastic] तो diet छोड़ो, comet पकड़ो. बस return ticket मत भूलना.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Gym Trainer",
+          "who": "astronaut",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Kal gym aa rahe ho?"
+            },
+            {
+              "from": "me",
+              "text": "Nahi bro, comet ja raha"
+            },
+            {
+              "from": "them",
+              "text": "Wapas kab?"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Weight Sabse Kam Kahan Hoga? Number 1 Pagal Hai 😳",
+    "instagram_caption": "Teen jagah jahan tumhara weight sabse kam hoga. Number one? 😳\n\nHint: Chaand toh sirf number three hai. Number one pe weighing machine bhi haath jod degi, aur ek galat jump tumhe hamesha ke liye bye bol dega 💀\n\nUs dost ko bhejo jo shaadi season mein 4 kilo badha ke aaya hai 😂",
+    "description": "Weight sabse kam kahan hoga? Chaand pe gravity Earth ki lagbhag 1/6 hai: 60 kilo wala insaan 10 kilo jaisa. Dwarf planet Ceres pe lagbhag 3%: 2 kilo se kam.\nComet 67P pe ESA ka 100 kilo ka Philae lander lagbhag 1 gram jitna bhaari tha, toh tumhara weight bas kuch gram hoga. Wahan escape speed sirf lagbhag aadha meter per second hai, chalne ki speed se bhi kam.\nSources: ESA, Space.com, Live Science, Wikipedia (Philae, Surface gravity).",
+    "pinned_comment": "Mera Chaand wala weight: 12 kilo. Comet wala: shayad ek samosa ki chutney jitna 💀 Apna weight 6 se divide karo, Chaand pe tum kitne ho? Sach bolna, shaadi wala weight bhi gino 😭",
+    "hashtags": [
+      "#weight",
+      "#comet",
+      "#moon",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "Pick from the in-app trending list this week (no verified India-only chart found today). Candidates: a punchy shaadi-style dhol instrumental (matches the laddoo joke) or 'Deck The Halls' jazz version - Global Genius (top trending Reels audio early Dec 2026, socialpilot.co/blog/instagram-reels-trends). Mood: bouncy countdown, hit on the answer (scene 6). Volume ~30%."
+  }
+}

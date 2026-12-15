@@ -815,9 +815,11 @@
       "format": "myth_buster",
       "angle": "evergreen",
       "script_file": "scripts/episode_55.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-15T22:42:01+00:00"
+      "output_file": "upload videos/ep_055_china-ki-deewar-space-se.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-15T22:42:01+00:00",
+      "duration_sec": 28.1,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 56,
@@ -829,9 +831,11 @@
       "format": "sitcom",
       "angle": "evergreen",
       "script_file": "scripts/episode_56.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-15T22:42:01+00:00"
+      "output_file": "upload videos/ep_056_planets-hostel-ganda-roommate.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-15T22:42:01+00:00",
+      "duration_sec": 28.4,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

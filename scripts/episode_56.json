@@ -1,0 +1,315 @@
+{
+  "episode_number": 56,
+  "series_title": "cosmic_lifeee",
+  "format": "sitcom",
+  "title": "Planets Ke Hostel Mein Sabse Ganda Roommate Kaun?",
+  "slug": "planets-hostel-ganda-roommate",
+  "topic": "Sitcom: if the planets shared a hostel, who is the worst roommate? Wrong guesses: Venus (about 465 C, toxic sulfuric-acid clouds) and Jupiter (about 2.5 times the mass of all the other planets combined). Answer: Uranus. A 2018 Gemini North study (Nature Astronomy, Irwin et al.) found hydrogen sulfide, the rotten-egg gas, in its cloud tops. It is tilted about 98 degrees, so it rolls around the Sun on its side and each pole gets about 42 years of darkness. Voyager 2 measured the coldest planetary atmosphere temperature on record there, about -224 C (49 K). Sting: the lead scientist said you would die from the cold (about -200 C) and lack of oxygen long before you noticed the smell.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.jpl.nasa.gov/news/what-uranus-cloud-tops-have-in-common-with-rotten-eggs/",
+    "https://www.space.com/40374-uranus-clouds-smell-rotten-eggs.html",
+    "https://www.sciencenews.org/article/uranus-smells-rotten-eggs",
+    "https://science.nasa.gov/uranus/facts/",
+    "https://www.timeanddate.com/astronomy/planets/uranus",
+    "https://www.guinnessworldrecords.com/world-records/600833-coldest-measured-atmospheric-temperature-on-a-planet",
+    "https://science.nasa.gov/jupiter/facts/",
+    "https://science.nasa.gov/venus/facts/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Agar planets ek hostel mein rehte, sabse ganda roommate kaun?",
+      "score": 22,
+      "note": "everyone has a hostel/PG roommate story, invites a guess (Venus? Jupiter?)"
+    },
+    {
+      "line": "Solar system ka sabse badboodaar planet kaunsa hai?",
+      "score": 19,
+      "note": "good curiosity, no story frame"
+    },
+    {
+      "line": "Kis planet se sade ande ki smell aati hai?",
+      "score": 17,
+      "note": "gives the twist away in second 1"
+    },
+    {
+      "line": "Planets ki family mein sabse toxic kaun hai?",
+      "score": 18,
+      "note": "toxic is overused"
+    },
+    {
+      "line": "Agar planets PG mein rehte, kiska rent sabse kam hota?",
+      "score": 15,
+      "note": "no clean factual answer"
+    }
+  ],
+  "hook": "Agar planets ek hostel mein rehte, sabse ganda roommate kaun?",
+  "title_card": "GANDA ROOMMATE?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 4,
+  "cliffhanger_question": "Tumhare hostel/PG ka 'Uranus' kaun tha? Tag karo, woh samajh jaayega.",
+  "summary": "Sitcom: planets as hostel roommates. Wrong guesses Venus (465 C, toxic) and Jupiter (2.5x everyone else's mass). Answer mid-reel: Uranus, whose clouds hold hydrogen sulfide, the rotten-egg gas (2018 Gemini study), with a cheeky name joke. It lies on its side (98 deg tilt) so one side gets ~42 years of night (Kumbhkaran joke in a chat), and it holds the coldest measured planetary atmosphere, -224 C. Sting: relax, you'd freeze before you smelled it.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 5,
+    "share_trigger": 5,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Agar planets ek hostel mein rehte, sabse ganda roommate kaun?",
+      "speech": "[playful] अगर planets एक hostel में रहते, सबसे गंदा roommate कौन?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "scared",
+              "say": "Naya roommate aaya"
+            },
+            {
+              "who": "mars",
+              "mood": "smug",
+              "say": "Pray karo"
+            }
+          ],
+          "bg": "comic"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Sab bolenge Venus, garam aur toxic.",
+      "speech": "सब बोलेंगे Venus, गरम और toxic.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Venus global view",
+        "nasa_id": "PIA00271",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "465°C",
+        "at": 0.3
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Ya Jupiter, jo akela baaki sab se dhai guna bhaari.",
+      "speech": "या Jupiter, जो अकेला बाकी सब से ढाई गुना भारी.",
+      "on_screen_text": "*2.5X* BHAARI",
+      "visual": {
+        "backend": "nasa",
+        "query": "High Resolution Globe of Jupiter",
+        "nasa_id": "PIA02873",
+        "fit": "cover",
+        "camera": "still"
+      },
+      "face": {
+        "mood": "smug",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.2
+      }
+    },
+    {
+      "id": 4,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Par asli winner hai Uranus.",
+      "speech": "[excited] पर असली winner है Uranus.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA18182",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "frame": [
+            0.5,
+            0.5
+          ],
+          "label": "URANUS"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Uske badalon mein hydrogen sulfide hai, sade ande wali smell.",
+      "speech": "उसके बादलों में hydrogen sulfide है, सड़े अंडे वाली smell.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "2:47",
+          "query": "Uranus Hubble atmosphere",
+          "notes": [
+            {
+              "app": "YOUR NOSE",
+              "title": "Smell alert: sade ande",
+              "body": "Source: Room 7, Uranus"
+            },
+            {
+              "app": "HOSTEL WARDEN",
+              "title": "Kaun hai yeh?",
+              "body": "Kal subah sab mere office mein"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Naam pe hasna band karo, smell bhi naam jaisi hai.",
+      "speech": "[sarcastic] नाम पे हँसना बंद करो, smell भी नाम जैसी है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "alien",
+          "mood": "laugh",
+          "then": "shock",
+          "text": "NAAM TOH SUNA HOGA",
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aur yeh saala hamesha let ke ghoomta hai, side pe.",
+      "speech": "और यह साला हमेशा लेट के घूमता है, side पे.",
+      "on_screen_text": "98° *LETA HUA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Keck Telescope views of Uranus",
+        "nasa_id": "PIA17306",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "duotone"
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Isliye ek side pe bayaalis saal tak raat rehti hai.",
+      "speech": "[serious] इसलिए एक side पे बयालीस साल तक रात रहती है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Uranus (Room 7)",
+          "who": "alien",
+          "status": "sleeping",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Good night guys"
+            },
+            {
+              "from": "me",
+              "text": "Kab uthega bhai?"
+            },
+            {
+              "from": "them",
+              "text": "42 saal baad. Kumbhkaran se poochna"
+            }
+          ]
+        }
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur sabse thanda record bhi yahi: minus do sau chaubees degree.",
+      "speech": "और सबसे ठंडा record भी यही: माइनस दो सौ चौबीस degree.",
+      "on_screen_text": "*-224°C*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Voyager 2 crescent Uranus",
+        "nasa_id": "PIA00346",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "cam"
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "normal",
+      "narration": "Toh tension mat lo, smell aane se pehle tum jam jaoge.",
+      "speech": "[calm] तो tension मत लो, smell आने से पहले तुम जम जाओगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "happy",
+          "then": "dizzy",
+          "text": "FROZEN",
+          "bg": "grid"
+        }
+      },
+      "sfx": "scratch"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Planets Ke Hostel Mein Sabse Ganda Roommate Kaun? 🤢",
+    "instagram_caption": "Agar planets ek hostel mein rehte, sabse ganda roommate kaun hota? 🤔\n\nVenus aur Jupiter toh bas trailer hain. Asli wale ke kamre ke bahar warden bhi mask laga ke khada hai 💀\n\nUs roommate ko bhejo jiske kamre mein ghusne se pehle saans rokni padti thi 😂",
+    "description": "Agar planets hostel mein rehte, sabse ganda roommate Uranus hota.\n2018 mein Gemini North telescope se scientists ne Uranus ke badalon mein hydrogen sulfide paaya, wahi gas jisse sade ande ki smell aati hai. Uranus lagbhag 98 degree jhuka hai, isliye side pe let ke Sooraj ka chakkar lagata hai aur har pole pe lagbhag 42 saal raat rehti hai. Voyager 2 ne wahan -224 degree Celsius naapa, kisi planet ke atmosphere ka sabse thanda record.\nVenus ka surface lagbhag 465 degree Celsius hai, aur Jupiter baaki saare planets ko mila ke bhi unse lagbhag dhai guna bhaari hai.\nSources: NASA/JPL, NASA Science, Space.com, Science News, Guinness World Records, timeanddate.com.",
+    "pinned_comment": "Hostel mein humara bhi ek Uranus tha: 3 din purane moze, dopahar 2 baje tak sota tha 💀 Tumhare PG ka Uranus kaun tha? Usko tag karo, woh khud samajh jaayega 👇",
+    "hashtags": [
+      "#uranus",
+      "#planets",
+      "#hostellife",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India Reels audio chart for this week was reachable today; pick from the in-app trending list. Option 1: a goofy sitcom/bassoon comedy instrumental, pause on the answer (scene 4) and the name joke (scene 6). Option 2: a lo-fi 'hostel night' beat under the chat scene. Volume ~30%."
+  }
+}

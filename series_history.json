@@ -804,6 +804,34 @@
       "created_at": "2026-12-14T22:41:24+00:00",
       "duration_sec": 34.07,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 55,
+      "title": "China Ki Deewar Space Se Dikhti Hai? GK Book Galat Thi",
+      "topic": "Myth buster: the GK-book 'fact' that the Great Wall of China is visible from space (or even from the Moon). China's first astronaut Yang Liwei (Shenzhou 5, Oct 2003) said after landing that he did not see the wall. NASA says it is not visible from the Moon and is difficult or impossible to see from Earth orbit without high-powered lenses: it is very long but only about 6 m wide and close in colour to the land around it (from ~400 km that is like spotting a coin about 1.5-2 km away). Twist: from the Moon, Apollo 8's Jim Lovell could hide the whole Earth behind his thumb, so no border or man-made structure is visible. Sting: what satellites do see clearly is the winter haze/smog over north India and Delhi (NASA Earth Observatory MODIS images).",
+      "hook": "China ki deewar sach mein space se dikhti hai?",
+      "cliffhanger_question": "School ki GK book ka kaunsa 'fact' tumhe baad mein jhooth pata chala?",
+      "summary": "Myth buster: the GK-book claim that the Great Wall of China is visible from space. Wrong-guess setup (quiz answer), 'upar wale se poochte hain' misdirection, answer mid-reel: China's own first astronaut Yang Liwei (2003) did not see it, because it is only ~6 m wide and soil-coloured (like spotting a coin ~2 km away). Twist: from the Moon Jim Lovell hid the whole Earth behind his thumb, so not even borders show. Sting: Delhi's smog, though, shows up fine on satellites.",
+      "format": "myth_buster",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_55.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-15T22:42:01+00:00"
+    },
+    {
+      "episode_number": 56,
+      "title": "Planets Ke Hostel Mein Sabse Ganda Roommate Kaun?",
+      "topic": "Sitcom: if the planets shared a hostel, who is the worst roommate? Wrong guesses: Venus (about 465 C, toxic sulfuric-acid clouds) and Jupiter (about 2.5 times the mass of all the other planets combined). Answer: Uranus. A 2018 Gemini North study (Nature Astronomy, Irwin et al.) found hydrogen sulfide, the rotten-egg gas, in its cloud tops. It is tilted about 98 degrees, so it rolls around the Sun on its side and each pole gets about 42 years of darkness. Voyager 2 measured the coldest planetary atmosphere temperature on record there, about -224 C (49 K). Sting: the lead scientist said you would die from the cold (about -200 C) and lack of oxygen long before you noticed the smell.",
+      "hook": "Agar planets ek hostel mein rehte, sabse ganda roommate kaun?",
+      "cliffhanger_question": "Tumhare hostel/PG ka 'Uranus' kaun tha? Tag karo, woh samajh jaayega.",
+      "summary": "Sitcom: planets as hostel roommates. Wrong guesses Venus (465 C, toxic) and Jupiter (2.5x everyone else's mass). Answer mid-reel: Uranus, whose clouds hold hydrogen sulfide, the rotten-egg gas (2018 Gemini study), with a cheeky name joke. It lies on its side (98 deg tilt) so one side gets ~42 years of night (Kumbhkaran joke in a chat), and it holds the coldest measured planetary atmosphere, -224 C. Sting: relax, you'd freeze before you smelled it.",
+      "format": "sitcom",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_56.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-15T22:42:01+00:00"
     }
   ]
 }

@@ -1,0 +1,294 @@
+{
+  "episode_number": 55,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "China Ki Deewar Space Se Dikhti Hai? GK Book Galat Thi",
+  "slug": "china-ki-deewar-space-se",
+  "topic": "Myth buster: the GK-book 'fact' that the Great Wall of China is visible from space (or even from the Moon). China's first astronaut Yang Liwei (Shenzhou 5, Oct 2003) said after landing that he did not see the wall. NASA says it is not visible from the Moon and is difficult or impossible to see from Earth orbit without high-powered lenses: it is very long but only about 6 m wide and close in colour to the land around it (from ~400 km that is like spotting a coin about 1.5-2 km away). Twist: from the Moon, Apollo 8's Jim Lovell could hide the whole Earth behind his thumb, so no border or man-made structure is visible. Sting: what satellites do see clearly is the winter haze/smog over north India and Delhi (NASA Earth Observatory MODIS images).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+    "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth",
+    "https://www.livescience.com/34212-great-wall-of-china-only-manmade-object-visible-from-space.html",
+    "https://www.pbs.org/wgbh/americanexperience/features/moon-seeing-earth-afar",
+    "https://airandspace.si.edu/stories/editorial/apollo-8-astronaut-remembers-looking-down-earth",
+    "https://science.nasa.gov/earth/earth-observatory/a-hazy-november-in-northern-india-152101",
+    "https://earthobservatory.nasa.gov/images/145827/haze-in-northern-india"
+  ],
+  "trends": [
+    {
+      "ref": "Delhi winter air quality and dense fog are in the news this week (AQI back toward 'poor' from Dec 9, IMD dense-fog warnings for north India), so the smog sting is topical",
+      "source": "https://www.business-standard.com/current-affairs?time=1660215484",
+      "used_in_scene": 10
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "China ki deewar sach mein space se dikhti hai?",
+      "score": 22,
+      "note": "everyone learnt this in a GK book, instant 'haan obviously' guess"
+    },
+    {
+      "line": "Space se kaunsi insaani cheez sach mein dikhti hai?",
+      "score": 19,
+      "note": "too open, no belief to defend"
+    },
+    {
+      "line": "Tumhari GK book ne tumse kya jhooth bola?",
+      "score": 18,
+      "note": "vague, not clearly space"
+    },
+    {
+      "line": "Chaand se China ki deewar dikhti hai ya nahi?",
+      "score": 20,
+      "note": "good, but the Moon part is our twist"
+    },
+    {
+      "line": "China ka astronaut apni hi deewar kyun nahi dhoond paaya?",
+      "score": 17,
+      "note": "gives the answer away"
+    }
+  ],
+  "hook": "China ki deewar sach mein space se dikhti hai?",
+  "title_card": "SACH YA JHOOTH?",
+  "hook_tag": "GK BOOK FAIL",
+  "answer_scene": 5,
+  "cliffhanger_question": "School ki GK book ka kaunsa 'fact' tumhe baad mein jhooth pata chala?",
+  "summary": "Myth buster: the GK-book claim that the Great Wall of China is visible from space. Wrong-guess setup (quiz answer), 'upar wale se poochte hain' misdirection, answer mid-reel: China's own first astronaut Yang Liwei (2003) did not see it, because it is only ~6 m wide and soil-coloured (like spotting a coin ~2 km away). Twist: from the Moon Jim Lovell hid the whole Earth behind his thumb, so not even borders show. Sting: Delhi's smog, though, shows up fine on satellites.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 5,
+    "comment_trigger": 5,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "China ki deewar sach mein space se dikhti hai?",
+      "speech": "[curious] चाइना की दीवार सच में space से दिखती है?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Himalayas separate China from India",
+        "nasa_id": "iss072e397138",
+        "fit": "cover",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "GK book mein padha, quiz mein bhi likha.",
+      "speech": "GK book में पढ़ा, quiz में भी लिखा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "china ki deewar space se",
+          "suggest": [
+            "china ki deewar space se dikhti hai",
+            "china ki deewar space se chaand se bhi",
+            "china ki deewar space se gk question 10 marks"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Chalo, upar wale se poochte hain.",
+      "speech": "[playful] चलो, ऊपर वाले से पूछते हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "cool",
+          "text": "HAAN JI?",
+          "talk": true,
+          "bg": "stars"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "2003 mein China ka pehla astronaut, Yang Liwei, upar gaya.",
+      "speech": "दो हज़ार तीन में चाइना का पहला astronaut, Yang Liwei, ऊपर गया.",
+      "on_screen_text": "*2003*",
+      "visual": {
+        "backend": "nasa",
+        "query": "sun peeking over Earth limb from orbit",
+        "fit": "cover",
+        "camera": "pan_right",
+        "look": "film",
+        "nasa_id": "iss028e007274"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Wapas aake bola: deewar dikhi hi nahi. Apne hi desh ki!",
+      "speech": "[excited] वापस आके बोला: दीवार दिखी ही नहीं. अपने ही देश की!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "ASTRONAUT: DEEWAR NAHI DIKHI",
+          "ticker": "Apne hi desh ki deewar miss kar di ... GK books mein hadkamp ... quiz masters sadme mein",
+          "nasa_id": "iss010e18338"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Kyunki lambi hai, par sirf chhe meter chaudi.",
+      "speech": "क्योंकि लंबी है, पर सिर्फ़ छह मीटर चौड़ी.",
+      "on_screen_text": "SIRF *6* METER",
+      "visual": {
+        "backend": "nasa",
+        "query": "Great Wall of China from orbit",
+        "nasa_id": "iss010e18338",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Jaise do kilometer door se ek sikka dhoondhna.",
+      "speech": "जैसे दो किलोमीटर दूर से एक सिक्का ढूंढना.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "expect",
+          "a": {
+            "label": "EXPECTATION: DEEWAR",
+            "who": "astronaut",
+            "mood": "smug"
+          },
+          "b": {
+            "label": "REALITY: SIKKA KAHAN?",
+            "nasa_id": "iss010e08497"
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur Chaand se? Poori Earth angoothe ke peeche chhup jaati hai.",
+      "speech": "[serious] और चाँद से? पूरी Earth अंगूठे के पीछे छुप जाती है.",
+      "on_screen_text": "*ANGOOTHA* > EARTH",
+      "visual": {
+        "backend": "nasa",
+        "query": "Apollo 8 Earthrise",
+        "nasa_id": "as08-14-2383",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "tv"
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Deewar chhodo, wahan se desh ki border tak nahi dikhti.",
+      "speech": "दीवार छोड़ो, वहाँ से देश की border तक नहीं दिखती.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "moon",
+              "mood": "smug",
+              "say": "China kidhar hai?"
+            },
+            {
+              "who": "earth",
+              "mood": "cool",
+              "say": "Zoom kar le"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Haan, Delhi ka smog satellite pe zaroor dikh jaata hai.",
+      "speech": "[sarcastic] हाँ, Delhi का smog satellite पे ज़रूर दिख जाता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA21100",
+          "focus": [
+            0.24,
+            0.54
+          ],
+          "frame": [
+            0.26,
+            0.5
+          ],
+          "label": "DELHI KA SMOG"
+        }
+      },
+      "sfx": "scratch"
+    }
+  ],
+  "upload": {
+    "youtube_title": "China Ki Deewar Space Se Dikhti Hai? GK Book Galat Thi 😳",
+    "instagram_caption": "China ki deewar sach mein space se dikhti hai? 🤔\n\nJisne sabse pehle upar jaake check kiya, uska jawab sun ke tumhari GK book sharma jaayegi. Aur Chaand wala part toh aur bhi bawaal hai 💀\n\nUs dost ko bhejo jo har quiz mein yahi answer likh ke 10/10 laata tha 😂",
+    "description": "China ki deewar space se dikhti hai? Yeh GK books ka sabse famous myth hai.\nChina ke pehle astronaut Yang Liwei (2003) ne wapas aake kaha ki unhe deewar nahi dikhi. NASA ke mutabik deewar Chaand se bilkul nahi dikhti, aur orbit se bhi bina zoom lens ke lagbhag namumkin hai: yeh bahut lambi hai par sirf lagbhag 6 meter chaudi, aur aas-paas ki zameen jaise rang ki.\nApollo 8 ke Jim Lovell Chaand ke paas se poori Earth ko angoothe ke peeche chhupa sakte the. Haan, north India ka sardiyon wala smog NASA satellites ki photos mein saaf dikhta hai.\nSources: NASA, Scientific American, Al Jazeera (2003), Live Science, PBS American Experience, Smithsonian, NASA Earth Observatory.",
+    "pinned_comment": "Main class 5 mein isi answer pe GK quiz jeeta tha, trophy abhi bhi ghar pe rakhi hai 💀 Ab wapas karni padegi kya? Tumhari GK book ka kaunsa fact jhooth nikla, sach bolna 👇",
+    "hashtags": [
+      "#greatwallofchina",
+      "#mythbuster",
+      "#gk",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-specific Reels audio chart for this week was reachable today; pick from the in-app trending list. Option 1: a quiz-show / suspense ticking instrumental (fits the GK-quiz setup), drop on the answer (scene 5). Option 2: the 'Neeli Pari Peeli Pari' audio if it is still in the trending tab (latestly.com coverage of the Instagram trend), only under the sting. Volume ~30%."
+  }
+}

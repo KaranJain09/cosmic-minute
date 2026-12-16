@@ -847,9 +847,11 @@
       "format": "news_personal",
       "angle": "news",
       "script_file": "scripts/episode_57.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-16T22:41:09+00:00"
+      "output_file": "upload videos/ep_057_voyager-1-restart-jugaad.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-16T22:41:09+00:00",
+      "duration_sec": 31.4,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 58,
@@ -861,9 +863,11 @@
       "format": "guess",
       "angle": "news",
       "script_file": "scripts/episode_58.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-16T22:41:09+00:00"
+      "output_file": "upload videos/ep_058_red-sprite-laal-jellyfish.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-16T22:41:09+00:00",
+      "duration_sec": 32.2,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

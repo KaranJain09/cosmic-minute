@@ -836,6 +836,34 @@
       "created_at": "2026-12-15T22:42:01+00:00",
       "duration_sec": 28.4,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 57,
+      "title": "NASA Ne 24 Din Se Chup Voyager 1 Ko Kaise Jagaya?",
+      "topic": "News: NASA's Voyager 1 (launched Sept 1977, now about one light-day from Earth) stopped sending data on Nov 14, 2026 while still sending a carrier signal. On Dec 8, 2026 it resumed sending engineering data (NASA blog, Dec 10) after the team reset the flight data subsystem (FDS) computer and corrected misconfigured 'state vectors' (settings); records from a similar 1981 outage helped. Science data still paused, root cause unknown. Voyager's computers have about 69.63 KB of memory; it runs on a plutonium RTG and has never been recharged.",
+      "hook": "Jo yaan 24 din se chup tha, NASA ne kaise jagaya?",
+      "cliffhanger_question": "Tumhara sabse purana gadget kaunsa hai jo abhi bhi chal raha hai?",
+      "summary": "News_personal: Voyager 1 (1977, one light-day away) went quiet on Nov 14 and came back on Dec 8, 2026. Desi phone-repair comparison (service centre vs a mechanic taking half a century), answer mid-reel: NASA did the IT-wala jugaad, reset the computer and fixed its settings. Twist: the fix came from 1981 notes, on a computer with 69 KB memory. Sting: 49 years without a single charge, your phone dies by lunch.",
+      "format": "news_personal",
+      "angle": "news",
+      "script_file": "scripts/episode_57.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-16T22:41:09+00:00"
+    },
+    {
+      "episode_number": 58,
+      "title": "Toofan Ke Upar Yeh Laal Jellyfish Kya Hai?",
+      "topic": "News + guess: this week (shared on X around Dec 14, 2026; Space.com photo of the day Dec 16) Indian-origin NASA astronaut Anil Menon posted ISS photos by crewmate Luke Delaney of a red sprite above a thunderstorm, with a Geminid meteor in the same frame. Red sprites are electrical discharges 50-90 km up in the mesosphere, triggered by strong (mostly positive cloud-to-ground) lightning below; red from excited nitrogen; last only a few milliseconds. Pilots reported such flashes for decades but scientists discounted them until a University of Minnesota team caught one on a low-light camera by accident in July 1989. Root cause still not fully understood. The picture shown is an earlier NASA ISS sprite photo (Matthew Dominick, 2024).",
+      "hook": "Toofan ke upar yeh laal jellyfish kya hai? Guess karo.",
+      "cliffhanger_question": "Pehli baar dekh ke tumne kya guess kiya tha? Sach bolna.",
+      "summary": "Guess: mystery photo of a red 'jellyfish' over a thunderstorm. Wrong guesses (UFO, missile, broken camera, alien cartoon denies it). This week Indian-origin astronaut Anil Menon shared such a photo from the ISS. Answer mid-reel: a red sprite, lightning's cousin 50-90 km up, sparked by strong lightning below, lasting a few milliseconds. Twist: pilots reported them for decades, scientists didn't believe them, until a camera caught one by accident in 1989. Sting callback: next time you see an alien, check for a thunderstorm first.",
+      "format": "guess",
+      "angle": "news",
+      "script_file": "scripts/episode_58.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-16T22:41:09+00:00"
     }
   ]
 }

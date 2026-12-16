@@ -1,0 +1,311 @@
+{
+  "episode_number": 58,
+  "series_title": "cosmic_lifeee",
+  "format": "guess",
+  "title": "Toofan Ke Upar Yeh Laal Jellyfish Kya Hai?",
+  "slug": "red-sprite-laal-jellyfish",
+  "topic": "News + guess: this week (shared on X around Dec 14, 2026; Space.com photo of the day Dec 16) Indian-origin NASA astronaut Anil Menon posted ISS photos by crewmate Luke Delaney of a red sprite above a thunderstorm, with a Geminid meteor in the same frame. Red sprites are electrical discharges 50-90 km up in the mesosphere, triggered by strong (mostly positive cloud-to-ground) lightning below; red from excited nitrogen; last only a few milliseconds. Pilots reported such flashes for decades but scientists discounted them until a University of Minnesota team caught one on a low-light camera by accident in July 1989. Root cause still not fully understood. The picture shown is an earlier NASA ISS sprite photo (Matthew Dominick, 2024).",
+  "angle": "news",
+  "sources": [
+    "https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026",
+    "https://starlust.org/nasa-astronaut-anil-menon-captures-meteor-from-international-space-station/",
+    "https://orbital-wire.com/astronomy-astrophysics/nasa-astronaut-red-sprite-geminid-meteor-iss/",
+    "https://images.nasa.gov/details/iss071e170351",
+    "https://earthobservatory.nasa.gov/images/78487",
+    "https://www.earthdata.nasa.gov/learn/data-in-action/role-space-shuttle-videotapes-discovery-sprites-jets-elves",
+    "https://en.wikipedia.org/wiki/Sprite_(lightning)",
+    "https://www.nasa.gov/humans-in-space/astronauts/nasa-astronaut-anil-menon/",
+    "https://newsonair.gov.in/indian-origin-nasa-astronaut-anil-menon-begins-first-mission-to-international-space-station/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Toofan ke upar yeh laal jellyfish kya hai? Guess karo.",
+      "score": 22,
+      "note": "mystery photo + weird image in the head, instant guesses (alien, UFO)"
+    },
+    {
+      "line": "Space station se dikhi yeh laal cheez kya hai?",
+      "score": 19,
+      "note": "clear, but less vivid"
+    },
+    {
+      "line": "Badal ke 80 km upar kaun si bijli chamakti hai?",
+      "score": 17,
+      "note": "half gives the answer away"
+    },
+    {
+      "line": "Pilots jise dashakon tak dekhte rahe, woh kya tha?",
+      "score": 18,
+      "note": "good twist, weak without the photo"
+    },
+    {
+      "line": "Yeh alien ka signal hai ya kuch aur?",
+      "score": 16,
+      "note": "clickbait feel, alien is better as a wrong guess"
+    }
+  ],
+  "hook": "Toofan ke upar yeh laal jellyfish kya hai? Guess karo.",
+  "title_card": "YEH KYA HAI?",
+  "hook_tag": "3 SEC MEIN GUESS",
+  "answer_scene": 4,
+  "cliffhanger_question": "Pehli baar dekh ke tumne kya guess kiya tha? Sach bolna.",
+  "summary": "Guess: mystery photo of a red 'jellyfish' over a thunderstorm. Wrong guesses (UFO, missile, broken camera, alien cartoon denies it). This week Indian-origin astronaut Anil Menon shared such a photo from the ISS. Answer mid-reel: a red sprite, lightning's cousin 50-90 km up, sparked by strong lightning below, lasting a few milliseconds. Twist: pilots reported them for decades, scientists didn't believe them, until a camera caught one by accident in 1989. Sting callback: next time you see an alien, check for a thunderstorm first.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Toofan ke upar yeh laal jellyfish kya hai? Guess karo.",
+      "speech": "[curious] तूफ़ान के ऊपर यह लाल jellyfish क्या है? Guess करो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "iss071e170351",
+          "focus": [
+            0.47,
+            0.55
+          ],
+          "frame": [
+            0.44,
+            0.5
+          ],
+          "zoom": 3.0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Alien ka UFO? Koi missile? Ya camera kharab?",
+      "speech": "[playful] Alien का UFO? कोई missile? या camera खराब?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "alien",
+          "mood": "shock",
+          "then": "angry",
+          "text": "MAIN NAHI THA",
+          "talk": true,
+          "bg": "comic"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Is hafte Anil Menon ne space station se aisi photo daali.",
+      "speech": "इस हफ़्ते Anil Menon ने space station से ऐसी photo डाली.",
+      "on_screen_text": "*INDIAN-ORIGIN* ASTRONAUT",
+      "visual": {
+        "backend": "nasa",
+        "query": "NASA astronaut and Expedition 75 flight engineer Anil Menon",
+        "nasa_id": "jsc2025e067768",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "phone"
+      }
+    },
+    {
+      "id": 4,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Yeh hai red sprite, badalon ke bahut upar chamakti bijli.",
+      "speech": "[excited] यह है red sprite, बादलों के बहुत ऊपर चमकती बिजली.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "YEH HAI RED SPRITE",
+          "ticker": "Alien nahi ... missile nahi ... camera bhi theek hai ... badalon ke 50-90 km upar wali bijli",
+          "nasa_id": "iss071e170351"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Neeche zor ki bijli girti hai,",
+      "speech": "नीचे ज़ोर की बिजली गिरती है,",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Lightning illuminates the clouds during a storm",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "comic",
+        "nasa_id": "iss073e0080327"
+      },
+      "sfx": "boom"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "toh pachaas se nabbe kilometer upar yeh laal chamak uthta hai.",
+      "speech": "तो पचास से नब्बे kilometer ऊपर यह लाल चमक उठता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "KITNA UPAR?",
+          "unit": "km",
+          "items": [
+            {
+              "label": "EVEREST",
+              "value": 9
+            },
+            {
+              "label": "PLANE",
+              "value": 12
+            },
+            {
+              "label": "SPRITE",
+              "value": 90
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur sirf kuch millisecond, palak jhapakne se bhi tez.",
+      "speech": "[serious] और सिर्फ़ कुछ millisecond, पलक झपकने से भी तेज़.",
+      "on_screen_text": "*BLINK* KIYA, MISS KIYA",
+      "visual": {
+        "backend": "nasa",
+        "query": "Lightning illuminates the clouds above the Atlantic Ocean",
+        "nasa_id": "iss073e0203588",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "cam"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "MISS!",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Isliye pilots dashakon tak bolte rahe, scientists maante hi nahi the.",
+      "speech": "[serious] इसलिए pilots दशकों तक बोलते रहे, scientists मानते ही नहीं थे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Pilot Uncle",
+          "who": "astronaut",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Badal ke upar laal cheez dekhi!"
+            },
+            {
+              "from": "me",
+              "text": "Uncle, neend poori kijiye"
+            },
+            {
+              "from": "them",
+              "text": "Sach mein yaar"
+            }
+          ]
+        }
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Phir unnees sau navaasi mein camera ne galti se pakda.",
+      "speech": "फिर उन्नीस सौ नवासी में camera ने गलती से पकड़ा.",
+      "on_screen_text": "*1989*: PEHLA SABOOT",
+      "visual": {
+        "backend": "nasa",
+        "query": "Lightning illuminates the clouds during a storm",
+        "nasa_id": "iss073e0080280",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "tv"
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Toh agli baar alien dikhe, pehle thunderstorm check karna.",
+      "speech": "[sarcastic] तो अगली बार alien दिखे, पहले thunderstorm check करना.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "alien",
+              "mood": "cool",
+              "say": "Thank you bhai"
+            },
+            {
+              "who": "earth",
+              "mood": "laugh",
+              "say": "Phir bhi shakal dekh"
+            }
+          ],
+          "bg": "rays"
+        }
+      },
+      "sfx": "scratch"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Toofan Ke Upar Yeh Laal Jellyfish Kya Hai? Space Se Dikhi 😳",
+    "instagram_caption": "Toofan ke upar yeh laal jellyfish kya hai? 🤔\n\nIs hafte space station se aisi photo aayi, aur jawab alien se bhi zyada ajeeb hai. Pilots ne dashakon tak bataya, kisi ne suna nahi 💀\n\nUs dost ko bhejo jo har aasmaani light ko UFO bolta hai 😂",
+    "description": "Thunderstorm ke upar dikhne wali laal 'jellyfish' ko red sprite kehte hain.\nIs hafte Indian-origin NASA astronaut Anil Menon ne space station se crewmate Luke Delaney ki photos share ki, jisme ek red sprite aur ek Geminid meteor ek saath dikhe. Red sprites badalon ke lagbhag 50-90 km upar mesosphere mein hone wale electrical discharge hain, jo neeche ki zordaar bijli se trigger hote hain. Inka laal rang nitrogen se aata hai aur yeh sirf kuch millisecond tak rehte hain.\nPilots inke baare mein dashakon se bata rahe the, par pehli baar July 1989 mein University of Minnesota ki team ke camera ne galti se ek sprite record kiya. Scientists abhi bhi inke poore mechanism ko samajh rahe hain. (Video mein dikhayi gayi photo NASA astronaut Matthew Dominick ki 2024 wali ISS sprite photo hai.)\nSources: Space.com, Starlust, Orbital Wire, NASA Images, NASA Earth Observatory, NASA Earthdata, NASA, All India Radio, Wikipedia.",
+    "pinned_comment": "Main pehli baar dekh ke 100% sure tha ki yeh kisi ne Photoshop kiya hai 💀 Tumne pehle 3 second mein kya guess kiya tha? Sach bolna, alien bolne walon ko judge nahi karenge 👀",
+    "hashtags": [
+      "#redsprite",
+      "#anilmenon",
+      "#lightning",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart was reachable today; pick from the in-app trending list. Option 1: an eerie X-Files style mystery synth for the guess part, hard cut + bass hit on the answer (scene 4). Option 2: a light quiz-show ticking instrumental for the first 3 scenes, then any upbeat trending instrumental. Volume ~30%."
+  }
+}

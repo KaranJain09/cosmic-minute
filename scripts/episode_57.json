@@ -1,0 +1,311 @@
+{
+  "episode_number": 57,
+  "series_title": "cosmic_lifeee",
+  "format": "news_personal",
+  "title": "NASA Ne 24 Din Se Chup Voyager 1 Ko Kaise Jagaya?",
+  "slug": "voyager-1-restart-jugaad",
+  "topic": "News: NASA's Voyager 1 (launched Sept 1977, now about one light-day from Earth) stopped sending data on Nov 14, 2026 while still sending a carrier signal. On Dec 8, 2026 it resumed sending engineering data (NASA blog, Dec 10) after the team reset the flight data subsystem (FDS) computer and corrected misconfigured 'state vectors' (settings); records from a similar 1981 outage helped. Science data still paused, root cause unknown. Voyager's computers have about 69.63 KB of memory; it runs on a plutonium RTG and has never been recharged.",
+  "angle": "news",
+  "sources": [
+    "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+    "https://www.iflscience.com/voyager-1-is-back-sending-engineering-data-after-3-weeks-thanks-to-mission-records-from-1981-85435",
+    "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-bounces-back-from-communications-glitch-in-interstellar-space",
+    "https://www.sciencetimes.com/articles/63047/20261214/nasas-voyager-1-resumes-sending-data-earth-after-weeks-silence-its-troubles-are-not-over.htm",
+    "https://spectrum.ieee.org/voyager-1",
+    "https://www.scientificamerican.com/blog/life-unbounded/voyager-deconstructed/",
+    "https://science.nasa.gov/mission/voyager/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Jo yaan 24 din se chup tha, NASA ne kaise jagaya?",
+      "score": 21,
+      "note": "real news, mystery 'how', everyone has a 'how do you fix it' guess"
+    },
+    {
+      "line": "25 arab km door computer hang ho jaye, toh kya karoge?",
+      "score": 20,
+      "note": "strong personal stakes but number-heavy for second 1"
+    },
+    {
+      "line": "49 saal purane yaan ko NASA ne kaise theek kiya?",
+      "score": 18,
+      "note": "ok, less tension than 'chup'"
+    },
+    {
+      "line": "NASA ka sabse door wala yaan achanak chup kyun ho gaya?",
+      "score": 17,
+      "note": "answer (glitch) is boring, the fix is the fun part"
+    },
+    {
+      "line": "Kya NASA bhi 'band karke chalu karo' karta hai?",
+      "score": 15,
+      "note": "gives the answer away"
+    }
+  ],
+  "hook": "Jo yaan 24 din se chup tha, NASA ne kaise jagaya?",
+  "title_card": "KAISE JAGAYA?",
+  "hook_tag": "49 SAAL PURANA",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tumhara sabse purana gadget kaunsa hai jo abhi bhi chal raha hai?",
+  "summary": "News_personal: Voyager 1 (1977, one light-day away) went quiet on Nov 14 and came back on Dec 8, 2026. Desi phone-repair comparison (service centre vs a mechanic taking half a century), answer mid-reel: NASA did the IT-wala jugaad, reset the computer and fixed its settings. Twist: the fix came from 1981 notes, on a computer with 69 KB memory. Sting: 49 years without a single charge, your phone dies by lunch.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Jo yaan 24 din se chup tha, NASA ne kaise jagaya?",
+      "speech": "[curious] जो यान चौबीस दिन से चुप था, NASA ने कैसे जगाया?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Voyager spacecraft artist concept",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "PIA04495"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Woh bhi 1977 ka Voyager 1, ek light-day door.",
+      "speech": "वो भी उन्नीस सौ सतहत्तर का Voyager वन, एक light-day दूर.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "PIA21746",
+              "label": "1977: CHALA"
+            },
+            {
+              "nasa_id": "PIA00452",
+              "label": "YEH HAI EARTH"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "14 November ko achanak uska data aana band.",
+      "speech": "[serious] चौदह November को अचानक उसका data आना बंद.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "3:14",
+          "query": "Voyager spacecraft",
+          "notes": [
+            {
+              "app": "VOYAGER 1",
+              "title": "Last seen: 14 Nov",
+              "body": "Data aana band"
+            },
+            {
+              "app": "NASA",
+              "title": "Hello? Hello??",
+              "body": "Seen bhi nahi kiya"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Tumhara phone hang ho, toh service center chale jaate ho.",
+      "speech": "तुम्हारा phone hang हो, तो service center चले जाते हो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "smug",
+          "text": "TOKEN NO. 47",
+          "talk": true,
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Yahan mechanic bheja, toh pahunchne mein aadhi sadi lagegi.",
+      "speech": "[playful] यहाँ mechanic भेजा, तो पहुँचने में आधी सदी लगेगी.",
+      "on_screen_text": "*50* SAAL KA SAFAR",
+      "visual": {
+        "backend": "nasa",
+        "query": "Voyager 1 Perspective for Family Portrait",
+        "nasa_id": "PIA23681",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "film"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "REPAIR?",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Toh NASA ne IT wala jugaad lagaya: band karo, chalu karo.",
+      "speech": "[excited] तो NASA ने IT वाला जुगाड़ लगाया: बंद करो, चालू करो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Voyager 1",
+          "who": "alien",
+          "status": "last seen 14 Nov",
+          "messages": [
+            {
+              "from": "me",
+              "text": "Band karke chalu kiya?"
+            },
+            {
+              "from": "them",
+              "text": "..."
+            },
+            {
+              "from": "them",
+              "text": "Haan, ab theek hoon"
+            }
+          ]
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Computer reset, settings theek, aur 8 December ko jawab aaya.",
+      "speech": "Computer reset, settings ठीक, और आठ December को जवाब आया.",
+      "on_screen_text": "8 DEC: *SIGNAL AAYA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Deep Space Network antennas Madrid arrayed",
+        "nasa_id": "PIA26147",
+        "fit": "cover",
+        "camera": "pan_right"
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur fix mila unnees sau ikyaasi ke purane notes mein!",
+      "speech": "[serious] और fix मिला उन्नीस सौ इक्यासी के पुराने notes में!",
+      "on_screen_text": "*1981* KI DIARY",
+      "visual": {
+        "backend": "nasa",
+        "query": "Voyager 1 Jupiter 1979",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "tv",
+        "nasa_id": "PIA00029"
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aur iski memory? Sirf 69 KB.",
+      "speech": "और इसकी memory? सिर्फ़ उनहत्तर KB.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "VOYAGER: 69 KB",
+            "nasa_id": "PIA14111"
+          },
+          "b": {
+            "label": "TUMHARI 1 SELFIE: 3 MB",
+            "who": "emoji",
+            "mood": "cool"
+          }
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Unchaas saal, ek baar charge nahi kiya. Tumhara phone? Lunch tak.",
+      "speech": "[sarcastic] उनचास साल, एक बार charge नहीं किया. तुम्हारा phone? Lunch तक.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "sad",
+              "say": "Charger hai kisi ke paas?"
+            },
+            {
+              "who": "sun",
+              "mood": "smug",
+              "say": "Voyager se seekh"
+            }
+          ],
+          "bg": "stars"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "NASA Ne 24 Din Se Chup Voyager 1 Ko Kaise Jagaya? 😳",
+    "instagram_caption": "Jo yaan 24 din se chup tha, NASA ne usse kaise jagaya? 🤔\n\nWoh 1977 ka hai, ek light-day door hai, aur mechanic bhejne ka option hi nahi. Jugaad sun ke tumhara IT wala dost proud feel karega 💀\n\nUs dost ko bhejo jiska phone 2 saal mein 'slow' ho jaata hai 😂",
+    "description": "NASA ka Voyager 1 phir se data bhej raha hai.\nVoyager 1 (launch: September 1977) Earth se lagbhag ek light-day door hai. 14 November 2026 ko usne data bhejna band kar diya tha (carrier signal chalta raha). NASA team ne flight data subsystem computer ko reset kiya aur uski galat settings ('state vectors') theek ki, aur 8 December ko engineering data wapas aane laga. 1981 ki ek aisi hi problem ke records ne madad ki. Science data abhi bhi ruka hua hai aur asli wajah ki jaanch chal rahi hai.\nVoyager ke computers mein lagbhag 69.63 KB memory hai, aur yeh plutonium se chalta hai.\nSources: NASA Science (Voyager blog, Dec 10, 2026), IFLScience, Space.com, Science Times, IEEE Spectrum, Scientific American.",
+    "pinned_comment": "Mere ghar ka 2009 wala Nokia aaj bhi chalta hai, mummy usse sirf torch ke liye use karti hain 💀 Tumhare ghar ka sabse purana gadget kaunsa hai jo abhi tak zinda hai?",
+    "hashtags": [
+      "#voyager1",
+      "#nasanews",
+      "#voyager",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart was reachable today; pick from the in-app trending list. Option 1: a retro 80s synth / dial-up style instrumental (fits the 1977 probe), cut to silence on the 'band karo, chalu karo' answer (scene 6). Option 2: 'Deck The Halls' jazz version - Global Genius (listed as a top trending Reels audio in early Dec 2026 by socialpilot.co) under the sting. Volume ~30%."
+  }
+}

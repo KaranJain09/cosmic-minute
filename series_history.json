@@ -879,9 +879,11 @@
       "format": "myth_buster",
       "angle": "evergreen",
       "script_file": "scripts/episode_59.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-17T22:41:51+00:00"
+      "output_file": "upload videos/ep_059_iss-zero-gravity-myth.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-17T22:41:51+00:00",
+      "duration_sec": 31.97,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 60,
@@ -893,9 +895,11 @@
       "format": "what_if",
       "angle": "evergreen",
       "script_file": "scripts/episode_60.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-17T22:41:51+00:00"
+      "output_file": "upload videos/ep_060_jupiter-mein-kood-gaye.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-17T22:41:51+00:00",
+      "duration_sec": 33.47,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

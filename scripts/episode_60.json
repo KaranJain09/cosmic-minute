@@ -1,0 +1,321 @@
+{
+  "episode_number": 60,
+  "series_title": "cosmic_lifeee",
+  "format": "what_if",
+  "title": "Jupiter Mein Kood Gaye Toh Kahan Jaake Rukoge?",
+  "slug": "jupiter-mein-kood-gaye",
+  "topic": "Evergreen what-if: jumping into Jupiter. Jupiter has no solid surface: gas gradually turns to liquid and then metallic hydrogen with no boundary. You would fall through cloud layers (the ammonium hydrosulfide layer is described by NASA's Juno team as smelling like rotten eggs) under about 2.4-2.5 times Earth's gravity. NASA's Galileo probe entered Jupiter on Dec 7, 1995 at about 170,000 km/h and sent data for about 58 minutes before heat and pressure (about 23 bar) silenced it. You never 'land': pressure crushes you first. Deeper inside, hydrogen is squeezed into an electricity-conducting metal-like liquid. More than 1,300 Earths would fit inside Jupiter.",
+  "angle": "evergreen",
+  "sources": [
+    "https://solarsystem.nasa.gov/missions/galileo-probe/in-depth",
+    "https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html",
+    "https://ntrs.nasa.gov/citations/20210004966",
+    "https://www.missionjuno.swri.edu/jupiter/atmosphere/",
+    "https://spaceplace.nasa.gov/jupiter/en",
+    "https://www.space.com/the-universe/jupiter/how-can-jupiter-have-no-surface-a-dive-into-a-planet-so-big-it-could-swallow-1-000-earths",
+    "https://earthsky.org/space/jupiter-doesnt-have-a-surface-how"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Agar tum Jupiter mein kood jao, toh kahan jaake rukoge?",
+      "score": 22,
+      "note": "everyone pictures a floor; the real answer (nowhere) is a WTF flip"
+    },
+    {
+      "line": "Jupiter pe utarne wala pehla insaan kitni der zinda rahega?",
+      "score": 19,
+      "note": "survival-ish, close to reel 50"
+    },
+    {
+      "line": "Jupiter ki zameen kaisi dikhti hai?",
+      "score": 18,
+      "note": "trick question, but short and less personal"
+    },
+    {
+      "line": "NASA ne Jupiter mein jo probe giraya, uska kya hua?",
+      "score": 16,
+      "note": "less 'you'"
+    },
+    {
+      "line": "Jupiter pe plot kitne ka milega?",
+      "score": 14,
+      "note": "funny but confusing as a hook"
+    }
+  ],
+  "hook": "Agar tum Jupiter mein kood jao, toh kahan jaake rukoge?",
+  "title_card": "KAHAN RUKOGE?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 8,
+  "cliffhanger_question": "Jupiter mein kisko dhakka doge? Naam likho (pyaar se) 😂",
+  "summary": "What_if: you jump into Jupiter. People expect a 'dhapaak' on the ground, but Jupiter has no ground, only gas, rotten-egg clouds and ~2.5x gravity. NASA's Galileo probe (1995) lasted ~58 minutes before pressure silenced it. Answer mid-reel: you never stop, you get crushed first. Twist: deep inside, hydrogen is squeezed into an electricity-conducting metal-like liquid. Sting: 1,300 Earths of size and not one inch of floor, like a Noida builder project.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Agar tum Jupiter mein kood jao, toh kahan jaake rukoge?",
+      "speech": "[curious] अगर तुम Jupiter में कूद जाओ, तो कहाँ जाके रुकोगे?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Cassini Jupiter Portrait",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "nasa_id": "PIA04866"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Log sochte hain: zameen pe dhapaak, game over.",
+      "speech": "[playful] लोग सोचते हैं: ज़मीन पे धपाक, game over.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "scared",
+          "then": "dizzy",
+          "text": "DHAPAAK?",
+          "say": "Mummyyy!",
+          "bg": "comic"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Par Jupiter pe zameen hai hi nahi. Sirf gas.",
+      "speech": "[serious] पर Jupiter पे ज़मीन है ही नहीं. सिर्फ़ gas.",
+      "on_screen_text": "ZAMEEN: *0 INCH*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Juno swirls in Jovian storms",
+        "nasa_id": "PIA25691",
+        "fit": "cover",
+        "camera": "pan_left"
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Pehle baadal, jinki smell sade ande jaisi.",
+      "speech": "पहले बादल, जिनकी smell सड़े अंडे जैसी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "2:47",
+          "query": "Jupiter clouds Juno",
+          "notes": [
+            {
+              "app": "YOUR NOSE",
+              "title": "Smell: sade ande",
+              "body": "Hostel bathroom level"
+            },
+            {
+              "app": "GRAVITY",
+              "title": "2.5x ON",
+              "body": "Ab rukna mushkil hai"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur dhai guna gravity neeche kheenchti jaati hai.",
+      "speech": "और ढाई गुना gravity नीचे खींचती जाती है.",
+      "on_screen_text": "GRAVITY *2.5X*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Close-up of Jupiter's Great Red Spot",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "comic",
+        "nasa_id": "PIA21772"
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "NASA ne 1995 mein yahi test kar liya tha.",
+      "speech": "NASA ने उन्नीस सौ पचानवे में यही test कर लिया था.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "ARC-1989-AC89-0146-1",
+              "label": "1995: GALILEO PROBE"
+            },
+            {
+              "nasa_id": "PIA01259",
+              "label": "YAHAN GIRA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Probe sirf 58 minute bola, phir pressure ne chup karaya.",
+      "speech": "[serious] Probe सिर्फ़ अट्ठावन minute बोला, फिर pressure ने चुप कराया.",
+      "on_screen_text": "SIRF *58* MINUTE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Galileo entry probe parachute artwork",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "tv",
+        "nasa_id": "ARC-1989-AC89-0146-2"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "RIP",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 8,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Toh jawab: tum kahin nahi rukoge. Pehle hi pichak jaoge.",
+      "speech": "[excited] तो जवाब: तुम कहीं नहीं रुकोगे. पहले ही पिचक जाओगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "boom",
+          "a": {
+            "who": "emoji",
+            "mood": "angry",
+            "say": "Pressure!"
+          },
+          "b": {
+            "who": "astronaut",
+            "mood": "shock",
+            "then": "dizzy"
+          },
+          "text": "PICHAK!",
+          "debris": {
+            "who": "emoji",
+            "mood": "dizzy",
+            "say": "Papad ban gaya"
+          },
+          "bg": "diagonal"
+        }
+      },
+      "transition": "flash",
+      "sfx": "boom"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur andar dabaav se hydrogen metal jaisi ban jaati hai.",
+      "speech": "और अंदर दबाव से hydrogen metal जैसी बन जाती है.",
+      "on_screen_text": "GAS = *METAL*?!",
+      "visual": {
+        "backend": "nasa",
+        "query": "Jupiter swirling pearl storm",
+        "nasa_id": "PIA21387",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aisi metal, jo bijli chalati hai.",
+      "speech": "ऐसी metal, जो बिजली चलाती है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Artist's Concept of Jupiter Lightning",
+        "nasa_id": "PIA22474",
+        "fit": "cover",
+        "camera": "pan_up"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "KYA?!",
+        "at": 0.3
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "1300 Earth jitna bada, zameen zero. Noida builder vibes.",
+      "speech": "[sarcastic] तेरह सौ Earth जितना बड़ा, ज़मीन zero. Noida builder vibes.",
+      "on_screen_text": "PLOT: *1300* EARTH",
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "compare",
+          "a": {
+            "label": "EARTH",
+            "size": 1,
+            "look": "planet"
+          },
+          "b": {
+            "label": "JUPITER",
+            "size": 11,
+            "look": "planet",
+            "color": "#D9A066"
+          }
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Jupiter Mein Kood Gaye Toh Kahan Jaake Rukoge? 😳",
+    "instagram_caption": "Agar tum Jupiter mein kood jao, toh kahan jaake rukoge? 🤔\n\nNASA ne 1995 mein yeh test sach mein kiya tha. Result sun ke 'dhapaak' wali theory ki band baj jayegi 💀\n\nUs dost ko bhejo jo bolta hai 'main toh kahin bhi adjust kar leta hoon' 😂",
+    "description": "Jupiter mein koodne pe kya hoga? Jupiter ki koi solid zameen nahi hai.\nJupiter gas ka gola hai: neeche jaate jaate gas liquid aur phir metal jaisi hydrogen ban jaati hai, beech mein koi floor nahi. Raaste mein baadal hain (NASA Juno team ke hisaab se ek layer ki smell sade ande jaisi), aur gravity Earth se lagbhag dhai guna. NASA ka Galileo probe 7 December 1995 ko lagbhag 1.7 lakh km/h se Jupiter mein gira aur lagbhag 58 minute data bheja, phir garmi aur pressure (lagbhag 23 bar) ne use chup kara diya. Andar itna pressure hai ki hydrogen bijli chalane wali metal jaisi liquid ban jaati hai. Jupiter mein 1,300 se zyada Earth sama sakti hain.\nSources: NASA (Galileo Probe In Depth, NSSDC entry timeline, NTRS), Juno mission (SwRI), NASA Space Place, Space.com, EarthSky.",
+    "pinned_comment": "Main toh smell wale part pe hi wapas aa jaata, hostel ke bathroom se zyada nahi jhel sakta 💀 Tum kis dost ko Jupiter mein dhakka doge? Naam likho, pyaar se 😂",
+    "hashtags": [
+      "#jupiter",
+      "#whatif",
+      "#galileoprobe",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found; pick from the in-app trending list. Option 1: a slow suspense/descent drone instrumental that builds while falling and hits a bass drop on 'pichak jaoge' (scene 8). Option 2: 'Deck The Halls' jazz version - Global Genius (listed as a top trending Reels audio in early Dec 2026 by socialpilot.co) under the Noida builder sting. Volume ~30%."
+  }
+}

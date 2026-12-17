@@ -868,6 +868,34 @@
       "created_at": "2026-12-16T22:41:09+00:00",
       "duration_sec": 32.2,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 59,
+      "title": "Space Station Mein Gravity Zero Hai? School Ne Galat Padhaya",
+      "topic": "Evergreen myth: astronauts on the International Space Station float because there is 'zero gravity'. Reality: the station orbits about 400 km up, where Earth's gravity is still about 90% of its surface strength (NASA: a 100-pound person would weigh about 90 pounds there). Astronauts float because the station and everyone inside are in continuous free fall; their sideways speed of about 28,000 km/h (NASA: ~17,500 mph) means the curved Earth keeps falling away beneath them, so they keep missing the ground. One orbit takes about 90 minutes. Desi hook: Shubhanshu Shukla, first Indian on the ISS (Axiom-4, June-July 2025), floated there too.",
+      "hook": "Astronaut space station mein kyun tairte hain? Gravity nahi hai?",
+      "cliffhanger_question": "School mein tumhe aur kaunsi science wali baat galat padhayi gayi thi?",
+      "summary": "Myth_buster: 'space station mein zero gravity hai' is wrong. At ~400 km up gravity is still ~90% of Earth's (answer mid-reel, so space is useless for weight loss). Twist: astronauts float because they are falling non-stop at ~28,000 km/h while the round Earth curves away under them. Sting: an astronaut's real job is professional falling, 24 hours a day.",
+      "format": "myth_buster",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_59.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-17T22:41:51+00:00"
+    },
+    {
+      "episode_number": 60,
+      "title": "Jupiter Mein Kood Gaye Toh Kahan Jaake Rukoge?",
+      "topic": "Evergreen what-if: jumping into Jupiter. Jupiter has no solid surface: gas gradually turns to liquid and then metallic hydrogen with no boundary. You would fall through cloud layers (the ammonium hydrosulfide layer is described by NASA's Juno team as smelling like rotten eggs) under about 2.4-2.5 times Earth's gravity. NASA's Galileo probe entered Jupiter on Dec 7, 1995 at about 170,000 km/h and sent data for about 58 minutes before heat and pressure (about 23 bar) silenced it. You never 'land': pressure crushes you first. Deeper inside, hydrogen is squeezed into an electricity-conducting metal-like liquid. More than 1,300 Earths would fit inside Jupiter.",
+      "hook": "Agar tum Jupiter mein kood jao, toh kahan jaake rukoge?",
+      "cliffhanger_question": "Jupiter mein kisko dhakka doge? Naam likho (pyaar se) 😂",
+      "summary": "What_if: you jump into Jupiter. People expect a 'dhapaak' on the ground, but Jupiter has no ground, only gas, rotten-egg clouds and ~2.5x gravity. NASA's Galileo probe (1995) lasted ~58 minutes before pressure silenced it. Answer mid-reel: you never stop, you get crushed first. Twist: deep inside, hydrogen is squeezed into an electricity-conducting metal-like liquid. Sting: 1,300 Earths of size and not one inch of floor, like a Noida builder project.",
+      "format": "what_if",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_60.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-17T22:41:51+00:00"
     }
   ]
 }

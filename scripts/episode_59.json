@@ -1,0 +1,290 @@
+{
+  "episode_number": 59,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "Space Station Mein Gravity Zero Hai? School Ne Galat Padhaya",
+  "slug": "iss-zero-gravity-myth",
+  "topic": "Evergreen myth: astronauts on the International Space Station float because there is 'zero gravity'. Reality: the station orbits about 400 km up, where Earth's gravity is still about 90% of its surface strength (NASA: a 100-pound person would weigh about 90 pounds there). Astronauts float because the station and everyone inside are in continuous free fall; their sideways speed of about 28,000 km/h (NASA: ~17,500 mph) means the curved Earth keeps falling away beneath them, so they keep missing the ground. One orbit takes about 90 minutes. Desi hook: Shubhanshu Shukla, first Indian on the ISS (Axiom-4, June-July 2025), floated there too.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+    "https://www.esa.int/Education/Orbit_Your_Thesis/Microgravity_and_ISS2",
+    "https://iss.jaxa.jp/kids/en/space/101.html",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm",
+    "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Astronaut space station mein kyun tairte hain? Gravity nahi hai?",
+      "score": 21,
+      "note": "everyone 'knows' the answer (zero gravity), so the reveal flips a school belief"
+    },
+    {
+      "line": "Space station mein gravity kitni hai? Guess karo.",
+      "score": 18,
+      "note": "guessable, but less visual"
+    },
+    {
+      "line": "Shubhanshu Shukla space mein kyun ude? Jawab galat padha tha.",
+      "score": 18,
+      "note": "strong desi hook but gives away 'galat'"
+    },
+    {
+      "line": "Kya space mein sach mein zero gravity hoti hai?",
+      "score": 16,
+      "note": "yes/no shape, weaker"
+    },
+    {
+      "line": "Astronaut asal mein 24 ghante kya kar rahe hote hain?",
+      "score": 15,
+      "note": "too vague"
+    }
+  ],
+  "hook": "Astronaut space station mein kyun tairte hain? Gravity nahi hai?",
+  "title_card": "ZERO GRAVITY?",
+  "hook_tag": "SCHOOL BOOK GALAT",
+  "answer_scene": 5,
+  "cliffhanger_question": "School mein tumhe aur kaunsi science wali baat galat padhayi gayi thi?",
+  "summary": "Myth_buster: 'space station mein zero gravity hai' is wrong. At ~400 km up gravity is still ~90% of Earth's (answer mid-reel, so space is useless for weight loss). Twist: astronauts float because they are falling non-stop at ~28,000 km/h while the round Earth curves away under them. Sting: an astronaut's real job is professional falling, 24 hours a day.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Astronaut space station mein kyun tairte hain? Gravity nahi hai?",
+      "speech": "[curious] Astronaut space station में क्यों तैरते हैं? Gravity नहीं है?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut floating inside space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "iss028e017535"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "School mein toh yahi padha tha: zero gravity.",
+      "speech": "School में तो यही पढ़ा था: zero gravity.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "space mein gravity",
+          "suggest": [
+            "space mein gravity zero kyun hai",
+            "space mein gravity hoti hai kya",
+            "space mein gravity nahi toh chai kaise piye"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Apne Shubhanshu Shukla bhi wahan aise hi tair rahe the.",
+      "speech": "[excited] अपने Shubhanshu Shukla भी वहाँ ऐसे ही तैर रहे थे.",
+      "on_screen_text": "*2025*: PEHLA INDIAN ISS PE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Axiom Mission 4 Shubhanshu Shukla portrait",
+        "nasa_id": "iss073e0252429",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "phone"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Lekin station sirf 400 km upar hai.",
+      "speech": "[serious] लेकिन station सिर्फ़ चार सौ km ऊपर है.",
+      "on_screen_text": "SIRF *400 KM* UPAR",
+      "visual": {
+        "backend": "nasa",
+        "query": "International Space Station over Earth",
+        "fit": "cover",
+        "camera": "pan_right"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Aur wahan gravity? Zameen ki lagbhag 90 percent!",
+      "speech": "और वहाँ gravity? ज़मीन की लगभग नब्बे percent!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "ZAMEEN PE: 100%",
+            "nasa_id": "GSFC_20171208_Archive_e001016"
+          },
+          "b": {
+            "label": "ISS PE: 90%",
+            "nasa_id": "iss056e201248"
+          }
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Toh weight loss ke liye space mat jaana.",
+      "speech": "[playful] तो weight loss के लिए space मत जाना.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "sad",
+          "text": "DIET FAIL",
+          "say": "Gym wapas?",
+          "bg": "grid"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "excited",
+      "narration": "Phir tairte kyun hain? Kyunki woh lagataar gir rahe hain!",
+      "speech": "[excited] फिर तैरते क्यों हैं? क्योंकि वो लगातार गिर रहे हैं!",
+      "on_screen_text": "TAIR NAHI, *GIR* RAHE",
+      "visual": {
+        "backend": "nasa",
+        "query": "ball floating in space station cupola",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "cam",
+        "nasa_id": "iss050e033912"
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Par 28,000 km/h se itna tez aage bhaagte hain,",
+      "speech": "पर अट्ठाईस हज़ार km/h से इतना तेज़ आगे भागते हैं,",
+      "on_screen_text": "*28000* KM/H",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth Observation space station night city lights",
+        "fit": "cover",
+        "camera": "pan_left",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "ki gol Earth neeche se mudti chali jaati hai.",
+      "speech": "कि गोल Earth नीचे से मुड़ती चली जाती है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "astronaut",
+            "mood": "dizzy",
+            "say": "Gir raha hoon!"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "smug",
+            "say": "Pakad ke dikha"
+          },
+          "bg": "stars"
+        }
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Girte rehte hain, par zameen kabhi aati hi nahi.",
+      "speech": "गिरते रहते हैं, पर ज़मीन कभी आती ही नहीं.",
+      "on_screen_text": "90 MIN MEIN *1 CHAKKAR*",
+      "visual": {
+        "backend": "nasa",
+        "query": "International Space Station fly around Earth",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone",
+        "nasa_id": "0701321"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Astronaut ka asli kaam? Professional girna, 24 ghante.",
+      "speech": "[sarcastic] Astronaut का असली काम? Professional गिरना, चौबीस घंटे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "cool",
+          "text": "PRO FALLER",
+          "talk": true,
+          "bg": "rays"
+        }
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Station Mein Gravity Zero Hai? School Ne Galat Padhaya 😳",
+    "instagram_caption": "Astronaut space station mein kyun tairte hain? Gravity nahi hai kya? 🤔\n\nJo school mein padha tha, woh aadha hi sach tha. Aur asli wajah sun ke tum kabhi 'zero gravity' nahi bologe 💀\n\nUs dost ko bhejo jo har baat pe bolta hai 'bhai, physics mein 100 aaye the' 😂",
+    "description": "Space station (ISS) mein zero gravity nahi hoti.\nISS lagbhag 400 km upar ghoomta hai, jahan Earth ki gravity zameen ki lagbhag 90 percent hai (NASA). Astronaut isliye tairte hain kyunki station aur sab kuch lagataar free fall mein hai: woh lagbhag 28,000 km/h ki speed se aage bhaagte hain, aur gol Earth unke neeche se mudti rehti hai, isliye woh kabhi zameen tak nahi pahunchte. Ek chakkar lagbhag 90 minute ka hota hai. 2025 mein Shubhanshu Shukla ISS jaane wale pehle Indian bane.\nSources: NASA (What Is Microgravity?, Space Station Facts and Figures, Orbit Tutorial), ESA, JAXA, ISRO.",
+    "pinned_comment": "Main 10th tak sach mein sochta tha ki space mein gravity hoti hi nahi 💀 School mein tumhe aur kaunsi science wali baat galat padhayi gayi thi?",
+    "hashtags": [
+      "#zerogravity",
+      "#iss",
+      "#shubhanshushukla",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found; pick from the in-app trending list. Option 1: a light 'floating' lo-fi/ambient instrumental that cuts to silence on the '90 percent' answer (scene 5), then a falling 'whoosh' riser for the twist. Option 2: 'Deck The Halls' jazz version - Global Genius (listed as a top trending Reels audio in early Dec 2026 by socialpilot.co) under the sting. Volume ~30%."
+  }
+}

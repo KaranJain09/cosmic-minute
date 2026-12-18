@@ -900,6 +900,34 @@
       "created_at": "2026-12-17T22:41:51+00:00",
       "duration_sec": 33.47,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 61,
+      "title": "8 Degree Mein Kaanp Rahe Ho? Universe Ki Sabse Thandi Jagah",
+      "topic": "Countdown, tied to this week's Delhi cold wave (IMD: about 8 C minimum on Dec 18, 2026): the three coldest places. #3 Antarctica: Earth's lowest recorded temperature, -89.2 C at Vostok station on 21 July 1983 (WMO). #2 the Moon: Hermite crater near the north pole, which never sees sunlight, measured by NASA's LRO Diviner at about -249 C (25 K), the coldest temperature measured in the solar system. #1 the Boomerang Nebula, a dying star about 5,000 light-years away, about 1 K (-272 C), the coldest known natural place in the universe, colder even than the cosmic microwave background (2.7 K) left over from the Big Bang. It cools because its gas is blown out so fast that it expands and chills, like a deodorant can getting cold when you spray it.",
+      "hook": "8 degree pe kaanp rahe? Universe ki sabse thandi jagah kaunsi?",
+      "cliffhanger_question": "Tumhare sheher mein abhi kitna degree hai, aur kitni razai chal rahi hain?",
+      "summary": "Countdown tied to the Delhi cold wave: #3 Antarctica (-89 C record, hot chai turns to snow), #2 the Moon's never-sunlit Hermite crater (~-250 C, coldest measured in the solar system), #1 answer mid-reel: Boomerang Nebula at -272 C. Twist: it is colder than empty space and the Big Bang's leftover heat, because its gas expands so fast (deo-spray physics). Sting: and Delhi is lying under two razais at 8 degrees.",
+      "format": "countdown",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_61.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-18T22:41:23+00:00"
+    },
+    {
+      "episode_number": 62,
+      "title": "Chandrayaan-3 Mein Tumhara Kitna Paisa Laga?",
+      "topic": "Price tag: what Chandrayaan-3 cost each Indian. ISRO's estimate for the whole mission was about Rs 615 crore (about Rs 250 crore for lander, rover and propulsion module + about Rs 365 crore launch); Union minister Jitendra Singh cited about Rs 600 crore. Divided among roughly 140+ crore Indians, that is about Rs 4 per person, less than a cutting chai or a Rs 5 chips packet. With it, India became the first country to land near the Moon's south pole (Vikram, 23 Aug 2023). Twist: the Hollywood space film Interstellar (2014) had a budget of about $165 million, more than double Chandrayaan-3's ~$75 million (not inflation-adjusted).",
+      "hook": "Chandrayaan-3 mein tumhari jeb se kitna paisa gaya? Guess karo.",
+      "cliffhanger_question": "Apna 4 rupaye ka share kis mission mein lagana chahoge next?",
+      "summary": "Price tag: Chandrayaan-3 cost about Rs 615 crore; people assume a big personal share, but split across ~140 crore Indians it is about Rs 4 each, cheaper than a cutting chai or a Rs 5 chips packet (answer mid-reel). With it India became the first to land near the Moon's south pole. Twist: Interstellar, a movie about space, cost more than double. Sting: Hollywood showed space, ISRO went there.",
+      "format": "price_tag",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_62.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-18T22:41:23+00:00"
     }
   ]
 }

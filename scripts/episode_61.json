@@ -1,0 +1,324 @@
+{
+  "episode_number": 61,
+  "series_title": "cosmic_lifeee",
+  "format": "countdown",
+  "title": "8 Degree Mein Kaanp Rahe Ho? Universe Ki Sabse Thandi Jagah",
+  "slug": "universe-ki-sabse-thandi-jagah",
+  "topic": "Countdown, tied to this week's Delhi cold wave (IMD: about 8 C minimum on Dec 18, 2026): the three coldest places. #3 Antarctica: Earth's lowest recorded temperature, -89.2 C at Vostok station on 21 July 1983 (WMO). #2 the Moon: Hermite crater near the north pole, which never sees sunlight, measured by NASA's LRO Diviner at about -249 C (25 K), the coldest temperature measured in the solar system. #1 the Boomerang Nebula, a dying star about 5,000 light-years away, about 1 K (-272 C), the coldest known natural place in the universe, colder even than the cosmic microwave background (2.7 K) left over from the Big Bang. It cools because its gas is blown out so fast that it expands and chills, like a deodorant can getting cold when you spray it.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.aninews.in/news/national/general-news/cold-wave-grips-delhi-aqi-remains-in-8216poor8217-category-at-29720261218080706/",
+    "https://www.theweek.in/news/india/2026/12/16/imd-weather-alert-cold-wave-in-delhi-rain-and-snow-likely-in-hill-states.html",
+    "https://wmo.int/asu-map?map=Temp_020",
+    "https://www.guinnessworldrecords.com/world-records/66137-lowest-temperature-recorded-on-earth",
+    "https://science.nasa.gov/image-detail/hermite",
+    "https://svs.gsfc.nasa.gov/cgi-bin/details.cgi?aid=10595",
+    "https://www.jpl.nasa.gov/news/ghostly-specter-haunts-the-coldest-place-in-the-universe/",
+    "https://esahubble.org/images/heic0301a/",
+    "https://earthsky.org/space/the-coldest-place-in-the-universe/"
+  ],
+  "trends": [
+    {
+      "trend": "Delhi cold wave and dense fog this week (IMD warning Dec 16, ~8 C on Dec 18)",
+      "source": "https://www.aninews.in/news/national/general-news/cold-wave-grips-delhi-aqi-remains-in-8216poor8217-category-at-29720261218080706/"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "8 degree pe kaanp rahe? Universe ki sabse thandi jagah kaunsi?",
+      "score": 22,
+      "note": "rides this week's cold wave, everyone is feeling it, very guessable (Antarctica? Pluto?)"
+    },
+    {
+      "line": "Universe ki teen sabse thandi jagah. Number 1 pe tum kitni der tikoge?",
+      "score": 19,
+      "note": "classic countdown promise, less topical"
+    },
+    {
+      "line": "Antarctica se bhi thandi jagah kahan hai?",
+      "score": 18,
+      "note": "short but gives #3 away"
+    },
+    {
+      "line": "Khaali space se bhi thandi koi cheez ho sakti hai kya?",
+      "score": 17,
+      "note": "great twist, but abstract for a stranger"
+    },
+    {
+      "line": "Delhi ki sardi ko garmi bolne wali jagah kaunsi hai?",
+      "score": 16,
+      "note": "fun but confusing"
+    }
+  ],
+  "hook": "8 degree pe kaanp rahe? Universe ki sabse thandi jagah kaunsi?",
+  "title_card": "SABSE THANDA KYA?",
+  "hook_tag": "NUMBER 1 PAGAL HAI",
+  "answer_scene": 7,
+  "cliffhanger_question": "Tumhare sheher mein abhi kitna degree hai, aur kitni razai chal rahi hain?",
+  "summary": "Countdown tied to the Delhi cold wave: #3 Antarctica (-89 C record, hot chai turns to snow), #2 the Moon's never-sunlit Hermite crater (~-250 C, coldest measured in the solar system), #1 answer mid-reel: Boomerang Nebula at -272 C. Twist: it is colder than empty space and the Big Bang's leftover heat, because its gas expands so fast (deo-spray physics). Sting: and Delhi is lying under two razais at 8 degrees.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 5,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "8 degree pe kaanp rahe? Universe ki sabse thandi jagah kaunsi?",
+      "speech": "[curious] आठ degree पे काँप रहे? Universe की सबसे ठंडी जगह कौनसी?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "NASA Satellite View of Antarctica",
+        "nasa_id": "GSFC_20171208_Archive_e001866",
+        "fit": "cover",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Teen jagah, number 1 ke aage Delhi garam lagegi.",
+      "speech": "[playful] तीन जगह, number वन के आगे Delhi गरम लगेगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "query": "Antarctica ice",
+        "cartoon": {
+          "type": "reaction",
+          "who": "earth",
+          "mood": "scared",
+          "then": "dizzy",
+          "text": "BRRRR!",
+          "say": "Razai do!",
+          "bg": "photo"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Number 3: Antarctica, minus 89 degree.",
+      "speech": "Number तीन: Antarctica, माइनस नवासी degree.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "ANTARCTICA: MINUS 89",
+          "ticker": "Vostok station, 21 July 1983: Earth ka sabse thanda record. Delhi wale abhi se sweater pe sweater.",
+          "query": "Antarctica ice sheet",
+          "nasa_id": "200910220008HQ"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Wahan garam chai uchhalo, barf banke giregi.",
+      "speech": "वहाँ गरम चाय उछालो, बर्फ़ बनके गिरेगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Antarctica Wala Dost",
+          "who": "astronaut",
+          "status": "online",
+          "messages": [
+            {
+              "from": "me",
+              "text": "Bhai chai pee ke aa"
+            },
+            {
+              "from": "them",
+              "text": "Uchhali thi. Barf giri."
+            },
+            {
+              "from": "me",
+              "text": "Kya bakwas"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Number 2: Chaand ka ek crater, jahan dhoop kabhi nahi pahunchi.",
+      "speech": "Number दो: चाँद का एक crater, जहाँ धूप कभी नहीं पहुँची.",
+      "on_screen_text": "DHOOP: *KABHI NAHI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "North Pole Region of the Moon as Seen by Clementine",
+        "nasa_id": "PIA00002",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "cam"
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "shock",
+      "narration": "Minus 250! Solar system ka sabse thanda naapa hua kona.",
+      "speech": "[serious] माइनस ढाई सौ! Solar system का सबसे ठंडा नापा हुआ कोना.",
+      "on_screen_text": "*-250* C",
+      "visual": {
+        "backend": "nasa",
+        "query": "The Moon's Hayn Crater LROC",
+        "nasa_id": "GSFC_20171208_Archive_e001225",
+        "fit": "cover",
+        "camera": "pan_left"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "JAM GAYE",
+        "at": 0.45
+      }
+    },
+    {
+      "id": 7,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Aur number 1: Boomerang Nebula. Minus 272 degree!",
+      "speech": "और number वन: Boomerang Nebula. माइनस दो सौ बहत्तर degree!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA17551",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "label": "BOOMERANG NEBULA: -272 C"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Yeh marta hua taara khaali space se bhi thanda hai.",
+      "speech": "ये मरता हुआ तारा ख़ाली space से भी ठंडा है.",
+      "on_screen_text": "SPACE SE BHI *THANDA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Boomerang Nebula Hubble",
+        "nasa_id": "GSFC_20171208_Archive_e001361",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone"
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Big Bang ki bachi garmi bhi isse garam hai.",
+      "speech": "Big Bang की बची गर्मी भी इससे गरम है.",
+      "on_screen_text": "BIG BANG: *-270* C",
+      "visual": {
+        "backend": "nasa",
+        "query": "Planck cosmic microwave background map",
+        "nasa_id": "PIA16873",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "tv"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "KYA?!",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Kaise? Deo spray karo, can thanda hota hai na? Wahi.",
+      "speech": "[curious] कैसे? Deo spray करो, can ठंडा होता है ना? वही.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "emoji",
+              "mood": "smug",
+              "say": "Gas phaili, thandi hui"
+            },
+            {
+              "who": "alien",
+              "mood": "shock",
+              "say": "Deo physics?!"
+            }
+          ],
+          "bg": "grid"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur Delhi wale 8 degree pe do razai mein pade hain.",
+      "speech": "[sarcastic] और Delhi वाले आठ degree पे दो रज़ाई में पड़े हैं.",
+      "on_screen_text": "DELHI: *2 RAZAI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "city lights of New Delhi at night",
+        "nasa_id": "iss073e0685684",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "phone"
+      },
+      "sticker": {
+        "kind": "laugh",
+        "text": "LOL",
+        "at": 0.5
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Universe Ki Sabse Thandi Jagah Kaunsi Hai? Antarctica Nahi 🥶",
+    "instagram_caption": "8 degree mein kaanp rahe ho? Universe ki sabse thandi jagah kaunsi hai? 🥶\n\nHint: Antarctica toh number 3 pe hai. Aur number 1 itna thanda hai ki khaali space bhi usse garam lagta hai 💀\n\nUs dost ko bhejo jo 15 degree pe hi monkey cap pehen leta hai 😂",
+    "description": "Universe ki sabse thandi jagah kaunsi hai? Countdown: Antarctica, Chaand ka crater, aur Boomerang Nebula.\nEarth ka record: -89.2 C, Vostok station, Antarctica, 21 July 1983 (WMO). Chaand ke Hermite crater mein kabhi dhoop nahi aati; NASA ke LRO (Diviner) ne lagbhag -249 C (25 K) naapa, jo solar system mein naapa gaya sabse kam temperature hai.\nBoomerang Nebula (lagbhag 5,000 light-year door, ek marta hua taara) lagbhag 1 K yaani -272 C hai: ab tak mili sabse thandi natural jagah, Big Bang ki bachi radiation (2.7 K) se bhi thandi. Wajah: taare se nikalti gas bahut tezi se phailti hai aur thandi ho jaati hai, jaise deo spray karte waqt can thanda hota hai.\nSources: WMO, Guinness World Records, NASA (LRO Diviner, JPL), ESA/Hubble, EarthSky, ANI/The Week (Delhi cold wave, Dec 2026).",
+    "pinned_comment": "Main toh 15 degree pe hi nahaana skip karne lagta hoon 💀 Tumhare sheher mein abhi kitna degree hai aur kitni razai chal rahi hain? Sach bolna",
+    "hashtags": [
+      "#coldestplace",
+      "#boomerangnebula",
+      "#delhicold",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found; pick a sound with the trending arrow in the app. Option 1: an icy, suspenseful countdown instrumental (ticking synth) that drops on 'Boomerang Nebula' (scene 7). Option 2: a cosy winter lo-fi instrumental for ironic contrast with the razai sting. Volume ~30%."
+  }
+}

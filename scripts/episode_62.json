@@ -1,0 +1,318 @@
+{
+  "episode_number": 62,
+  "series_title": "cosmic_lifeee",
+  "format": "price_tag",
+  "title": "Chandrayaan-3 Mein Tumhara Kitna Paisa Laga?",
+  "slug": "chandrayaan-3-tumhara-kitna-paisa",
+  "topic": "Price tag: what Chandrayaan-3 cost each Indian. ISRO's estimate for the whole mission was about Rs 615 crore (about Rs 250 crore for lander, rover and propulsion module + about Rs 365 crore launch); Union minister Jitendra Singh cited about Rs 600 crore. Divided among roughly 140+ crore Indians, that is about Rs 4 per person, less than a cutting chai or a Rs 5 chips packet. With it, India became the first country to land near the Moon's south pole (Vikram, 23 Aug 2023). Twist: the Hollywood space film Interstellar (2014) had a budget of about $165 million, more than double Chandrayaan-3's ~$75 million (not inflation-adjusted).",
+  "angle": "evergreen",
+  "sources": [
+    "https://theprint.in/india/chandrayaan-3-project-cost-at-rs-600-cr-lower-than-budgets-of-some-hollywood-films-on-space-says-union-minister/1731199",
+    "https://www.tribuneindia.com/news/nation/indias-frugal-moon-mission-stuns-world-537980",
+    "https://www.indiatvnews.com/news/india/what-was-chandrayaan-3-s-budget-a-look-at-budgets-of-other-moon-missions-of-different-countries-2023-08-24-888658",
+    "https://newsable.asianetnews.com/world/here-is-how-elon-musk-reacted-to-chandrayaan-3-budget-being-less-than-interstellar-gcw-rzumy5",
+    "https://www.thestatesman.com/entertainment/chandrayaan-3-cost-less-than-barbie-oppenheimer-and-even-adipurush-1503215009.html",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Chandrayaan-3 mein tumhari jeb se kitna paisa gaya? Guess karo.",
+      "score": 22,
+      "note": "personal money + national pride, everyone guesses too high"
+    },
+    {
+      "line": "Chaand pe jaane ka India ka bill kitna tha?",
+      "score": 18,
+      "note": "less personal"
+    },
+    {
+      "line": "ISRO sasta hai ya Hollywood mehenga?",
+      "score": 16,
+      "note": "debate, but gives the twist away"
+    },
+    {
+      "line": "Ek cutting chai mein Chaand pe ja sakte ho?",
+      "score": 17,
+      "note": "fun but confusing for a stranger"
+    },
+    {
+      "line": "Interstellar ya Chandrayaan, kaunsa mehenga tha?",
+      "score": 15,
+      "note": "movie-first, weaker personal stakes"
+    }
+  ],
+  "hook": "Chandrayaan-3 mein tumhari jeb se kitna paisa gaya? Guess karo.",
+  "title_card": "KITNA PAISA?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 6,
+  "cliffhanger_question": "Apna 4 rupaye ka share kis mission mein lagana chahoge next?",
+  "summary": "Price tag: Chandrayaan-3 cost about Rs 615 crore; people assume a big personal share, but split across ~140 crore Indians it is about Rs 4 each, cheaper than a cutting chai or a Rs 5 chips packet (answer mid-reel). With it India became the first to land near the Moon's south pole. Twist: Interstellar, a movie about space, cost more than double. Sting: Hollywood showed space, ISRO went there.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 5,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Chandrayaan-3 mein tumhari jeb se kitna paisa gaya? Guess karo.",
+      "speech": "[curious] चंद्रयान-तीन में तुम्हारी जेब से कितना पैसा गया? Guess करो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "Full Moon LRO",
+        "nasa_id": "GSFC_20171208_Archive_e001861",
+        "fit": "contain",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Log sochte hain, hazaar rupaye toh kate honge.",
+      "speech": "[playful] लोग सोचते हैं, हज़ार रुपये तो कटे होंगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "query": "Full Moon LRO",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "angry",
+          "then": "sad",
+          "text": "MERA PAISA?",
+          "say": "Refund do!",
+          "bg": "photo"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Kyunki poora mission lagbhag 615 crore ka tha.",
+      "speech": "क्योंकि पूरा mission लगभग छह सौ पंद्रह करोड़ का था.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "6:04",
+          "query": "Full Moon LRO",
+          "notes": [
+            {
+              "app": "BANK",
+              "title": "Debited: Rs 615 crore",
+              "body": "To: ISRO. Note: Chaand trip"
+            },
+            {
+              "app": "Mummy",
+              "title": "Itna kharcha kahan?",
+              "body": "Ghar aa, baat karte hain"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Ab ise 140 crore Indians mein baant do.",
+      "speech": "अब इसे एक सौ चालीस करोड़ Indians में बाँट दो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 140,
+          "label": "CRORE INDIANS"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Pizza jitna? Nahi. Samosa plate? Usse bhi kam.",
+      "speech": "Pizza जितना? नहीं. समोसा plate? उससे भी कम.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "expect",
+          "a": {
+            "label": "SOCHA: PIZZA",
+            "who": "emoji",
+            "mood": "love"
+          },
+          "b": {
+            "label": "ASLI: USSE BHI KAM",
+            "who": "emoji",
+            "mood": "shock"
+          }
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Lagbhag 4 rupaye! Ek cutting chai se bhi sasta.",
+      "speech": "[excited] लगभग चार रुपये! एक cutting चाय से भी सस्ता.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "boom",
+          "a": {
+            "who": "moon",
+            "mood": "cool",
+            "say": "Bas 4 rupaye"
+          },
+          "b": {
+            "who": "emoji",
+            "mood": "shock",
+            "then": "dizzy"
+          },
+          "text": "SIRF RS 4!",
+          "debris": {
+            "who": "emoji",
+            "mood": "laugh",
+            "say": "Chai ka chhutta"
+          },
+          "bg": "rays"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Chips ka paanch wala packet bhi mehenga hai.",
+      "speech": "Chips का पाँच वाला packet भी महँगा है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Kirana Uncle",
+          "who": "alien",
+          "status": "online",
+          "messages": [
+            {
+              "from": "me",
+              "text": "Uncle, 4 rupaye ka kya milega?"
+            },
+            {
+              "from": "them",
+              "text": "Beta, chips bhi 5 ka hai"
+            },
+            {
+              "from": "me",
+              "text": "ISRO ko Chaand mil gaya"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Isi mein, south pole ke paas utarne wala pehla desh: India.",
+      "speech": "[serious] इसी में, south pole के पास उतरने वाला पहला देश: India.",
+      "on_screen_text": "SOUTH POLE: *PEHLA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "South Pole Region of the Moon as Seen by Clementine",
+        "nasa_id": "PIA00001",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "film"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "INDIA",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par twist: Interstellar movie ka budget isse dugne se zyada tha.",
+      "speech": "पर twist: Interstellar movie का budget इससे दुगने से ज़्यादा था.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "MOVIE, MISSION SE MEHENGI",
+          "ticker": "Interstellar (2014) budget: lagbhag 165 million dollar. Chandrayaan-3: lagbhag 75 million dollar. Nakli space, asli Chaand se mehenga.",
+          "query": "black hole artist concept",
+          "nasa_id": "PIA22085"
+        }
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Hollywood ne space dikhaya, ISRO ne wahan jaake dikhaya.",
+      "speech": "[sarcastic] Hollywood ने space दिखाया, ISRO ने वहाँ जाके दिखाया.",
+      "on_screen_text": "*ASLI* WALA SPACE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earthrise LRO Moon horizon",
+        "nasa_id": "GSFC_20171208_Archive_e000496",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "duotone"
+      },
+      "sticker": {
+        "kind": "cool",
+        "text": "ISRO",
+        "at": 0.4
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Chandrayaan-3 Mein Tumhara Kitna Paisa Laga? Guess Karo 🌕",
+    "instagram_caption": "Chandrayaan-3 mein tumhari jeb se kitna paisa gaya? Guess karo 🌕\n\nHint: tumhara chips ka packet usse mehenga hai. Aur ek Hollywood movie ka bill sun ke ISRO pe aur pyaar aayega 😂\n\nUs dost ko bhejo jo bolta hai 'India mein kuch nahi hota' 👀",
+    "description": "Chandrayaan-3 ka kharcha kitna tha, aur har Indian ke hisaab se kitna? ISRO ke estimate ke hisaab se poora mission lagbhag Rs 615 crore ka tha (lagbhag Rs 250 crore lander, rover aur propulsion module, aur lagbhag Rs 365 crore launch); minister Jitendra Singh ne lagbhag Rs 600 crore bataya.\n140 crore se zyada logon mein baanto toh lagbhag Rs 4 per Indian. 23 August 2023 ko Vikram lander ke saath India Chaand ke south pole ke paas utarne wala pehla desh bana.\nHollywood film Interstellar (2014) ka budget lagbhag $165 million tha, Chandrayaan-3 (lagbhag $75 million) se dugne se zyada (inflation adjust nahi kiya).\nSources: ThePrint, The Tribune, India TV, Asianet Newsable, The Statesman, ISRO.",
+    "pinned_comment": "Main toh 4 rupaye ka share sunke khud ko ISRO ka investor bolne laga hoon 😎 Agla mission tumhare 4 rupaye se kahan jaana chahiye: Mars, Venus ya Sooraj? Sach bolna",
+    "hashtags": [
+      "#chandrayaan3",
+      "#isro",
+      "#moonmission",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found; pick a sound with the trending arrow in the app. Option 1: a quirky pizzicato 'price reveal' instrumental that hits on 'lagbhag 4 rupaye' (scene 6). Option 2: a proud, swelling desi-fusion instrumental under the south pole line and the Hollywood sting. Volume ~30%."
+  }
+}

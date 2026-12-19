@@ -1,0 +1,307 @@
+{
+  "episode_number": 64,
+  "series_title": "cosmic_lifeee",
+  "format": "guess",
+  "title": "Yeh Rangoli Jaisi Photo Kis Cheez Ki Hai?",
+  "slug": "jupiter-south-pole-rangoli-guess",
+  "topic": "Guess the photo: a NASA Juno image that looks like a rangoli is Jupiter's south pole, a ring of giant cyclones around a central cyclone. Juno launched Aug 2011 and reached Jupiter in July 2016 (about a five-year trip). NASA/JPL: the five circumpolar cyclones around the south pole are about 5,600-7,000 km across (north pole: eight cyclones about 4,000-4,600 km), roughly double India's ~3,200 km north-south length. A sixth southern cyclone found in Nov 2019 has winds averaging about 362 km/h, comparable to its neighbours. Twist: the storms sit packed side by side for years yet do not merge, and the 2018 Nature paper (Adriani et al.) said how they persist without merging was unknown; scientists are still studying it. Sky tie-in: the Moon passes about 1.4 degrees from Jupiter on 27 Dec 2026, visible late at night from India.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.jpl.nasa.gov/images/pia22336-a-new-view-on-jupiters-north-pole/",
+    "https://science.nasa.gov/resource/cyclones-encircle-jupiters-north-pole/",
+    "https://www.nature.com/articles/nature25491",
+    "https://www.jpl.nasa.gov/news/nasas-juno-navigators-enable-jupiter-cyclone-discovery/",
+    "https://www.astronomy.com/science/nasas-juno-probe-just-discovered-a-texas-sized-cyclone-on-jupiter/",
+    "https://theskylive.com/sky-of-the-month",
+    "https://whenthecurveslineup.com/2026/12/17/2026-december-26-28-the-moon-passes-jupiter-and-mars/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Yeh rangoli jaisi photo kis cheez ki hai?",
+      "score": 22,
+      "note": "mystery visual + desi object, everyone guesses"
+    },
+    {
+      "line": "Yeh pizza ka top view hai ya kuch aur?",
+      "score": 18,
+      "note": "funny but leads to food guesses only"
+    },
+    {
+      "line": "NASA ki is photo mein kya chhupa hai?",
+      "score": 16,
+      "note": "generic"
+    },
+    {
+      "line": "India se dugna bada toofan kahan hai?",
+      "score": 17,
+      "note": "gives away 'storm'"
+    },
+    {
+      "line": "Kaunse planet pe rangoli bani hui hai?",
+      "score": 18,
+      "note": "gives away 'planet'"
+    }
+  ],
+  "hook": "Yeh rangoli jaisi photo kis cheez ki hai?",
+  "title_card": "GUESS KARO",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 5,
+  "cliffhanger_question": "Tumhara pehla guess kya tha? Sach bolna.",
+  "summary": "Guess: a rangoli-like NASA Juno photo; wrong guesses (mehendi, pizza, an eye), clues (five-year trip, 360 km/h winds), answer mid-reel: Jupiter's south pole, a ring of cyclones each roughly double India's length. Twist: packed side by side for years, they do not merge and scientists still are not sure why. See Jupiter near the Moon on 27 Dec. Sting: mummy's rangoli lasts a day, Jupiter's lasts years.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 5,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Yeh rangoli jaisi photo kis cheez ki hai?",
+      "speech": "[curious] यह रंगोली जैसी photo किस चीज़ की है?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA23556",
+          "query": "Jupiter's South Pole Cyclones in 2016",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "label": "GUESS KARO"
+        }
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Mehendi design? Pizza? Ya kisi ki aankh?",
+      "speech": "[playful] मेहंदी design? Pizza? या किसी की आँख?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "dizzy",
+          "then": "laugh",
+          "text": "PIZZA HAI!",
+          "say": "Extra cheese",
+          "bg": "grid"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Clue: yeh photo paanch saal ke safar ke baad aayi.",
+      "speech": "Clue: यह photo पाँच साल के सफ़र के बाद आई.",
+      "on_screen_text": "CLUE 1: *5 SAAL*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Juno Approaches Jupiter (Artist Concept)",
+        "nasa_id": "PIA20702",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "film"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aur har gol cheez mein 360 km/h ki aandhi hai.",
+      "speech": "और हर गोल चीज़ में तीन सौ साठ km/h की आँधी है.",
+      "on_screen_text": "CLUE 2: *360* KM/H",
+      "visual": {
+        "backend": "nasa",
+        "query": "A New Cyclone Joins the Jovian Fray",
+        "nasa_id": "PIA23558",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "HMM",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Yeh hai Jupiter ka south pole, aur yeh sab toofan!",
+      "speech": "[excited] यह है Jupiter का south pole, और यह सब तूफ़ान!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "RANGOLI NAHI, JUPITER KE TOOFAN",
+          "ticker": "NASA Juno ne Jupiter ke south pole pe beech ke toofan ke chaaron taraf toofanon ka ghera dekha. Har ek hazaron km chauda.",
+          "nasa_id": "PIA21381",
+          "query": "Jupiter From Below (Enhanced Color)"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Ek-ek toofan India se lagbhag dugna bada.",
+      "speech": "[serious] एक-एक तूफ़ान India से लगभग दुगना बड़ा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "compare",
+          "a": {
+            "label": "INDIA",
+            "size": 1,
+            "look": "circle",
+            "color": "#FF9933"
+          },
+          "b": {
+            "label": "EK TOOFAN",
+            "size": 2,
+            "look": "planet",
+            "color": "#C9A27E"
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par itne paas hokar bhi yeh aapas mein milte nahi.",
+      "speech": "पर इतने पास होकर भी यह आपस में मिलते नहीं.",
+      "on_screen_text": "PAAS PAAS, PAR *ALAG*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Jupiter's Pentagon Turns Hexagon",
+        "nasa_id": "PIA23559",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone"
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Kyun? Scientists bhi abhi tak pakka nahi jaante.",
+      "speech": "क्यों? Scientists भी अभी तक पक्का नहीं जानते.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "dizzy",
+              "say": "Research chal rahi hai"
+            },
+            {
+              "who": "earth",
+              "mood": "smug",
+              "say": "Matlab pata nahi"
+            }
+          ],
+          "bg": "stars"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "27 December ki raat, Chaand ke paas chamakta Jupiter dekhna.",
+      "speech": "सत्ताईस December की रात, चाँद के पास चमकता Jupiter देखना.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Chaand",
+          "who": "moon",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "27 Dec raat ko upar dekhna"
+            },
+            {
+              "from": "me",
+              "text": "Kyun, kya hai?"
+            },
+            {
+              "from": "them",
+              "text": "Mere bagal mein Jupiter hoga. Bright wala"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Mummy ki rangoli ek din tikti hai, Jupiter ki saalon se.",
+      "speech": "[playful] मम्मी की रंगोली एक दिन टिकती है, Jupiter की सालों से.",
+      "on_screen_text": "*RANGOLI* CHAMPION",
+      "visual": {
+        "backend": "nasa",
+        "query": "Jupiter South Pole Juno",
+        "nasa_id": "PIA21380",
+        "fit": "contain",
+        "camera": "zoom_in"
+      },
+      "sticker": {
+        "kind": "laugh",
+        "text": "SAALON SE",
+        "at": 0.4
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Yeh Rangoli Jaisi Photo Kis Cheez Ki Hai? Guess Karo 🪐",
+    "instagram_caption": "Yeh rangoli jaisi photo kis cheez ki hai? Guess karo 🪐\n\nHint: yeh mummy ne nahi banayi, aur iska har ek gola India se bada hai. Answer sunke pizza wale guess pe sharam aayegi 😂\n\nUs dost ko bhejo jo har photo dekh ke 'AI hai' bolta hai 👀",
+    "description": "Jupiter ka south pole rangoli jaisa kyun dikhta hai? NASA ke Juno spacecraft ki photo.\nJuno August 2011 mein launch hua aur July 2016 mein Jupiter pahuncha. South pole pe beech ke cyclone ke chaaron taraf 5 bade cyclone hain, har ek lagbhag 5,600-7,000 km chauda (NASA/JPL); India ki north-south lambai lagbhag 3,200 km hai. 2019 mein ek chhatha cyclone juda, jiski hawa ki speed lagbhag 362 km/h.\nYeh toofan saalon se paas paas ghoom rahe hain par aapas mein milte nahi; 2018 ke Nature paper ne kaha tha ki aisa kyun hai, abhi pata nahi. 27 December 2026 ki raat Chaand Jupiter ke paas dikhega.\nSources: NASA/JPL, Nature (Adriani et al. 2018), Astronomy.com, TheSkyLive.",
+    "pinned_comment": "Sach bataun toh mujhe pehli baar dekh ke kisi ki shaadi ka mandap laga tha 😭 Tumhara pehla guess kya tha? Jhooth mat bolna",
+    "hashtags": [
+      "#jupiter",
+      "#juno",
+      "#guessthephoto",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found (SocialPilot Dec 2-10, 2026 list is global). Pick a sound with the trending arrow in the app. Option 1: a ticking 'guess the picture' quiz instrumental with a drop on 'Jupiter ka south pole' (scene 5). Option 2: a dreamy space synth that swells under the India-vs-storm comparison. Volume ~30%."
+  }
+}

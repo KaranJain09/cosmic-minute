@@ -1,0 +1,332 @@
+{
+  "episode_number": 63,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "Grahan Mein Khana Khaya Toh Zeher Ban Jaata Hai?",
+  "slug": "grahan-mein-khana-zeher-myth",
+  "topic": "Myth buster: the belief that food cooked or eaten during a grahan (eclipse) turns poisonous. An eclipse is just the Moon's shadow (solar) or Earth's shadow (lunar); no new harmful rays appear, sunlight only gets dimmer. NASA lists 'eclipses will poison food prepared during the event' as a misconception: if such rays existed they would also spoil food in the pantry and crops in the field, and food poisoning is common, so a spoiled meal on eclipse day is coincidence. In India the Astronomical Society of India ran #EclipseEating (July 2018 lunar eclipse) and groups in Bengaluru, Tamil Nadu and Kerala publicly ate during eclipses with no harm. Twist: the real danger is the eyes. Looking at a partially covered Sun with naked eyes can burn the retina (solar retinopathy), so use eclipse glasses or a pinhole projector.",
+  "angle": "evergreen",
+  "sources": [
+    "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/eclipse-misconceptions.html",
+    "https://npr.org/sections/solar-eclipse/2024/04/08/1243367631/solar-eclipse-myth-radiation",
+    "https://www.business-standard.com/article/pti-stories/debunk-eclipse-myths-with-selfies-experts-say-118072600849_1.html",
+    "https://www.thebetterindia.com/153206/lunar-eclipse-myths-busted-bengaluru-news/",
+    "https://www.thequint.com/fit/fit-webqoof-lunar-eclipse-myths-busted",
+    "https://science.nasa.gov/eclipses/safety/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Grahan mein khana khaya, toh sach mein zeher ban jaata hai?",
+      "score": 23,
+      "note": "every Indian home has this rule; personal, guessable, debate"
+    },
+    {
+      "line": "Grahan ke time fridge ka khana phenk dena chahiye?",
+      "score": 18,
+      "note": "specific but smaller stakes"
+    },
+    {
+      "line": "Tulsi ka patta grahan se khana bachata hai?",
+      "score": 17,
+      "note": "narrower, risks sounding like mocking a ritual"
+    },
+    {
+      "line": "Grahan mein sabse bada khatra kya hai? Guess karo.",
+      "score": 16,
+      "note": "vague for a stranger"
+    },
+    {
+      "line": "NASA ne grahan wale khane pe kya kaha?",
+      "score": 15,
+      "note": "authority-first, less personal"
+    }
+  ],
+  "hook": "Grahan mein khana khaya, toh sach mein zeher ban jaata hai?",
+  "title_card": "SACH YA JHOOTH?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tumhare ghar mein grahan ka sabse ajeeb rule kya tha?",
+  "summary": "Myth buster: does food become poison during a grahan? An eclipse is just a shadow, no new rays; NASA says food is not poisoned (otherwise pantry food and crops would be too), and Indian astronomers publicly ate during eclipses (#EclipseEating 2018). Twist: the real danger is staring at the partly covered Sun, which can burn the retina. Sting: eat the biryani, just don't stare at the Sun.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 5,
+    "comment_trigger": 5,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Grahan mein khana khaya, toh sach mein zeher ban jaata hai?",
+      "speech": "[curious] ग्रहण में खाना खाया, तो सच में ज़हर बन जाता है?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "2017 Total Solar Eclipse",
+        "nasa_id": "AFRC2017-0233-009",
+        "fit": "cover",
+        "camera": "zoom_in"
+      }
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Nani har dabbe mein tulsi daal deti thi.",
+      "speech": "[playful] नानी हर डब्बे में तुलसी डाल देती थी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "query": "2017 Total Solar Eclipse",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "scared",
+          "then": "shock",
+          "text": "FRIDGE SEALED",
+          "say": "Haath mat lagana!",
+          "bg": "comic"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Google pe aaj bhi log yahi poochte hain.",
+      "speech": "Google पे आज भी लोग यही पूछते हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "grahan mein khana",
+          "suggest": [
+            "grahan mein khana kha liya ab kya karu",
+            "grahan mein khana zeher kyun banta hai",
+            "grahan mein khana maggi allowed hai kya"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Grahan hai kya? Bas Chaand ki parchhai.",
+      "speech": "[curious] ग्रहण है क्या? बस चाँद की परछाई.",
+      "on_screen_text": "SIRF *PARCHHAI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "The 2024 Eclipse Umbra Pictured from Space",
+        "nasa_id": "iss071e002836",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "cam"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Koi zehreeli ray nahi aati, bas dhoop kam.",
+      "speech": "[serious] कोई ज़हरीली ray नहीं आती, बस धूप कम.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "expect",
+          "a": {
+            "label": "SOCHA: ZEHREELI RAYS",
+            "who": "sun",
+            "mood": "angry"
+          },
+          "b": {
+            "label": "ASLI: BAS THODA ANDHERA",
+            "who": "sun",
+            "mood": "cool"
+          }
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Isliye NASA ka jawab: khana zeher nahi banta!",
+      "speech": "[excited] इसलिए NASA का जवाब: खाना ज़हर नहीं बनता!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "boom",
+          "a": {
+            "who": "astronaut",
+            "mood": "cool",
+            "say": "Kha lo, yaar"
+          },
+          "b": {
+            "who": "emoji",
+            "mood": "shock",
+            "then": "happy"
+          },
+          "text": "MYTH BUSTED!",
+          "debris": {
+            "who": "emoji",
+            "mood": "laugh",
+            "say": "Biryani safe"
+          },
+          "bg": "rays"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Warna khet ki fasal bhi zeher ban jaati.",
+      "speech": "वरना खेत की फसल भी ज़हर बन जाती.",
+      "on_screen_text": "FASAL BHI ZEHER? *NAHI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Fall Harvest in Kazakhstan",
+        "fit": "cover",
+        "camera": "pan_right",
+        "look": "comic",
+        "nasa_id": "GSFC_20171208_Archive_e001371"
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Astronomers ne toh grahan mein khaake dikhaya.",
+      "speech": "Astronomers ने तो ग्रहण में खाके दिखाया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "KSC-03pd3081",
+              "query": "lunar eclipse",
+              "label": "GRAHAN"
+            },
+            {
+              "nasa_id": "NHQ201708210112",
+              "query": "eclipse picnic",
+              "label": "GRAHAN PICNIC"
+            },
+            {
+              "nasa_id": "MAF_20240408_NOLAeclipse01",
+              "query": "partial solar eclipse",
+              "label": "#EclipseEating"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par asli khatra plate mein nahi, aankh mein hai.",
+      "speech": "पर असली खतरा plate में नहीं, आँख में है.",
+      "on_screen_text": "KHATRA: *AANKH*",
+      "visual": {
+        "backend": "nasa",
+        "query": "partial solar eclipse sun",
+        "nasa_id": "NHQ202608120102",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "tv"
+      },
+      "transition": "glitch",
+      "sfx": "riser"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aadha dhaka Sooraj ghooroge, toh retina jal sakta hai.",
+      "speech": "[serious] आधा ढका सूरज घूरोगे, तो retina जल सकता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "9:41",
+          "query": "partial solar eclipse",
+          "notes": [
+            {
+              "app": "YOUR EYES",
+              "title": "Retina: overheating",
+              "body": "Bina eclipse glasses mat dekho"
+            },
+            {
+              "app": "Mummy",
+              "title": "Sooraj ko mat ghoor",
+              "body": "Pinhole se dekh, smart ban"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Toh biryani khao, bas Sooraj ko mat ghooro.",
+      "speech": "[playful] तो biryani खाओ, बस सूरज को मत घूरो.",
+      "on_screen_text": "*BIRYANI* ALLOWED",
+      "visual": {
+        "backend": "nasa",
+        "query": "total solar eclipse diamond ring",
+        "nasa_id": "NHQ201708210102",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone"
+      },
+      "sticker": {
+        "kind": "cool",
+        "text": "SAFE",
+        "at": 0.4
+      }
+    }
+  ],
+  "upload": {
+    "youtube_title": "Grahan Mein Khana Khaya Toh Zeher Ban Jaata Hai? Sach Ya Jhooth 🌑",
+    "instagram_caption": "Grahan mein khana khaya toh sach mein zeher ban jaata hai? 🌑\n\nNASA ka jawab sunke nani ka fridge seal khul jayega. Aur asli khatra kahin aur hai, jahan koi dhyaan hi nahi deta 👀\n\nUs dost ko bhejo jiske ghar grahan pe poora kitchen band ho jaata hai 😂",
+    "description": "Kya grahan (eclipse) ke time khana zeher ban jaata hai? Science kya kehti hai.\nGrahan sirf ek parchhai hai: solar eclipse mein Chaand ki, lunar eclipse mein Earth ki. Koi nayi zehreeli ray nahi aati. NASA ise misconception maanta hai: aisi rays hoti toh fridge ka khana aur khet ki fasal bhi kharaab ho jaati.\nAstronomical Society of India ne 2018 mein #EclipseEating campaign chalaya; Bengaluru, Tamil Nadu aur Kerala mein logon ne grahan mein khule aam khaana khaaya.\nAsli khatra: aadha dhaka Sooraj bhi nangi aankh se dekhne pe retina jal sakta hai (solar retinopathy). Eclipse glasses ya pinhole projector use karo.\nSources: NASA eclipse misconceptions, NPR, Business Standard (PTI), The Better India, The Quint, NASA eclipse safety.",
+    "pinned_comment": "Main 10 saal tak grahan pe Maggi bhi chhupke khaata tha, aur aaj bhi zinda hoon 💀 Tumhare ghar mein grahan ka sabse ajeeb rule kya tha?",
+    "hashtags": [
+      "#grahan",
+      "#solareclipse",
+      "#mythbuster",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found (SocialPilot Dec 2-10, 2026 list is global: Coldplay 'Yellow' as a December sound). Pick a sound with the trending arrow in the app. Option 1: a light comic 'investigation' pizzicato instrumental that drops on 'khana zeher nahi banta' (scene 6). Option 2: a tense low synth for the eye twist (scene 9) that turns playful for the biryani sting. Volume ~30%."
+  }
+}

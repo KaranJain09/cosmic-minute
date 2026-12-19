@@ -943,9 +943,11 @@
       "format": "myth_buster",
       "angle": "evergreen",
       "script_file": "scripts/episode_63.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-19T22:40:41+00:00"
+      "output_file": "upload videos/ep_063_grahan-mein-khana-zeher-myth.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-19T22:40:41+00:00",
+      "duration_sec": 28.57,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 64,
@@ -957,9 +959,11 @@
       "format": "guess",
       "angle": "evergreen",
       "script_file": "scripts/episode_64.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-19T22:40:41+00:00"
+      "output_file": "upload videos/ep_064_jupiter-south-pole-rangoli-guess.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-19T22:40:41+00:00",
+      "duration_sec": 31.53,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

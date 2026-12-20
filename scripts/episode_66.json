@@ -1,0 +1,287 @@
+{
+  "episode_number": 66,
+  "series_title": "cosmic_lifeee",
+  "format": "news_personal",
+  "title": "2027 Ka Pehla Free Fireworks Show Kab Hai?",
+  "slug": "quadrantids-2027-free-fireworks",
+  "topic": "Event: the Quadrantid meteor shower, the first major shower of 2027, peaks on the night of 3-4 January 2027. Meteors are debris from asteroid 2003 EH1 (proposed by Peter Jenniskens in 2003, possibly an extinct comet; comet 96P/Machholz also contributes) burning up in the air. Peak is narrow, about six hours, predicted at 05:47 UTC (EarthSky/AMS) or ~03:30 UTC (Star Walk) on 4 January, i.e. about 9:00-11:15 AM IST, in daylight for India, so Indians should watch in the pre-dawn hours of 4 January away from city lights; rates will be lower than the peak. A waning crescent Moon (new moon 7 Jan) will not interfere. The shower is named after Quadrans Muralis, a constellation left out of the IAU's 1922 list of 88 modern constellations.",
+  "angle": "event",
+  "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://starwalk.space/en/news/quadrantid-meteor-shower",
+    "https://www.universaltimedate.com/articles/quadrantid-meteor-shower-2027",
+    "https://www.rmg.co.uk/stories/space-astronomy/quadrantid-meteor-shower-when-where-see-it-uk",
+    "https://www.outlooktraveller.com/experiences/adventure/december-2026-night-sky-guide-meteor-showers-supermoons-and-planets-to-watch"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Naye saal ka pehla free fireworks show kab hai?",
+      "score": 21,
+      "note": "New Year mood, free + no pollution angle, viewers want the date"
+    },
+    {
+      "line": "2027 ka pehla toota tara kab dikhega?",
+      "score": 18,
+      "note": "clear but flat, shooting stars covered before"
+    },
+    {
+      "line": "Jo constellation exist hi nahi karta, uska shower kaise aata hai?",
+      "score": 17,
+      "note": "WTF but confusing in 3 s, over 12 words"
+    },
+    {
+      "line": "4 January ki subah aasmaan mein kya girega?",
+      "score": 18,
+      "note": "gives the date away"
+    },
+    {
+      "line": "Aasmaan ka sabse chhota show kitne ghante ka hai?",
+      "score": 16,
+      "note": "niche, low personal stakes"
+    }
+  ],
+  "hook": "Naye saal ka pehla free fireworks show kab hai?",
+  "title_card": "KAB HAI?",
+  "hook_tag": "DATE BEECH MEIN",
+  "answer_scene": 5,
+  "cliffhanger_question": "4 January subah 4 baje uthoge ya alarm snooze karoge?",
+  "summary": "News-personal: 2027's first free sky show with no tickets or pollution. Earth passes through an old rock's debris every January and it burns up as shooting stars. Answer mid-reel: the Quadrantids, best from India before dawn on 4 January. Catch: the peak lasts only about six hours and falls in daytime for India, so go out at 4 AM away from city lights. Bonus: its constellation was deleted from the list in 1922. Sting: deleted, but back every year, like an ex.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Naye saal ka pehla free fireworks show kab hai?",
+      "speech": "[curious] नए साल का पहला free fireworks show कब है?",
+      "on_screen_text": "*FREE* SHOW 2027",
+      "visual": {
+        "backend": "nasa",
+        "query": "Perseid Meteor Shower",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "NHQ202108100009"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Na ticket, na pollution, sirf aasmaan.",
+      "speech": "[playful] ना ticket, ना pollution, सिर्फ़ आसमान.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "4:00",
+          "query": "View of stars taken during Expedition Six",
+          "notes": [
+            {
+              "app": "TICKET APP",
+              "title": "Seat: poora aasmaan",
+              "body": "Price: Rs 0. Popcorn khud laao."
+            },
+            {
+              "app": "AQI ALERT",
+              "title": "Is show ka pollution: 0",
+              "body": "Diwali walon, kuch seekho."
+            }
+          ],
+          "nasa_id": "iss006e40537"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Har January Earth ek purane patthar ke kachre se guzarti hai.",
+      "speech": "हर January Earth एक पुराने पत्थर के कचरे से गुज़रती है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "asteroid",
+            "mood": "love",
+            "say": "Phir mil gaye!"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "scared",
+            "say": "Har saal yahi"
+          },
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Kachra hawa mein jalta hai, aur bante hain toote taare.",
+      "speech": "कचरा हवा में जलता है, और बनते हैं टूटे तारे.",
+      "on_screen_text": "KACHRA = *TOOTA TAARA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Perseid Meteor Shower",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "cam",
+        "nasa_id": "NHQ202108110001"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Naam hai Quadrantids, aur date: chaar January ki subah!",
+      "speech": "[excited] नाम है Quadrantids, और date: चार January की सुबह!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "4 JANUARY: QUADRANTIDS",
+          "ticker": "2027 ka pehla bada meteor shower. India mein 4 January ko suraj nikalne se pehle dekho. Chaand beech mein nahi aayega.",
+          "query": "Perseid Meteor Shower",
+          "nasa_id": "NHQ202108110005"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par peak sirf chhe ghante ka, aur India mein din mein!",
+      "speech": "पर peak सिर्फ़ छह घंटे का, और India में दिन में!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "expect",
+          "a": {
+            "label": "EXPECTATION",
+            "query": "Perseid Meteor Shower",
+            "nasa_id": "NHQ202108110003"
+          },
+          "b": {
+            "label": "REALITY: SUBAH 9 BAJE",
+            "query": "orbital sunrise sunburst",
+            "nasa_id": "iss074e0779393"
+          }
+        }
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Toh chaar January ko subah chaar baje, sheher se door jao.",
+      "speech": "तो चार January को सुबह चार बजे, शहर से दूर जाओ.",
+      "on_screen_text": "4 JAN, *4 AM*",
+      "visual": {
+        "backend": "nasa",
+        "query": "View of the stars taken during Expedition Six",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "phone",
+        "nasa_id": "iss006e18335"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "ALARM LAGAO",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aur iska constellation? 1922 mein list se hi delete ho gaya.",
+      "speech": "और इसका constellation? उन्नीस सौ बाईस में list से ही delete हो गया.",
+      "on_screen_text": "QUADRANS MURALIS: *DELETED*",
+      "visual": {
+        "backend": "nasa",
+        "query": "View of the stars taken during Expedition Six",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "tv",
+        "nasa_id": "iss006e18298"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "DELETED",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 9,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Constellation delete, par shower har saal wapas. Bilkul ex jaisa.",
+      "speech": "[sarcastic] Constellation delete, पर shower हर साल वापस. बिल्कुल ex जैसा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "angry",
+              "say": "Tu phir aa gaya?"
+            },
+            {
+              "who": "comet",
+              "mood": "smug",
+              "say": "Har January, baby"
+            }
+          ],
+          "bg": "comic"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "2027 Ka Pehla Free Fireworks Show Kab Hai? Quadrantids ☄️",
+    "instagram_caption": "Naye saal ka pehla free fireworks show kab hai? ☄️\n\nNa ticket, na pollution. Bas ek catch hai jo India walon ke liye thoda dard bhara hai 😭\n\nUs dost ko bhejo jo bolta hai 'main toh raat bhar jaagta hoon', ab saabit kare 👀",
+    "description": "Quadrantid meteor shower 2027: saal ka pehla bada meteor shower, 3-4 January ki raat.\nYeh toote taare asteroid 2003 EH1 (shayad ek mara hua comet) ke kachre se bante hain jo hawa mein jal jaata hai. Peak sirf ~6 ghante ka hai: predicted 4 January 05:47 UTC (EarthSky/AMS) ya ~03:30 UTC (Star Walk), yaani India mein lagbhag subah 9 se 11 baje, din mein. Isliye India mein 4 January ko suraj nikalne se pehle, sheher ki light se door dekho; peak se kam meteors dikhenge. Chaand patla hoga (new moon 7 Jan), dikkat nahi karega.\nNaam Quadrans Muralis constellation se aaya, jo 1922 mein IAU ki 88 constellations ki list mein shaamil nahi hua.\nSources: EarthSky, Star Walk, Royal Museums Greenwich, Outlook Traveller.",
+    "pinned_comment": "Maine pichhli baar 4 baje ka alarm lagaya tha, uthke seedha 9 baje aankh khuli 💀 Is baar tum log uthoge ya mere jaise ho?",
+    "hashtags": [
+      "#quadrantids",
+      "#meteorshower",
+      "#newyear2027",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found (SocialPilot's December 2026 list is global). Option 1: a dreamy, starry lo-fi instrumental that drops on 'chaar January ki subah' (scene 5). Option 2: a cozy winter sound like 'December Magic' (SocialPilot, December 2026) at ~30% volume. Pick one with the trending arrow in the app."
+  }
+}

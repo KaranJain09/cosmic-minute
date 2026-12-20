@@ -964,6 +964,34 @@
       "created_at": "2026-12-19T22:40:41+00:00",
       "duration_sec": 31.53,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 65,
+      "title": "Space Station Pe 31st Manao, Toh New Year Kab Aayega?",
+      "topic": "What if you spent 31st night on the International Space Station? The ISS keeps GMT/UTC, so its New Year midnight is 5:30 AM IST on 1 January in India. Alcohol is not permitted on board for consumption (NASA JSC to BBC), partly because it can affect the life-support / air-cleaning system (ECLSS). Open flames and fire are among the biggest hazards in a sealed station, so no fireworks. The station circles Earth about 16 times a day (one lap ~90 min), so the crew sees about 16 sunrises a day; NASA's station blog called it 'Happy New Year 16 times'. Crews average about two hours of exercise a day to fight bone and muscle loss (NASA).",
+      "hook": "Space station pe 31st manao, toh New Year kab aayega?",
+      "cliffhanger_question": "Tumhara 2027 ka resolution kitne din chalega? Sach bolna.",
+      "summary": "What if: 31st night on the ISS. Wrong guess (12 baje), no alcohol (it can upset the air-cleaning system), the station keeps London time (GMT), so its midnight is 5:30 AM in India: you sleep, they party. Twist: about 16 laps of Earth a day, so 16 sunrises and NASA's '16 Happy New Years', and instead of a hangover, about two hours of gym daily. Sting: your gym resolution dies by 3 January.",
+      "format": "what_if",
+      "angle": "evergreen",
+      "script_file": "scripts/episode_65.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-20T22:40:11+00:00"
+    },
+    {
+      "episode_number": 66,
+      "title": "2027 Ka Pehla Free Fireworks Show Kab Hai?",
+      "topic": "Event: the Quadrantid meteor shower, the first major shower of 2027, peaks on the night of 3-4 January 2027. Meteors are debris from asteroid 2003 EH1 (proposed by Peter Jenniskens in 2003, possibly an extinct comet; comet 96P/Machholz also contributes) burning up in the air. Peak is narrow, about six hours, predicted at 05:47 UTC (EarthSky/AMS) or ~03:30 UTC (Star Walk) on 4 January, i.e. about 9:00-11:15 AM IST, in daylight for India, so Indians should watch in the pre-dawn hours of 4 January away from city lights; rates will be lower than the peak. A waning crescent Moon (new moon 7 Jan) will not interfere. The shower is named after Quadrans Muralis, a constellation left out of the IAU's 1922 list of 88 modern constellations.",
+      "hook": "Naye saal ka pehla free fireworks show kab hai?",
+      "cliffhanger_question": "4 January subah 4 baje uthoge ya alarm snooze karoge?",
+      "summary": "News-personal: 2027's first free sky show with no tickets or pollution. Earth passes through an old rock's debris every January and it burns up as shooting stars. Answer mid-reel: the Quadrantids, best from India before dawn on 4 January. Catch: the peak lasts only about six hours and falls in daytime for India, so go out at 4 AM away from city lights. Bonus: its constellation was deleted from the list in 1922. Sting: deleted, but back every year, like an ex.",
+      "format": "news_personal",
+      "angle": "event",
+      "script_file": "scripts/episode_66.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-20T22:40:11+00:00"
     }
   ]
 }

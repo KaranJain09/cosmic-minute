@@ -1,0 +1,304 @@
+{
+  "episode_number": 65,
+  "series_title": "cosmic_lifeee",
+  "format": "what_if",
+  "title": "Space Station Pe 31st Manao, Toh New Year Kab Aayega?",
+  "slug": "space-station-new-year-kab",
+  "topic": "What if you spent 31st night on the International Space Station? The ISS keeps GMT/UTC, so its New Year midnight is 5:30 AM IST on 1 January in India. Alcohol is not permitted on board for consumption (NASA JSC to BBC), partly because it can affect the life-support / air-cleaning system (ECLSS). Open flames and fire are among the biggest hazards in a sealed station, so no fireworks. The station circles Earth about 16 times a day (one lap ~90 min), so the crew sees about 16 sunrises a day; NASA's station blog called it 'Happy New Year 16 times'. Crews average about two hours of exercise a day to fight bone and muscle loss (NASA).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.nasa.gov/blogs/spacestation/2014/12/31/happy-new-year-16-times-on-space-station",
+    "https://www.space.com/astronauts-celebrate-2020-new-year-space-station.html",
+    "https://www.digitaltrends.com/space/when-is-it-2025-on-iss/",
+    "https://en.wikipedia.org/wiki/Alcohol_and_spaceflight",
+    "https://www.slashgear.com/934711/the-reason-why-astronauts-cant-have-alcohol-in-space",
+    "https://www.nasa.gov/missions/station/iss-research/astronaut-exercise",
+    "https://www.esa.int/Our_Activities/Preparing_for_the_Future/Space_for_Earth/Space_for_health/Musculo-skeletal_system_Bone_and_Muscle_loss"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Space station pe 31st manao, toh New Year kab aayega?",
+      "score": 22,
+      "note": "timely (11 days to 31st), guessable, everyone assumes 12 baje"
+    },
+    {
+      "line": "Space mein New Year party mein kya-kya ban hai?",
+      "score": 18,
+      "note": "fun but no single answer to wait for"
+    },
+    {
+      "line": "Astronauts saal mein kitni baar New Year manate hain?",
+      "score": 19,
+      "note": "gives away the 16x twist too early"
+    },
+    {
+      "line": "31st night space mein daaru milegi ya nahi?",
+      "score": 17,
+      "note": "cheeky but answer is a flat 'no'"
+    },
+    {
+      "line": "Space station pe baarah kab bajte hain?",
+      "score": 18,
+      "note": "less festive, weaker stakes"
+    }
+  ],
+  "hook": "Space station pe 31st manao, toh New Year kab aayega?",
+  "title_card": "KITNE BAJE?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 5,
+  "cliffhanger_question": "Tumhara 2027 ka resolution kitne din chalega? Sach bolna.",
+  "summary": "What if: 31st night on the ISS. Wrong guess (12 baje), no alcohol (it can upset the air-cleaning system), the station keeps London time (GMT), so its midnight is 5:30 AM in India: you sleep, they party. Twist: about 16 laps of Earth a day, so 16 sunrises and NASA's '16 Happy New Years', and instead of a hangover, about two hours of gym daily. Sting: your gym resolution dies by 3 January.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Space station pe 31st manao, toh New Year kab aayega?",
+      "speech": "[curious] Space station पे इकत्तीस मनाओ, तो New Year कब आएगा?",
+      "on_screen_text": "*31ST NIGHT* SPACE MEIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "International Space Station over Earth",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "iss037e017170"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Raat baarah baje? Galat. Upar se daaru ban.",
+      "speech": "[playful] रात बारह बजे? गलत. ऊपर से दारू बैन.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "space station pe daaru",
+          "suggest": [
+            "space station pe daaru allowed hai?",
+            "space station pe daaru kyun ban hai",
+            "space station pe daaru smuggle kaise kare"
+          ]
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Alcohol hawa saaf karne wali machine bigaad sakta hai.",
+      "speech": "Alcohol हवा साफ़ करने वाली machine बिगाड़ सकता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "shock",
+          "then": "sad",
+          "text": "PARTY CANCEL",
+          "say": "Chakna bhi nahi?",
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Aur station London ka time chalata hai.",
+      "speech": "और station London का time चलाता है.",
+      "on_screen_text": "ISS KI GHADI: *GMT*",
+      "visual": {
+        "backend": "nasa",
+        "query": "London at night from the International Space Station",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "tv",
+        "nasa_id": "iss028e024360"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Toh unke baarah baje, India mein subah saade paanch!",
+      "speech": "[excited] तो उनके बारह बजे, India में सुबह साढ़े पाँच!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "ISS: 12:00 AM",
+            "query": "International Space Station cupola Earth view",
+            "nasa_id": "iss038e013587"
+          },
+          "b": {
+            "label": "INDIA: 5:30 AM",
+            "query": "orbital sunrise sunburst",
+            "nasa_id": "iss074e0779393"
+          }
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Tum so rahe hoge, aur unki party shuru.",
+      "speech": "तुम सो रहे होगे, और उनकी party शुरू.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "sad",
+              "say": "Main so raha hoon"
+            },
+            {
+              "who": "astronaut",
+              "mood": "laugh",
+              "say": "Happy New Year!"
+            }
+          ],
+          "bg": "stars"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par woh roz Earth ke solah chakkar lagate hain.",
+      "speech": "पर वो रोज़ Earth के सोलह चक्कर लगाते हैं.",
+      "on_screen_text": "ROZ *16* CHAKKAR",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earth from space station time lapse",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "cam",
+        "nasa_id": "iss043e072717"
+      },
+      "transition": "glitch",
+      "sfx": "whoosh"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Yaani solah sunrise, solah baar Happy New Year!",
+      "speech": "[excited] यानी सोलह sunrise, सोलह बार Happy New Year!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "query": "orbital sunrise from International Space Station",
+              "label": "SUNRISE 1",
+              "nasa_id": "iss072e487315"
+            },
+            {
+              "query": "sunrise over Earth horizon space station",
+              "label": "SUNRISE 7",
+              "nasa_id": "iss071e439624"
+            },
+            {
+              "query": "sun on Earth limb from ISS",
+              "label": "SUNRISE 16",
+              "nasa_id": "iss074e0784492"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur hangover ki jagah, roz lagbhag do ghante gym.",
+      "speech": "[sarcastic] और hangover की जगह, रोज़ लगभग दो घंटे gym.",
+      "on_screen_text": "*2 GHANTE* DAILY",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut exercise treadmill space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "comic",
+        "nasa_id": "iss032e011693"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "NO SKIP",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Tumhara gym resolution teen January tak hi chalta hai.",
+      "speech": "[playful] तुम्हारा gym resolution तीन January तक ही चलता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "smug",
+          "then": "laugh",
+          "text": "RIP RESOLUTION",
+          "say": "3 Jan tak",
+          "bg": "comic"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Station Pe 31st Manao, Toh New Year Kab Aayega? 🚀",
+    "instagram_caption": "Space station pe 31st manao, toh New Year kab aayega? 🚀\n\nHint: jab tum raat 12 baje 'Happy New Year' chilla rahe hoge, unki ghadi kuch aur bol rahi hogi. Aur daaru? Bhool jao 😂\n\nUs dost ko bhejo jiska har saal ka resolution 'is baar gym pakka' hota hai 💪",
+    "description": "Space station (ISS) pe New Year kab aata hai? ISS GMT/UTC time follow karta hai, isliye wahan ki midnight India mein 1 January subah 5:30 baje hoti hai.\nISS pe alcohol allowed nahi hai (NASA), ek wajah: yeh life-support / hawa saaf karne wale system ko affect kar sakta hai. Station roz lagbhag 16 baar Earth ka chakkar lagata hai (ek chakkar ~90 minute), isliye crew ko roz ~16 sunrise dikhte hain; NASA ne likha tha 'Happy New Year 16 times'. Haddi aur muscle loss se bachne ke liye astronauts roz average ~2 ghante exercise karte hain.\nSources: NASA Space Station blog, NASA ISS research (astronaut exercise), Space.com, Digital Trends, ESA.",
+    "pinned_comment": "Mera 2026 ka gym resolution 9 January ko mar gaya tha, RIP 😭 Tumhara record kitne din ka hai? Jhooth mat bolna",
+    "hashtags": [
+      "#newyear2027",
+      "#iss",
+      "#spacestation",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found (SocialPilot's December 2026 list is global: 'December Magic' / 'Hot Cocoa Swing' cozy holiday sounds). Option 1: an upbeat New Year countdown / party instrumental with the drop on 'subah saade paanch' (scene 5). Option 2: a cozy holiday sound like 'December Magic' at ~30% volume. Pick one with the trending arrow in the app."
+  }
+}

@@ -975,9 +975,11 @@
       "format": "what_if",
       "angle": "evergreen",
       "script_file": "scripts/episode_65.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-20T22:40:11+00:00"
+      "output_file": "upload videos/ep_065_space-station-new-year-kab.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-20T22:40:11+00:00",
+      "duration_sec": 30.63,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 66,
@@ -989,9 +991,11 @@
       "format": "news_personal",
       "angle": "event",
       "script_file": "scripts/episode_66.json",
-      "output_file": null,
-      "status": "scripted",
-      "created_at": "2026-12-20T22:40:11+00:00"
+      "output_file": "upload videos/ep_066_quadrantids-2027-free-fireworks.mp4",
+      "status": "rendered",
+      "created_at": "2026-12-20T22:40:11+00:00",
+      "duration_sec": 30.5,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

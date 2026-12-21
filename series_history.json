@@ -1005,11 +1005,13 @@
       "cliffhanger_question": "25 hazaar ka ek samosa: space mein bhejoge ya 1,250 yahin kha loge?",
       "summary": "Price tag: sending one 100 g samosa to orbit. Guess starts at canteen Rs 20; rockets charge by weight, Falcon 9 about Rs 2.5 lakh per kg. Answer mid-reel: one samosa ~Rs 25,000, enough for 1,250 samosas for a whole baraat. Twist: in the Shuttle era it would be ~Rs 5 lakh, and an astronaut's ~1.7 kg daily food costs ~Rs 4 lakh just to ship. Sting: and you cry over a Rs 50 delivery fee.",
       "script_file": "scripts/episode_67.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_067_samosa-space-bhejne-ka-kharcha.mp4",
+      "status": "rendered",
       "created_at": "2026-12-21T22:40:20+00:00",
       "angle": "evergreen",
-      "format": "price_tag"
+      "format": "price_tag",
+      "duration_sec": 30.2,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 68,
@@ -1019,11 +1021,13 @@
       "cliffhanger_question": "Tumhare ghar mein 'Chanda Mama door ke' kaun gaata tha, aur kya ab bhi gaata hai?",
       "summary": "Sitcom: Earth thinks her bond with the Moon is forever. Apollo crews left mirrors on the Moon and scientists still fire lasers at them. Answer mid-reel: the Moon moves about 3.8 cm farther every year, about as fast as your nails grow, pushed by Earth's tides. Twist (scientists' estimate): in roughly 60 crore years it will look too small to cover the Sun, so total solar eclipses end. Sting: we sang 'Chanda Mama door ke' and he took it seriously.",
       "script_file": "scripts/episode_68.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_068_chanda-mama-door-ja-rahe.mp4",
+      "status": "rendered",
       "created_at": "2026-12-21T22:40:20+00:00",
       "angle": "evergreen",
-      "format": "sitcom"
+      "format": "sitcom",
+      "duration_sec": 31.6,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

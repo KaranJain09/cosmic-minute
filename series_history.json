@@ -996,6 +996,34 @@
       "created_at": "2026-12-20T22:40:11+00:00",
       "duration_sec": 30.5,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 67,
+      "title": "Ek Samosa Space Bhejne Ka Kharcha Kitna Hai?",
+      "topic": "Price tag: what it costs to launch one samosa (about 100 g) to low Earth orbit. SpaceX's advertised Falcon 9 price works out to about $2,720 per kg to LEO (list price over max payload, cited in a NASA NTRS cost paper and by AIAA), about Rs 2.5 lakh per kg at ~Rs 92 per dollar (December 2026), so one samosa is about Rs 25,000, enough for ~1,250 canteen samosas at Rs 20. The Space Shuttle cost about $54,500 per kg (NASA estimate: ~$1.5B per launch for 27,500 kg), about Rs 50 lakh per kg, so the same samosa would be about Rs 5 lakh. NASA's Shuttle-era food allowance was 3.8 lb (~1.7 kg) per astronaut per day including packaging, so shipping one day's food at Falcon 9 rates is about Rs 4.25 lakh. All figures are launch-price estimates, not exact cargo bills.",
+      "hook": "Ek samosa space bhejne ka kharcha kitna hai?",
+      "cliffhanger_question": "25 hazaar ka ek samosa: space mein bhejoge ya 1,250 yahin kha loge?",
+      "summary": "Price tag: sending one 100 g samosa to orbit. Guess starts at canteen Rs 20; rockets charge by weight, Falcon 9 about Rs 2.5 lakh per kg. Answer mid-reel: one samosa ~Rs 25,000, enough for 1,250 samosas for a whole baraat. Twist: in the Shuttle era it would be ~Rs 5 lakh, and an astronaut's ~1.7 kg daily food costs ~Rs 4 lakh just to ship. Sting: and you cry over a Rs 50 delivery fee.",
+      "script_file": "scripts/episode_67.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-21T22:40:20+00:00",
+      "angle": "evergreen",
+      "format": "price_tag"
+    },
+    {
+      "episode_number": 68,
+      "title": "Chanda Mama Har Saal Kitna Door Ja Rahe Hain?",
+      "topic": "Sitcom: the Earth-Moon 'relationship'. Apollo 11, 14 and 15 astronauts left laser retroreflectors on the Moon (1969-1971); observatories still bounce lasers off them and time the echo to measure the distance to millimetre-level precision. Result: the Moon is receding about 3.8 cm per year (NASA; JPL older figure 3.7 cm), about as fast as fingernails grow. Cause: tides; Earth's tidal bulge tugs the Moon forward, moving energy from Earth's spin into the Moon's orbit. Because of this, scientists estimate (NASA Goddard's Richard Vondrak, ~600 million years; other estimates 563-700 million) the Moon will look too small to fully cover the Sun, ending total solar eclipses; only annular (ring) eclipses will remain. Speculative timing flagged as an estimate in narration.",
+      "hook": "Chanda Mama har saal kitna door ja rahe?",
+      "cliffhanger_question": "Tumhare ghar mein 'Chanda Mama door ke' kaun gaata tha, aur kya ab bhi gaata hai?",
+      "summary": "Sitcom: Earth thinks her bond with the Moon is forever. Apollo crews left mirrors on the Moon and scientists still fire lasers at them. Answer mid-reel: the Moon moves about 3.8 cm farther every year, about as fast as your nails grow, pushed by Earth's tides. Twist (scientists' estimate): in roughly 60 crore years it will look too small to cover the Sun, so total solar eclipses end. Sting: we sang 'Chanda Mama door ke' and he took it seriously.",
+      "script_file": "scripts/episode_68.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-21T22:40:20+00:00",
+      "angle": "evergreen",
+      "format": "sitcom"
     }
   ]
 }

@@ -1,0 +1,331 @@
+{
+  "episode_number": 67,
+  "series_title": "cosmic_lifeee",
+  "format": "price_tag",
+  "title": "Ek Samosa Space Bhejne Ka Kharcha Kitna Hai?",
+  "slug": "samosa-space-bhejne-ka-kharcha",
+  "topic": "Price tag: what it costs to launch one samosa (about 100 g) to low Earth orbit. SpaceX's advertised Falcon 9 price works out to about $2,720 per kg to LEO (list price over max payload, cited in a NASA NTRS cost paper and by AIAA), about Rs 2.5 lakh per kg at ~Rs 92 per dollar (December 2026), so one samosa is about Rs 25,000, enough for ~1,250 canteen samosas at Rs 20. The Space Shuttle cost about $54,500 per kg (NASA estimate: ~$1.5B per launch for 27,500 kg), about Rs 50 lakh per kg, so the same samosa would be about Rs 5 lakh. NASA's Shuttle-era food allowance was 3.8 lb (~1.7 kg) per astronaut per day including packaging, so shipping one day's food at Falcon 9 rates is about Rs 4.25 lakh. All figures are launch-price estimates, not exact cargo bills.",
+  "angle": "evergreen",
+  "sources": [
+    "https://ntrs.nasa.gov/citations/20200001093",
+    "https://aiaa.org/2024/12/03/flight-rate-of-falcon-9-is-30-times-higher-than-shuttle-at-1-100th-the-cost/",
+    "https://en.wikipedia.org/wiki/Launch_cost",
+    "https://webarchive.library.unt.edu/eot2008/20080924100422/http://www.nasa.gov/pdf/190546main_SFN_Introduction.pdf",
+    "https://www.rmg.co.uk/stories/space-astronomy/what-do-astronauts-eat-space",
+    "https://www.businesstoday.in/latest/trends/photo/the-rupee-is-back-near-92-after-hitting-96-9-in-may-570796-2026-12-02"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Ek samosa space bhejne ka kharcha kitna hai?",
+      "score": 22,
+      "note": "everyone knows a samosa's price, instant guess, money + desi"
+    },
+    {
+      "line": "Space mein chai bhejne ka bill kitna aayega?",
+      "score": 19,
+      "note": "good but chai weight is vague (cup? liquid?)"
+    },
+    {
+      "line": "Astronaut ke ek din ke tiffin ka bhada kitna?",
+      "score": 18,
+      "note": "strong twist, weaker as an opener; kept as the twist"
+    },
+    {
+      "line": "Rocket pe 100 gram bhejne ke kitne paise lagte hain?",
+      "score": 15,
+      "note": "accurate but abstract, no picture in the head"
+    },
+    {
+      "line": "Space ka courier sabse mehenga kyun hai?",
+      "score": 14,
+      "note": "gives no number to guess"
+    }
+  ],
+  "hook": "Ek samosa space bhejne ka kharcha kitna hai?",
+  "title_card": "SAMOSA KITNE KA?",
+  "hook_tag": "BILL DEKH KE ROOGE",
+  "answer_scene": 5,
+  "cliffhanger_question": "25 hazaar ka ek samosa: space mein bhejoge ya 1,250 yahin kha loge?",
+  "summary": "Price tag: sending one 100 g samosa to orbit. Guess starts at canteen Rs 20; rockets charge by weight, Falcon 9 about Rs 2.5 lakh per kg. Answer mid-reel: one samosa ~Rs 25,000, enough for 1,250 samosas for a whole baraat. Twist: in the Shuttle era it would be ~Rs 5 lakh, and an astronaut's ~1.7 kg daily food costs ~Rs 4 lakh just to ship. Sting: and you cry over a Rs 50 delivery fee.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Ek samosa space bhejne ka kharcha kitna hai?",
+      "speech": "[curious] एक समोसा space भेजने का खर्चा कितना है?",
+      "on_screen_text": "SPACE WALA *SAMOSA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Falcon 9 launch Dragon CRS",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "KSC-20190504-PH_AWG01_0008"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Canteen mein bees ka, toh space mein sau?",
+      "speech": "Canteen में बीस का, तो space में सौ?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "happy",
+              "say": "Ek samosa bhejo"
+            },
+            {
+              "who": "alien",
+              "mood": "smug",
+              "say": "Chutney alag se?"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Par rocket wazan ka paisa leta hai.",
+      "speech": "पर rocket वज़न का पैसा लेता है.",
+      "on_screen_text": "BILL *PER GRAM*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Falcon 9 liftoff",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "comic",
+        "nasa_id": "KSC-20190302-PH_KLS01_0028"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Samosa sau gram, aur Falcon 9 ka rate dhai lakh kilo.",
+      "speech": "समोसा सौ gram, और Falcon nine का rate ढाई लाख किलो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 250000,
+          "label": "RUPAYE PER KILO"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Yaani ek samosa, pachchees hazaar rupaye ka!",
+      "speech": "[excited] यानी एक समोसा, पच्चीस हज़ार रुपये का!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "1 SAMOSA = RS 25,000",
+          "ticker": "Falcon 9 ka rate lagbhag 2,720 dollar per kilo. 100 gram ka samosa = lagbhag 25 hazaar rupaye. Chutney ka alag charge.",
+          "query": "Falcon 9 launch Dragon CRS",
+          "nasa_id": "KSC-20190504-PH_AWG04_0012"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Itne mein poori baraat ke samose aa jaate.",
+      "speech": "इतने में पूरी बारात के समोसे आ जाते.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Mummy",
+          "who": "emoji",
+          "status": "online",
+          "messages": [
+            {
+              "from": "me",
+              "text": "Mummy, ek samosa space bhej du?"
+            },
+            {
+              "from": "them",
+              "text": "25 hazaar?? Itne mein 1250 samose"
+            },
+            {
+              "from": "them",
+              "text": "Poori baraat kha leti"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur yeh sasta rate hai, Shuttle ke zamane mein...",
+      "speech": "और यह सस्ता rate है, Shuttle के ज़माने में...",
+      "on_screen_text": "*1981-2011* WALA RATE",
+      "visual": {
+        "backend": "nasa",
+        "query": "space shuttle launch",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "tv",
+        "nasa_id": "sts070-s-003"
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "yahi samosa paanch lakh ka padta!",
+      "speech": "यही समोसा पांच लाख का पड़ता!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "1 SAMOSA KA BHADA",
+          "unit": "Rs",
+          "items": [
+            {
+              "label": "CANTEEN",
+              "value": 20
+            },
+            {
+              "label": "FALCON 9",
+              "value": 25000
+            },
+            {
+              "label": "SHUTTLE",
+              "value": 500000
+            }
+          ]
+        }
+      },
+      "sfx": "boom"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Astronaut roz packing milake dedh kilo se zyada khaata hai.",
+      "speech": "Astronaut रोज़ packing मिलाके डेढ़ किलो से ज़्यादा खाता है.",
+      "on_screen_text": "ROZ *1.7 KG*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut eating space station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "film",
+        "nasa_id": "iss007e14285"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "BHOOKHA",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Toh roz ka tiffin bhejna, chaar lakh ka!",
+      "speech": "[playful] तो रोज़ का tiffin भेजना, चार लाख का!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "1:30",
+          "query": "SpaceX Dragon cargo spacecraft approaches the International Space Station",
+          "notes": [
+            {
+              "app": "SPACE TIFFIN",
+              "title": "Aaj ka bill: Rs 4,25,000",
+              "body": "Dal-chawal, 1.7 kg, packing samet"
+            },
+            {
+              "app": "ACCOUNTS",
+              "title": "Ek roti extra: Rs 7,500",
+              "body": "Dieting shuru karo please"
+            }
+          ],
+          "nasa_id": "iss073e0734903"
+        }
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur tum pachaas rupaye delivery fee pe ro rahe the.",
+      "speech": "[sarcastic] और तुम पचास रुपये delivery fee पे रो रहे थे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "laugh",
+          "then": "smug",
+          "text": "50 RS PE DRAMA?",
+          "say": "Mera bill dekh",
+          "bg": "rays"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Ek Samosa Space Bhejne Ka Kharcha Kitna Hai? 😳",
+    "instagram_caption": "Ek samosa space bhejne ka kharcha kitna hai? 🚀\n\nCanteen mein 20 ka hai. Space mein itna ki mummy poori baraat khila de 😭 Aur astronaut ke tiffin ka bill toh alag hi level hai.\n\nUs dost ko bhejo jo 50 rupaye delivery fee dekh ke order cancel kar deta hai 😂",
+    "description": "Samosa ko space bhejne ka kharcha: rocket wazan ke hisaab se paisa leta hai.\nSpaceX Falcon 9 ka advertised rate lagbhag $2,720 per kg (low Earth orbit), yaani ~Rs 2.5 lakh per kg (Rs 92/$). 100 gram ka samosa = ~Rs 25,000. Space Shuttle ka rate ~$54,500 per kg tha, yaani wahi samosa ~Rs 5 lakh. NASA ke Shuttle-era rule mein ek astronaut ka khana packing samet ~1.7 kg roz tha, jise bhejne ka bhada ~Rs 4 lakh banta hai. (Ye launch price ke andaaze hain, asli cargo bill alag ho sakta hai.)\nSources: NASA NTRS cost paper, AIAA, NASA Food for Space Flight, Royal Museums Greenwich, Business Today (rupee rate).",
+    "pinned_comment": "Main ek baar 30 rupaye delivery fee dekh ke 2 km paidal gaya tha samosa lene 💀 Ab pata chala astronaut 25 hazaar de rahe hain. Tumhara sabse kanjoos moment kya tha?",
+    "hashtags": [
+      "#samosa",
+      "#spacex",
+      "#rocketlaunch",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-only Reels audio chart for this week was found. Option 1: 'December Magic' - Peaceful Reveries (rising in SocialPilot's December 2026 Reels list) at ~30%, a light bounce that drops on 'pachchees hazaar' (scene 5). Option 2: any trending comedic suspense/ka-ching sound in the app's Reels audio tab."
+  }
+}

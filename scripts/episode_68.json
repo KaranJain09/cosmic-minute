@@ -1,0 +1,322 @@
+{
+  "episode_number": 68,
+  "series_title": "cosmic_lifeee",
+  "format": "sitcom",
+  "title": "Chanda Mama Har Saal Kitna Door Ja Rahe Hain?",
+  "slug": "chanda-mama-door-ja-rahe",
+  "topic": "Sitcom: the Earth-Moon 'relationship'. Apollo 11, 14 and 15 astronauts left laser retroreflectors on the Moon (1969-1971); observatories still bounce lasers off them and time the echo to measure the distance to millimetre-level precision. Result: the Moon is receding about 3.8 cm per year (NASA; JPL older figure 3.7 cm), about as fast as fingernails grow. Cause: tides; Earth's tidal bulge tugs the Moon forward, moving energy from Earth's spin into the Moon's orbit. Because of this, scientists estimate (NASA Goddard's Richard Vondrak, ~600 million years; other estimates 563-700 million) the Moon will look too small to fully cover the Sun, ending total solar eclipses; only annular (ring) eclipses will remain. Speculative timing flagged as an estimate in narration.",
+  "angle": "evergreen",
+  "sources": [
+    "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html",
+    "https://www.jpl.nasa.gov/news/earth-moon-system/",
+    "https://earthsky.org/tonight/wayward-moon-receding-from-earth/",
+    "https://www.space.com/37627-total-solar-eclipse-earth-moon-alignment-future.html",
+    "https://eclipse2017.nasa.gov/what's-very-last-solar-eclipse",
+    "https://www.npr.org/sections/thetwo-way/2017/08/14/542700588/why-future-earthlings-wont-see-total-solar-eclipses"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Chanda Mama har saal kitna door ja rahe?",
+      "score": 22,
+      "note": "every Indian knows the lori, the pun makes it literal, easy number to guess"
+    },
+    {
+      "line": "Chaand Earth ko chhod ke ja raha hai. Kitni speed se?",
+      "score": 19,
+      "note": "clear, less desi, 10 words"
+    },
+    {
+      "line": "Earth aur Chaand ka breakup kab hoga?",
+      "score": 18,
+      "note": "funny but the real answer is 'never fully', misleading"
+    },
+    {
+      "line": "Poora suraj grahan kab hamesha ke liye band hoga?",
+      "score": 17,
+      "note": "great twist, weaker opener; kept as the twist"
+    },
+    {
+      "line": "Chaand pe rakhe sheeshe aaj bhi kya bata rahe hain?",
+      "score": 15,
+      "note": "mysterious but no personal stakes"
+    }
+  ],
+  "hook": "Chanda Mama har saal kitna door ja rahe?",
+  "title_card": "KITNA DOOR?",
+  "hook_tag": "LORI SACH NIKLI",
+  "answer_scene": 5,
+  "cliffhanger_question": "Tumhare ghar mein 'Chanda Mama door ke' kaun gaata tha, aur kya ab bhi gaata hai?",
+  "summary": "Sitcom: Earth thinks her bond with the Moon is forever. Apollo crews left mirrors on the Moon and scientists still fire lasers at them. Answer mid-reel: the Moon moves about 3.8 cm farther every year, about as fast as your nails grow, pushed by Earth's tides. Twist (scientists' estimate): in roughly 60 crore years it will look too small to cover the Sun, so total solar eclipses end. Sting: we sang 'Chanda Mama door ke' and he took it seriously.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Chanda Mama har saal kitna door ja rahe?",
+      "speech": "[curious] चंदा मामा हर साल कितना दूर जा रहे?",
+      "on_screen_text": "*CHANDA MAMA* DOOR KE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Full Moon LRO",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "nasa_id": "GSFC_20171208_Archive_e001861"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Earth ko laga, rishta forever wala hai.",
+      "speech": "[playful] Earth को लगा, रिश्ता forever वाला है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "love",
+              "say": "Forever, na?"
+            },
+            {
+              "who": "moon",
+              "mood": "smug",
+              "say": "Haan haan..."
+            }
+          ],
+          "bg": "stars"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Par Apollo wale Chaand pe sheeshe chhod aaye.",
+      "speech": "पर Apollo वाले चाँद पे शीशे छोड़ आए.",
+      "on_screen_text": "APOLLO KA *SHEESHA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Laser Ranging Retro Reflector Apollo 14",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "tv",
+        "nasa_id": "as14-67-09386"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Scientists aaj bhi un pe laser maarke naapte hain.",
+      "speech": "Scientists आज भी उन पे laser मारके नापते हैं.",
+      "on_screen_text": "LASER JAASOOSI",
+      "visual": {
+        "backend": "nasa",
+        "query": "Goddard laser moon",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "cam",
+        "nasa_id": "GSFC_20171208_Archive_e001973"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "PAKDA GAYA",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Result? Chaand har saal teen point aath centimetre door!",
+      "speech": "[excited] Result? चाँद हर साल तीन point आठ centimetre दूर!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "CHAAND: 3.8 CM/SAAL DOOR",
+          "ticker": "Apollo ke laser sheeshon se naapa gaya. Chaand har saal lagbhag 3.8 cm door khisak raha hai. Earth ne abhi tak block nahi kiya.",
+          "query": "Full Wolf Moon Rise",
+          "nasa_id": "NHQ202501130002"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Utna, jitna saal bhar mein tumhare naakhun badhte hain.",
+      "speech": "उतना, जितना साल भर में तुम्हारे नाख़ून बढ़ते हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "CHAAND: 3.8 CM",
+            "who": "moon",
+            "mood": "cool"
+          },
+          "b": {
+            "label": "TUMHARE NAAKHUN",
+            "who": "emoji",
+            "mood": "shock"
+          }
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Wajah? Earth ke tide Chaand ko dhakka dete hain.",
+      "speech": "वजह? Earth के tide चाँद को धक्का देते हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "earth",
+            "mood": "angry",
+            "say": "Thoda side ho!"
+          },
+          "b": {
+            "who": "moon",
+            "mood": "dizzy",
+            "say": "Dhakka mat do"
+          },
+          "bg": "grid"
+        }
+      },
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Par asli breakup ka dard yeh hai.",
+      "speech": "[serious] पर असली breakup का दर्द यह है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Chaand",
+          "who": "moon",
+          "status": "typing...",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Mujhe thoda space chahiye"
+            },
+            {
+              "from": "me",
+              "text": "Kitna??"
+            },
+            {
+              "from": "them",
+              "text": "Har saal 3.8 cm"
+            }
+          ]
+        }
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Scientists ke hisaab se, saath crore saal mein poora grahan khatam.",
+      "speech": "Scientists के हिसाब से, साठ करोड़ साल में पूरा ग्रहण ख़त्म.",
+      "on_screen_text": "TOTAL ECLIPSE: *THE END*",
+      "visual": {
+        "backend": "nasa",
+        "query": "2017 Total Solar Eclipse",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "film",
+        "nasa_id": "NHQ201708210104"
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Chaand Sooraj ko poora dhak hi nahi payega.",
+      "speech": "चाँद सूरज को पूरा ढक ही नहीं पाएगा.",
+      "on_screen_text": "SIRF *RING* BACHEGI",
+      "visual": {
+        "backend": "nasa",
+        "query": "Partial Solar Eclipse 2021",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "duotone",
+        "nasa_id": "NHQ202106100012"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Chanda Mama door ke gaaya tha, unhone serious le liya.",
+      "speech": "[sarcastic] चंदा मामा दूर के गाया था, उन्होंने serious ले लिया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "moon",
+          "mood": "cool",
+          "then": "laugh",
+          "text": "BYE BHANJE!",
+          "say": "Gaana tumne gaaya",
+          "bg": "comic"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Chanda Mama Har Saal Kitna Door Ja Rahe Hain? 🌕",
+    "instagram_caption": "Chanda Mama har saal kitna door ja rahe hain? 🌕\n\nNASA ne naapa hai, aur jawab tumhare haath mein hi hai, literally 👀 Aur iska ek side effect hai jo bahut sad hai.\n\nUs dost ko bhejo jo bachpan mein 'Chanda Mama door ke' sunke hi soata tha 😂",
+    "description": "Chaand har saal Earth se lagbhag 3.8 cm door ja raha hai.\nApollo 11, 14 aur 15 ke astronauts ne Chaand pe laser retroreflectors (sheeshe) chhode the; scientists aaj bhi un pe laser maarke doori millimetre tak naapte hain. Chaand lagbhag utni speed se door ja raha hai jitni speed se naakhun badhte hain. Wajah: Earth ke tides, jo Earth ke ghoomne ki energy Chaand ki orbit mein daal dete hain.\nScientists ka andaaza hai ki lagbhag 60 crore saal (60 karod) mein Chaand itna chhota dikhega ki poora suraj grahan (total solar eclipse) hona band ho jayega; sirf ring wale (annular) grahan bachenge.\nSources: NASA Goddard eclipse site, NASA JPL, EarthSky, Space.com, NPR.",
+    "pinned_comment": "Meri nani roz 'Chanda Mama door ke' gaati thi aur main 2 line mein so jaata tha 😭 Ab pata chala Mama sach mein nikal liye. Tumhe kaunsi lori pe neend aati thi?",
+    "hashtags": [
+      "#moon",
+      "#chandamama",
+      "#solareclipse",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-only Reels audio chart for this week was found. Option 1: a soft lullaby-style or music-box instrumental (fits the 'Chanda Mama' lori joke), with a sad drop on the breakup chat (scene 8). Option 2: 'December Magic' - Peaceful Reveries (rising in SocialPilot's December 2026 Reels list) at ~30%."
+  }
+}

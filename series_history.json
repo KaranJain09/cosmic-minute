@@ -1028,6 +1028,34 @@
       "format": "sitcom",
       "duration_sec": 31.6,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 69,
+      "title": "Qutub Minar Jitna Rocket Wapas Aaya, Kahan Land Hua?",
+      "topic": "News + guess: SpaceX Starship Flight 16. The Super Heavy V3 booster (Booster 23, about 72 m tall, roughly the height of Qutub Minar at 72.5 m, 33 Raptor engines) returned about 6.5 minutes after liftoff on Dec 21, 2026 and was caught in mid-air by the launch tower's 'chopstick' arms at Starbase, Texas. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and was caught by the tower on Dec 22, 2026 (~2:46 pm ET, 1:16 am IST Dec 23), about 22.5 hours after liftoff: the first time both stages of an orbital rocket were recovered on one mission. Most rockets are still thrown away after one flight; reuse is why launches can get cheaper.",
+      "hook": "Qutub Minar jitna rocket aasmaan se lauta. Kahan land hua?",
+      "cliffhanger_question": "Tumhare ghar mein ice cream ka dabba kisme reuse hota hai: dal, achaar ya sui-dhaaga?",
+      "summary": "Guess: a Qutub Minar-sized rocket came back, where did it land? Not the sea: SpaceX's launch tower caught the Super Heavy booster in mid-air with its arms (Flight 16, Dec 21, 2026), like mummy picking a roti with a chimta. Twist: next day the upper stage came back from orbit and was caught too, the first full recovery of an orbital rocket. Sting: SpaceX finally learned what mummy knew, never throw away the ice cream dabba.",
+      "script_file": "scripts/episode_69.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-22T23:30:00Z",
+      "angle": "news",
+      "format": "guess"
+    },
+    {
+      "episode_number": 70,
+      "title": "Chaand Pe Hawa Nahi, Toh Jhanda Kaise Lehraya?",
+      "topic": "Myth buster: the viral claim that the Apollo Moon landings were shot in a studio because the US flag 'waves'. Facts: NASA built the flag with a horizontal telescoping rod sewn along the top so it would stay spread out in the airless Moon; on Apollo 11 the rod was not fully extended, leaving ripples and wrinkles (it had also been folded for the trip). The flag only moved while astronauts twisted the pole into the ground; with no air to damp it, it swung longer and then hung motionless, which air in a studio would not do. NASA's Lunar Reconnaissance Orbiter later photographed the Apollo landing sites from orbit, showing the descent stages left behind (Apollo 11 'Second Look', 2009).",
+      "hook": "Chaand pe hawa nahi, toh jhanda lehra kaise raha tha?",
+      "cliffhanger_question": "Tumhare family group mein space ka sabse funny forward kaunsa aaya tha?",
+      "summary": "Myth buster: if the Moon has no air, how did the flag wave? WhatsApp uncles say it was a studio. Answer mid-reel: the flag had a rod along the top so it stayed open; the rod didn't fully extend, leaving ripples, and it only moved when astronauts twisted the pole. Twist: with no air it kept swinging longer, while studio air would have stopped it fast, and NASA's LRO later photographed the landers from orbit. Sting: the only thing made in a studio was uncle's forward.",
+      "script_file": "scripts/episode_70.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-22T23:30:00Z",
+      "angle": "evergreen",
+      "format": "myth_buster"
     }
   ]
 }

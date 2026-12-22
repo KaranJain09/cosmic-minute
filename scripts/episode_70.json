@@ -1,0 +1,301 @@
+{
+  "episode_number": 70,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "Chaand Pe Hawa Nahi, Toh Jhanda Kaise Lehraya?",
+  "slug": "chaand-pe-jhanda-kaise-lehraya",
+  "topic": "Myth buster: the viral claim that the Apollo Moon landings were shot in a studio because the US flag 'waves'. Facts: NASA built the flag with a horizontal telescoping rod sewn along the top so it would stay spread out in the airless Moon; on Apollo 11 the rod was not fully extended, leaving ripples and wrinkles (it had also been folded for the trip). The flag only moved while astronauts twisted the pole into the ground; with no air to damp it, it swung longer and then hung motionless, which air in a studio would not do. NASA's Lunar Reconnaissance Orbiter later photographed the Apollo landing sites from orbit, showing the descent stages left behind (Apollo 11 'Second Look', 2009).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.history.com/articles/moon-landing-fake-conspiracy-theories",
+    "https://www.nationalgeographic.com/science/article/apollo-11-hoax-photos--8-moon-landing-myths-busted",
+    "https://www.rmg.co.uk/stories/space-astronomy/moon-landing-conspiracy-theories-debunked",
+    "https://www.skyatnightmagazine.com/space-missions/how-we-know-apollo-moonlandings-werent-hoax",
+    "https://science.nasa.gov/resource/apollo-11-landing-site",
+    "https://indianapublicmedia.org/amomentofscience/waving-a-flag-on-the-moon/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Chaand pe hawa nahi, toh jhanda lehra kaise raha tha?",
+      "score": 23,
+      "note": "the exact doubt WhatsApp forwards push; viewer feels smart guessing, real answer surprises"
+    },
+    {
+      "line": "Moon landing fake thi? Jhanda kyun hil raha tha?",
+      "score": 20,
+      "note": "strong debate, but 'fake thi?' invites a yes/no instead of curiosity"
+    },
+    {
+      "line": "Kya NASA ne Chaand landing studio mein shoot ki?",
+      "score": 18,
+      "note": "clear, less specific picture"
+    },
+    {
+      "line": "WhatsApp uncle sahi hain? Chaand ka jhanda kyun lehraya?",
+      "score": 19,
+      "note": "funny, but uncle works better as scene 2"
+    },
+    {
+      "line": "Neil Armstrong sach mein Chaand pe gaye the?",
+      "score": 15,
+      "note": "too broad, no concrete puzzle"
+    }
+  ],
+  "hook": "Chaand pe hawa nahi, toh jhanda lehra kaise raha tha?",
+  "title_card": "SACH YA STUDIO?",
+  "hook_tag": "UNCLE VS SCIENCE",
+  "answer_scene": 5,
+  "cliffhanger_question": "Tumhare family group mein space ka sabse funny forward kaunsa aaya tha?",
+  "summary": "Myth buster: if the Moon has no air, how did the flag wave? WhatsApp uncles say it was a studio. Answer mid-reel: the flag had a rod along the top so it stayed open; the rod didn't fully extend, leaving ripples, and it only moved when astronauts twisted the pole. Twist: with no air it kept swinging longer, while studio air would have stopped it fast, and NASA's LRO later photographed the landers from orbit. Sting: the only thing made in a studio was uncle's forward.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 5,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Chaand pe hawa nahi, toh jhanda lehra kaise raha tha?",
+      "speech": "[curious] चाँद पे हवा नहीं, तो झंडा लहरा कैसे रहा था?",
+      "on_screen_text": "*HAWA* KAHAN SE?",
+      "visual": {
+        "backend": "nasa",
+        "query": "Aldrin flag Apollo 11",
+        "nasa_id": "as11-40-5874",
+        "fit": "cover",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "WhatsApp uncle kehte hain, sab studio ka kamaal tha.",
+      "speech": "[sarcastic] WhatsApp uncle कहते हैं, सब studio का कमाल था.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Family Group",
+          "who": "astronaut",
+          "status": "Uncle is typing...",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Moon landing FAKE thi!! Forward as received"
+            },
+            {
+              "from": "me",
+              "text": "Proof?"
+            },
+            {
+              "from": "them",
+              "text": "Jhanda hil raha hai beta. Hawa kahan se aayi??"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Chalo, unka hi proof test karte hain.",
+      "speech": "चलो, उनका ही proof test करते हैं.",
+      "on_screen_text": "UNCLE KA *PROOF*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Flag of the U.S. deployed on surface of the Moon",
+        "nasa_id": "as11-37-5545",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "tv"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "CHECK KARO",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Jhande ke upar ek rod lagi thi, taaki woh khula dikhe.",
+      "speech": "झंडे के ऊपर एक rod लगी थी, ताकि वो खुला दिखे.",
+      "on_screen_text": "UPAR *ROD* THI",
+      "visual": {
+        "backend": "nasa",
+        "query": "FLAG - APOLLO XI - ASTRONAUTS - MOON",
+        "nasa_id": "S69-39333",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "comic"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Rod poori khuli nahi, toh kapde mein lehrein reh gayin!",
+      "speech": "[excited] Rod पूरी खुली नहीं, तो कपड़े में लहरें रह गईं!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "as11-40-5875",
+          "focus": [
+            0.35,
+            0.33
+          ],
+          "label": "LEHREIN = SILWATEIN, HAWA NAHI"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Aur jhanda tabhi hila, jab astronaut ne danda ghumaaya.",
+      "speech": "और झंडा तभी हिला, जब astronaut ने डंडा घुमाया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "smug",
+          "then": "laugh",
+          "text": "DANDA GHUMAYA",
+          "say": "Hawa main thi",
+          "bg": "stars"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Asli twist: hawa nahi thi, isliye woh der tak hila.",
+      "speech": "[serious] असली twist: हवा नहीं थी, इसलिए वो देर तक हिला.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "expect",
+          "a": {
+            "label": "STUDIO: TURANT RUKTA",
+            "who": "earth",
+            "mood": "dizzy"
+          },
+          "b": {
+            "label": "CHAAND: DER TAK HILTA",
+            "nasa_id": "as15-88-11863"
+          }
+        }
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "question",
+      "narration": "Studio ki hawa mein toh woh turant ruk jaata.",
+      "speech": "Studio की हवा में तो वो तुरंत रुक जाता.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "angry",
+              "say": "Fan band karo!"
+            },
+            {
+              "who": "moon",
+              "mood": "laugh",
+              "say": "Kaunsa fan?"
+            }
+          ],
+          "bg": "grid"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur NASA ke satellite ne upar se lander ki photo li.",
+      "speech": "और NASA के satellite ने ऊपर से lander की photo ली.",
+      "on_screen_text": "LANDER *ABHI BHI* WAHAN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Apollo 11 Second Look LRO",
+        "nasa_id": "PIA12909",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "cam"
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Studio mein kuch bana tha, toh bas uncle ka forward.",
+      "speech": "[playful] Studio में कुछ बना था, तो बस uncle का forward.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "laugh",
+          "text": "FORWARDED MANY TIMES",
+          "say": "Uncle exposed",
+          "bg": "comic"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Chaand Pe Hawa Nahi, Toh Jhanda Kaise Lehraya? 🇺🇸🌕",
+    "instagram_caption": "Chaand pe hawa nahi, toh jhanda lehra kaise raha tha? 🌕\n\nWhatsApp uncle ka sabse bada proof humne test kiya. Twist yeh hai ki wahi proof ulta unke khilaaf jaata hai 💀\n\nIs reel ko family group mein daalo, uncle ka reply dekhna 😂",
+    "description": "Chaand pe jhanda kaise lehraya? Moon landing fake hone ka sabse famous 'proof' test kiya.\nNASA ne Apollo ke jhande ke upar ek horizontal rod lagayi thi taaki hawa na hone par bhi woh khula rahe. Apollo 11 mein rod poori nahi khuli, isliye kapde mein lehrein reh gayin. Jhanda sirf tab hila jab astronauts ne danda zameen mein ghumaya; hawa na hone se woh der tak hilta raha aur phir bilkul ruk gaya.\nNASA ke Lunar Reconnaissance Orbiter ne baad mein orbit se Apollo landing sites ki photo li, jisme lander ka neeche wala hissa dikhta hai.\nSources: History.com, National Geographic, Royal Museums Greenwich, BBC Sky at Night, NASA.",
+    "pinned_comment": "Mere family group mein ek uncle ne bola tha Chaand pe jhanda hai isliye wahan hawa hai 😭 Tumhare group ka sabse legendary space forward kaunsa tha?",
+    "hashtags": [
+      "#moonlanding",
+      "#apollo11",
+      "#mythbuster",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-only Reels chart for this week was found. Option 1: a detective/investigation-style suspense instrumental that drops at the reveal (scene 5). Option 2: 'Hot Cocoa Swing' - Peaceful Reveries (top Reels sound in Virlo's Dec 21, 2026 data) at ~30% for a playful roast vibe."
+  }
+}

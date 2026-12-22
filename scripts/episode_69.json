@@ -1,0 +1,308 @@
+{
+  "episode_number": 69,
+  "series_title": "cosmic_lifeee",
+  "format": "guess",
+  "title": "Qutub Minar Jitna Rocket Wapas Aaya, Kahan Land Hua?",
+  "slug": "starship-tower-ne-pakda",
+  "topic": "News + guess: SpaceX Starship Flight 16. The Super Heavy V3 booster (Booster 23, about 72 m tall, roughly the height of Qutub Minar at 72.5 m, 33 Raptor engines) returned about 6.5 minutes after liftoff on Dec 21, 2026 and was caught in mid-air by the launch tower's 'chopstick' arms at Starbase, Texas. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and was caught by the tower on Dec 22, 2026 (~2:46 pm ET, 1:16 am IST Dec 23), about 22.5 hours after liftoff: the first time both stages of an orbital rocket were recovered on one mission. Most rockets are still thrown away after one flight; reuse is why launches can get cheaper.",
+  "angle": "news",
+  "sources": [
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+    "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+    "https://interestingengineering.com/space/spacex-starship-historic-double-recovery",
+    "https://marsprogress.com/news/starship-flight-16-first-full-recovery/",
+    "https://en.wikipedia.org/wiki/SpaceX_Super_Heavy"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Qutub Minar jitna rocket aasmaan se lauta. Kahan land hua?",
+      "score": 22,
+      "note": "desi size comparison everyone can picture, makes you guess, answer is absurd"
+    },
+    {
+      "line": "Udte rocket ko kisne pakda?",
+      "score": 18,
+      "note": "short but half gives away the catch"
+    },
+    {
+      "line": "SpaceX ne is hafte aisa kya kiya jo kabhi nahi hua?",
+      "score": 16,
+      "note": "vague, newsy, no picture in the head"
+    },
+    {
+      "line": "Rocket ko zameen pe nahi utaara, toh kahan utaara?",
+      "score": 17,
+      "note": "good puzzle, weaker desi feel"
+    },
+    {
+      "line": "72 metre ka rocket kahan park karte hain?",
+      "score": 15,
+      "note": "funny but number means nothing to most"
+    }
+  ],
+  "hook": "Qutub Minar jitna rocket aasmaan se lauta. Kahan land hua?",
+  "title_card": "KAHAN LAND HUA?",
+  "hook_tag": "ABHI ABHI HUA",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tumhare ghar mein ice cream ka dabba kisme reuse hota hai: dal, achaar ya sui-dhaaga?",
+  "summary": "Guess: a Qutub Minar-sized rocket came back, where did it land? Not the sea: SpaceX's launch tower caught the Super Heavy booster in mid-air with its arms (Flight 16, Dec 21, 2026), like mummy picking a roti with a chimta. Twist: next day the upper stage came back from orbit and was caught too, the first full recovery of an orbital rocket. Sting: SpaceX finally learned what mummy knew, never throw away the ice cream dabba.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Qutub Minar jitna rocket aasmaan se lauta. Kahan land hua?",
+      "speech": "[curious] क़ुतुब मीनार जितना rocket आसमान से लौटा. कहाँ land हुआ?",
+      "on_screen_text": "*QUTUB MINAR* JITNA",
+      "visual": {
+        "backend": "nasa",
+        "query": "SpaceX Super Heavy booster",
+        "nasa_id": "NHQ20261217_admin_0005",
+        "fit": "cover",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Tum sochoge, samundar mein gira hoga.",
+      "speech": "तुम सोचोगे, समुंदर में गिरा होगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "rocket kahan land hota hai",
+          "suggest": [
+            "rocket kahan land hota hai samundar mein",
+            "rocket kahan land hota hai khet mein",
+            "rocket kahan land hota hai padosi ki chhat pe"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Zyaadatar rockets ek hi udaan mein kachra ban jaate.",
+      "speech": "ज़्यादातर rockets एक ही उड़ान में कचरा बन जाते.",
+      "on_screen_text": "*USE & THROW*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Saturn V third stage Apollo 8",
+        "nasa_id": "as08-16-2584",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "tv"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Jaise ek flight ke baad plane hi phenk do.",
+      "speech": "[sarcastic] जैसे एक flight के बाद plane ही फेंक दो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "shock",
+          "then": "angry",
+          "text": "PLANE PHENK DIYA?!",
+          "say": "Refund milega?",
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Par is baar booster seedha tower pe aaya.",
+      "speech": "पर इस बार booster सीधा tower पे आया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "NHQ20261217_admin_0002",
+              "label": "72 METRE"
+            },
+            {
+              "nasa_id": "NHQ20261217_admin_0001",
+              "label": "33 ENGINE"
+            }
+          ]
+        }
+      },
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Aur tower ke haathon ne usse hawa mein pakad liya!",
+      "speech": "[excited] और tower के हाथों ने उसे हवा में पकड़ लिया!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "TOWER NE ROCKET PAKDA!",
+          "ticker": "Starship Flight 16: Super Heavy booster launch ke 6.5 minute baad wapas aaya aur tower ke 'chopstick' haathon ne usse hawa mein hi pakad liya. Landing pad ki zaroorat hi nahi.",
+          "nasa_id": "NHQ20261217_admin_0002"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Jaise mummy chimte se garam roti pakadti hai.",
+      "speech": "[playful] जैसे मम्मी चिमटे से गरम रोटी पकड़ती है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "emoji",
+              "mood": "smug",
+              "say": "Chimta technique"
+            },
+            {
+              "who": "astronaut",
+              "mood": "love",
+              "say": "Copy kar liya!"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Aur agle din, upar wala hissa bhi space se lauta.",
+      "speech": "[serious] और अगले दिन, ऊपर वाला हिस्सा भी space से लौटा.",
+      "on_screen_text": "*AGLE DIN* ORBIT SE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Starship launch seen from space station",
+        "nasa_id": "iss072e220043",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "cam"
+      },
+      "transition": "glitch",
+      "sticker": {
+        "kind": "eyes",
+        "text": "WAPAS?!",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "excited",
+      "narration": "Tower ne usse bhi pakda. Pehli baar poora rocket wapas!",
+      "speech": "[excited] Tower ने उसे भी पकड़ा. पहली बार पूरा rocket वापस!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "1:16",
+          "query": "Earth at night from space station",
+          "notes": [
+            {
+              "app": "STARBASE",
+              "title": "Ship 43 bhi pakda gaya",
+              "body": "Dono hisse ghar wapas. Duniya mein pehli baar."
+            },
+            {
+              "app": "MUMMY",
+              "title": "Dekha?",
+              "body": "Main kehti thi, cheezein sambhaal ke rakho"
+            }
+          ]
+        }
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "normal",
+      "narration": "SpaceX ne ab seekha, mummy ice cream dabba kabhi nahi phenkti.",
+      "speech": "[sarcastic] SpaceX ने अब सीखा, मम्मी ice cream डब्बा कभी नहीं फेंकती.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "cool",
+              "say": "Reuse kiya!"
+            },
+            {
+              "who": "emoji",
+              "mood": "laugh",
+              "say": "Since 1995, beta"
+            }
+          ],
+          "bg": "comic"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Qutub Minar Jitna Rocket Wapas Aaya, Kahan Land Hua? 🚀",
+    "instagram_caption": "Qutub Minar jitna rocket aasmaan se wapas aaya. Kahan land hua? 🚀\n\nSamundar nahi, field nahi. Jawab sunke tumhe mummy ka chimta yaad aayega 😂 Aur agle din jo hua, woh duniya mein pehli baar hua.\n\nUs dost ko bhejo jo ek baar use karke sab phenk deta hai 😭",
+    "description": "SpaceX ke Starship Flight 16 mein launch tower ne rocket ke dono hisse hawa mein pakad liye.\nSuper Heavy booster (lagbhag 72 metre, Qutub Minar jitna, 33 engine) 21 December 2026 ko launch ke lagbhag 6.5 minute baad wapas aaya aur tower ke 'chopstick' arms ne usse pakad liya. Upper stage Ship 43 orbit tak gaya, 24 Starlink V3 satellites chhode, aur 22 December ko (IST mein 23 December raat 1:16 baje) wo bhi tower ne pakad liya.\nYeh pehli baar hai jab kisi orbital rocket ke dono hisse ek hi mission mein wapas mile. Zyaadatar rockets abhi bhi ek udaan ke baad phenk diye jaate hain.\nSources: Space.com, Teslarati, Interesting Engineering, Mars Progress, Wikipedia (Super Heavy).",
+    "pinned_comment": "Hamare ghar mein ice cream ka dabba khol ke dekho toh 90% chance dal ya achaar nikalta hai 💀 Tumhare ghar ka sabse bada 'reuse' jugaad kya hai?",
+    "hashtags": [
+      "#starship",
+      "#spacex",
+      "#rocket",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-only Reels chart for this week was found. Option 1: 'Hot Cocoa Swing' - Peaceful Reveries (top Reels sound in Virlo's Dec 21, 2026 data) at ~30% for a light, cheeky feel. Option 2: any trending suspense-build instrumental with a drop on the tower catch (scene 6)."
+  }
+}

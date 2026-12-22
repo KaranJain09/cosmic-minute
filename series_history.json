@@ -1037,11 +1037,13 @@
       "cliffhanger_question": "Tumhare ghar mein ice cream ka dabba kisme reuse hota hai: dal, achaar ya sui-dhaaga?",
       "summary": "Guess: a Qutub Minar-sized rocket came back, where did it land? Not the sea: SpaceX's launch tower caught the Super Heavy booster in mid-air with its arms (Flight 16, Dec 21, 2026), like mummy picking a roti with a chimta. Twist: next day the upper stage came back from orbit and was caught too, the first full recovery of an orbital rocket. Sting: SpaceX finally learned what mummy knew, never throw away the ice cream dabba.",
       "script_file": "scripts/episode_69.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_069_starship-tower-ne-pakda.mp4",
+      "status": "rendered",
       "created_at": "2026-12-22T23:30:00Z",
       "angle": "news",
-      "format": "guess"
+      "format": "guess",
+      "duration_sec": 28.9,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 70,
@@ -1051,11 +1053,13 @@
       "cliffhanger_question": "Tumhare family group mein space ka sabse funny forward kaunsa aaya tha?",
       "summary": "Myth buster: if the Moon has no air, how did the flag wave? WhatsApp uncles say it was a studio. Answer mid-reel: the flag had a rod along the top so it stayed open; the rod didn't fully extend, leaving ripples, and it only moved when astronauts twisted the pole. Twist: with no air it kept swinging longer, while studio air would have stopped it fast, and NASA's LRO later photographed the landers from orbit. Sting: the only thing made in a studio was uncle's forward.",
       "script_file": "scripts/episode_70.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_070_chaand-pe-jhanda-kaise-lehraya.mp4",
+      "status": "rendered",
       "created_at": "2026-12-22T23:30:00Z",
       "angle": "evergreen",
-      "format": "myth_buster"
+      "format": "myth_buster",
+      "duration_sec": 28.13,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

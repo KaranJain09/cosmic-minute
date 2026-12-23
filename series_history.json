@@ -1069,11 +1069,13 @@
       "cliffhanger_question": "Agar ISS free mein tumhe mil jaaye, toh usme sabse pehle kya karoge?",
       "summary": "Price tag: what is the most expensive thing ever made? Wrong guesses (Mumbai flat, Chandrayaan-3 at Rs 615 crore) lead to the answer mid-reel: the ISS, over $100 billion (~Rs 9 lakh crore, ~1,500 Chandrayaan-3s). Twist: NASA will crash it into the ocean on purpose after ~2030 and pays SpaceX up to $843M just for the push. Sting: and you fight the kabaadi over Rs 20.",
       "script_file": "scripts/episode_71.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_071_duniya-ki-sabse-mehngi-cheez-iss.mp4",
+      "status": "rendered",
       "created_at": "2026-12-23T22:40:16+00:00",
       "angle": "evergreen",
-      "format": "price_tag"
+      "format": "price_tag",
+      "duration_sec": 31.1,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 72,
@@ -1083,11 +1085,13 @@
       "cliffhanger_question": "Bachpan mein Santa ke liye tumne kya maanga tha jo kabhi nahi aaya?",
       "summary": "What if: Santa visits every home in one night. A famous estimate (9 crore homes, 31 hours, 1 ms per house) gives ~1,000 km/s, 3,000x sound (answer mid-reel). The reindeer would burn like meteors, and the twist: at that speed Santa would leave the Milky Way (escape speed ~500 km/s). Sting: and you thought the gift didn't come because you were naughty.",
       "script_file": "scripts/episode_72.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_072_santa-ki-speed-physics.mp4",
+      "status": "rendered",
       "created_at": "2026-12-23T22:40:16+00:00",
       "angle": "evergreen",
-      "format": "what_if"
+      "format": "what_if",
+      "duration_sec": 34.4,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

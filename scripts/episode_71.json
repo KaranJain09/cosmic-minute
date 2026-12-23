@@ -1,0 +1,311 @@
+{
+  "episode_number": 71,
+  "series_title": "cosmic_lifeee",
+  "format": "price_tag",
+  "title": "Duniya Ki Sabse Mehngi Cheez Kitne Ki Hai?",
+  "slug": "duniya-ki-sabse-mehngi-cheez-iss",
+  "topic": "Price tag: the International Space Station, listed by Guinness World Records as the most expensive man-made object (over $100 billion; other estimates about $150 billion), which is about Rs 9 lakh crore or more at ~Rs 94/$. Chandrayaan-3's whole mission cost about Rs 615 crore, so the ISS equals roughly 1,500 Chandrayaan-3 missions. Twist: NASA plans to retire the ISS around 2030 and crash it on purpose in a controlled re-entry over a remote ocean area, because an uncontrolled fall would scatter large debris over a wide footprint; NASA chose SpaceX in June 2024 to build the U.S. Deorbit Vehicle for up to $843 million (about Rs 7,900 crore, more than 12 Chandrayaan-3 missions; launch costs extra).",
+  "angle": "evergreen",
+  "sources": [
+    "https://guinnessworldrecords.com/world-records/most-expensive-man-made-object",
+    "https://www.aljazeera.com/amp/news/2013/12/10/space-station-seeks-to-prove-150bn-worth",
+    "https://www.smithsonianmag.com/smart-news/nasa-will-pay-spacex-up-to-843-million-to-destroy-the-international-space-station-180984634/",
+    "https://spacepolicyonline.com/news/nasa-iss-deorbit-vehicle-will-cost-1-5-billion-but-its-essential/",
+    "https://nasa.gov/wp-content/uploads/2024/06/iss-deorbit-analysis-summary.pdf",
+    "https://www.planetary.org/articles/how-nasa-plans-to-deorbit-the-international-space-station"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Duniya ki sabse mehngi cheez kitne ki hai?",
+      "score": 22,
+      "note": "everyone guesses (Burj Khalifa? diamond?), answer is in space; short and clean"
+    },
+    {
+      "line": "Insaan ki banayi sabse mehngi cheez kya hai? Guess karo.",
+      "score": 20,
+      "note": "same idea, slightly longer"
+    },
+    {
+      "line": "NASA 9 lakh crore ki cheez samundar mein kyun phekega?",
+      "score": 19,
+      "note": "great twist but gives away the price and the twist in second 1"
+    },
+    {
+      "line": "Space station banane mein kitna paisa laga?",
+      "score": 15,
+      "note": "names the answer; no guessing game"
+    },
+    {
+      "line": "Kabaadi wala ISS ka kitna dega?",
+      "score": 16,
+      "note": "funny but confusing to a stranger"
+    }
+  ],
+  "hook": "Duniya ki sabse mehngi cheez kitne ki hai?",
+  "title_card": "GUESS KARO",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 5,
+  "cliffhanger_question": "Agar ISS free mein tumhe mil jaaye, toh usme sabse pehle kya karoge?",
+  "summary": "Price tag: what is the most expensive thing ever made? Wrong guesses (Mumbai flat, Chandrayaan-3 at Rs 615 crore) lead to the answer mid-reel: the ISS, over $100 billion (~Rs 9 lakh crore, ~1,500 Chandrayaan-3s). Twist: NASA will crash it into the ocean on purpose after ~2030 and pays SpaceX up to $843M just for the push. Sting: and you fight the kabaadi over Rs 20.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Duniya ki sabse mehngi cheez kitne ki hai?",
+      "speech": "[curious] दुनिया की सबसे महँगी चीज़ कितने की है?",
+      "on_screen_text": "SABSE *MEHNGI* CHEEZ?",
+      "visual": {
+        "backend": "nasa",
+        "query": "International Space Station Soyuz flyaround",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "iss056e201248"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Hint: woh abhi aasmaan mein ghoom rahi hai.",
+      "speech": "Hint: वो अभी आसमान में घूम रही है.",
+      "on_screen_text": "*HINT:* UPAR DEKHO",
+      "visual": {
+        "backend": "nasa",
+        "query": "space station orbits above Pacific Ocean",
+        "nasa_id": "iss069e003960",
+        "fit": "cover",
+        "camera": "pan_left"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "KAHAN?",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Mumbai ka flat? Uske saamne chillar hai.",
+      "speech": "[playful] Mumbai का flat? उसके सामने चिल्लर है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "smug",
+          "then": "laugh",
+          "text": "CHILLAR",
+          "say": "Agla guess",
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Chandrayaan-3 ka poora mission? Sirf 615 crore.",
+      "speech": "Chandrayaan-3 का पूरा mission? सिर्फ़ छह सौ पंद्रह करोड़.",
+      "on_screen_text": "CHANDRAYAAN-3: *615* CRORE",
+      "visual": {
+        "backend": "nasa",
+        "query": "full Moon",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "film",
+        "nasa_id": "PIA00305"
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Space Station: 100 billion dollar se zyada! Nau lakh crore!",
+      "speech": "[excited] Space Station: सौ billion dollar से ज़्यादा! नौ लाख करोड़!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "query": "Flyaround view of ISS after undocking",
+          "label": "ISS: $100 BILLION+",
+          "nasa_id": "s132e012208"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Yaani pandrah sau Chandrayaan jitna paisa.",
+      "speech": "यानी पंद्रह सौ Chandrayaan जितना पैसा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "KHARCHA (CRORE RS)",
+          "unit": "cr",
+          "items": [
+            {
+              "label": "CHANDRAYAAN-3",
+              "value": 615
+            },
+            {
+              "label": "ISS",
+              "value": 940000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Aur ab NASA isko khud samundar mein girayega.",
+      "speech": "[serious] और अब NASA इसको खुद समुंदर में गिराएगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "ISS JAYEGA SAMUNDAR MEIN",
+          "ticker": "NASA ka plan: 2030 ke baad retire, phir door ocean mein controlled crash. Refund? Nahi.",
+          "query": "International Space Station",
+          "nasa_id": "iss056e201262"
+        }
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "question",
+      "narration": "Warna iske tukde kisi shehar pe gir sakte hain.",
+      "speech": "वरना इसके टुकड़े किसी शहर पे गिर सकते हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "asteroid",
+            "mood": "laugh",
+            "say": "Tukda aa raha!"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "scared",
+            "say": "Mere upar nahi!"
+          },
+          "bg": "grid"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Isliye SpaceX ko dhakka dene ke 843 million dollar milenge.",
+      "speech": "इसलिए SpaceX को धक्का देने के आठ सौ तैंतालीस million dollar मिलेंगे.",
+      "on_screen_text": "SIRF DHAKKA: *$843* MILLION",
+      "visual": {
+        "backend": "nasa",
+        "query": "SpaceX Dragon approaching International Space Station",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "comic"
+      },
+      "sfx": "boom"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Yaani phekne ka kharcha, barah Chandrayaan se bhi zyada.",
+      "speech": "यानी फेंकने का खर्चा, बारह Chandrayaan से भी ज़्यादा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "2:31",
+          "query": "Earth at night from space station",
+          "notes": [
+            {
+              "app": "NASA BANK",
+              "title": "Debited: Rs 7,900 crore",
+              "body": "Purpose: purana station phekna"
+            },
+            {
+              "app": "CHANDRAYAAN-3",
+              "title": "Itne mein 12 baar main",
+              "body": "Bas keh raha tha"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur tum kabaadi se bees rupaye pe ladte ho.",
+      "speech": "[sarcastic] और तुम कबाड़ी से बीस रुपये पे लड़ते हो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "laugh",
+          "text": "MOL-BHAAV KING",
+          "say": "Pachees do na",
+          "bg": "rays"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Duniya Ki Sabse Mehngi Cheez Kitne Ki Hai? 🤑",
+    "instagram_caption": "Duniya ki sabse mehngi cheez kitne ki hai? 🤑\n\nHint: woh abhi bhi aasmaan mein ghoom rahi hai. Aur twist yeh hai ki usse phekne ka bill bhi Chandrayaan se bada hai 💀\n\nUs dost ko bhejo jo 10 rupaye ke liye Swiggy coupon dhundta hai 😂",
+    "description": "Duniya ki sabse mehngi cheez: International Space Station (ISS).\nGuinness World Records ke hisaab se ISS insaan ki banayi sabse mehngi cheez hai, 100 billion dollar se zyada (kuch estimates 150 billion). Chandrayaan-3 ka poora mission lagbhag Rs 615 crore ka tha.\nNASA ka plan hai ki 2030 ke aas-paas retire hone ke baad ISS ko controlled tareeke se door samundar mein giraya jaaye. Iske liye SpaceX ko U.S. Deorbit Vehicle banane ke liye 843 million dollar tak ka contract mila hai (launch ka kharcha alag).\nSources: Guinness World Records, Smithsonian, SpacePolicyOnline, NASA, The Planetary Society.",
+    "pinned_comment": "Mere ghar mein purana cooler bechne pe 2 ghante kabaadi se bargaining hui thi, 150 pe deal hui 😭 Tumhare ghar ka record kya hai?",
+    "hashtags": [
+      "#iss",
+      "#spacestation",
+      "#pricetag",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-only Reels audio chart for this week was found (SocialPilot's December 2026 list is global). Option 1: 'December Magic' - Peaceful Reveries (rising in SocialPilot's December 2026 Reels list) at ~30%, light bounce that drops on the answer (scene 5). Option 2: a 'cash register / money counting' style suspense instrumental that drops on 'Nau lakh crore!'."
+  }
+}

@@ -1060,6 +1060,34 @@
       "format": "myth_buster",
       "duration_sec": 28.13,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 71,
+      "title": "Duniya Ki Sabse Mehngi Cheez Kitne Ki Hai?",
+      "topic": "Price tag: the International Space Station, listed by Guinness World Records as the most expensive man-made object (over $100 billion; other estimates about $150 billion), which is about Rs 9 lakh crore or more at ~Rs 94/$. Chandrayaan-3's whole mission cost about Rs 615 crore, so the ISS equals roughly 1,500 Chandrayaan-3 missions. Twist: NASA plans to retire the ISS around 2030 and crash it on purpose in a controlled re-entry over a remote ocean area, because an uncontrolled fall would scatter large debris over a wide footprint; NASA chose SpaceX in June 2024 to build the U.S. Deorbit Vehicle for up to $843 million (about Rs 7,900 crore, more than 12 Chandrayaan-3 missions; launch costs extra).",
+      "hook": "Duniya ki sabse mehngi cheez kitne ki hai?",
+      "cliffhanger_question": "Agar ISS free mein tumhe mil jaaye, toh usme sabse pehle kya karoge?",
+      "summary": "Price tag: what is the most expensive thing ever made? Wrong guesses (Mumbai flat, Chandrayaan-3 at Rs 615 crore) lead to the answer mid-reel: the ISS, over $100 billion (~Rs 9 lakh crore, ~1,500 Chandrayaan-3s). Twist: NASA will crash it into the ocean on purpose after ~2030 and pays SpaceX up to $843M just for the push. Sting: and you fight the kabaadi over Rs 20.",
+      "script_file": "scripts/episode_71.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-23T22:40:16+00:00",
+      "angle": "evergreen",
+      "format": "price_tag"
+    },
+    {
+      "episode_number": 72,
+      "title": "Santa Ek Raat Mein Sabke Ghar Jaaye Toh Kya Hoga?",
+      "topic": "What if Santa really visited every home in one Christmas night? A long-running popular physics estimate (netlore, assumptions not measurements): about 91.8 million homes with children (~9 crore), and about 31 hours of 'night' thanks to time zones and Earth's rotation, so roughly 1 millisecond per house and about 650 miles per second (~1,050 km/s), about 3,000 times the speed of sound. For scale: a rifle bullet ~1 km/s, the ISS ~7.7 km/s, meteors enter the air at about 11-72 km/s and burn up from air friction, so reindeer at ~1,050 km/s would burn up like meteors (the classic calculation says they vaporize in thousandths of a second). Twist: the Milky Way's escape speed near the Sun is estimated at roughly 450-620 km/s (about 500 km/s), so at Santa's speed, if he flew straight, he would leave the galaxy.",
+      "hook": "Agar Santa ek raat mein sabke ghar jaaye, toh kya hoga?",
+      "cliffhanger_question": "Bachpan mein Santa ke liye tumne kya maanga tha jo kabhi nahi aaya?",
+      "summary": "What if: Santa visits every home in one night. A famous estimate (9 crore homes, 31 hours, 1 ms per house) gives ~1,000 km/s, 3,000x sound (answer mid-reel). The reindeer would burn like meteors, and the twist: at that speed Santa would leave the Milky Way (escape speed ~500 km/s). Sting: and you thought the gift didn't come because you were naughty.",
+      "script_file": "scripts/episode_72.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-23T22:40:16+00:00",
+      "angle": "evergreen",
+      "format": "what_if"
     }
   ]
 }

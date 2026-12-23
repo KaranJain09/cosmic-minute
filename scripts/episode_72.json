@@ -1,0 +1,320 @@
+{
+  "episode_number": 72,
+  "series_title": "cosmic_lifeee",
+  "format": "what_if",
+  "title": "Santa Ek Raat Mein Sabke Ghar Jaaye Toh Kya Hoga?",
+  "slug": "santa-ki-speed-physics",
+  "topic": "What if Santa really visited every home in one Christmas night? A long-running popular physics estimate (netlore, assumptions not measurements): about 91.8 million homes with children (~9 crore), and about 31 hours of 'night' thanks to time zones and Earth's rotation, so roughly 1 millisecond per house and about 650 miles per second (~1,050 km/s), about 3,000 times the speed of sound. For scale: a rifle bullet ~1 km/s, the ISS ~7.7 km/s, meteors enter the air at about 11-72 km/s and burn up from air friction, so reindeer at ~1,050 km/s would burn up like meteors (the classic calculation says they vaporize in thousandths of a second). Twist: the Milky Way's escape speed near the Sun is estimated at roughly 450-620 km/s (about 500 km/s), so at Santa's speed, if he flew straight, he would leave the galaxy.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.snopes.com/holidays/christmas/physics.asp",
+    "https://news.softpedia.com/news/Scientifically-Accurate-Santa-Claus-Is-a-Force-to-Be-Reckoned-With-467448.shtml",
+    "https://www.csulb.edu/physics-astronomy/article/ask-a-physicist-how-does-santas-sleigh-fly",
+    "https://amsmeteors.org/faq",
+    "https://arxiv.org/pdf/2102.02211",
+    "https://www.aanda.org/articles/aa/full_html/2021/05/aa38777-20/aa38777-20.html"
+  ],
+  "trends": [
+    {
+      "what": "Christmas Eve / Christmas Day (Dec 24-25) timing",
+      "source": "calendar"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Agar Santa ek raat mein sabke ghar jaaye, toh kya hoga?",
+      "score": 22,
+      "note": "seasonal (posts on Christmas Eve), everyone has a guess, absurd answer"
+    },
+    {
+      "line": "Santa ko ek raat mein kitni speed chahiye? Guess karo.",
+      "score": 20,
+      "note": "clear guessing game but less story"
+    },
+    {
+      "line": "Santa ke reindeer ka sabse bada dushman kaun hai?",
+      "score": 17,
+      "note": "curious but vague"
+    },
+    {
+      "line": "Santa sach mein aaye, toh tumhare ghar ka kya hoga?",
+      "score": 18,
+      "note": "personal but leads to sonic boom, harder to source"
+    },
+    {
+      "line": "Kya Santa galaxy chhod sakta hai?",
+      "score": 15,
+      "note": "gives away the twist"
+    }
+  ],
+  "hook": "Agar Santa ek raat mein sabke ghar jaaye, toh kya hoga?",
+  "title_card": "SANTA KI SPEED?",
+  "hook_tag": "LAST WALA PAGALPAN",
+  "answer_scene": 5,
+  "cliffhanger_question": "Bachpan mein Santa ke liye tumne kya maanga tha jo kabhi nahi aaya?",
+  "summary": "What if: Santa visits every home in one night. A famous estimate (9 crore homes, 31 hours, 1 ms per house) gives ~1,000 km/s, 3,000x sound (answer mid-reel). The reindeer would burn like meteors, and the twist: at that speed Santa would leave the Milky Way (escape speed ~500 km/s). Sting: and you thought the gift didn't come because you were naughty.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Agar Santa ek raat mein sabke ghar jaaye, toh kya hoga?",
+      "speech": "[curious] अगर Santa एक रात में सबके घर जाए, तो क्या होगा?",
+      "on_screen_text": "SANTA *VS* PHYSICS",
+      "visual": {
+        "backend": "nasa",
+        "query": "Stellar Snowflake Cluster Christmas tree",
+        "nasa_id": "PIA03244",
+        "fit": "cover",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Log sochte hain, reindeer bas thak jaayenge.",
+      "speech": "लोग सोचते हैं, reindeer बस थक जाएँगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "santa ke reindeer",
+          "suggest": [
+            "santa ke reindeer thak jaate hain kya",
+            "santa ke reindeer ki salary",
+            "santa ke reindeer ka petrol kharcha"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Lekin ek famous hisaab dekho: nau crore ghar, sirf 31 ghante.",
+      "speech": "लेकिन एक famous हिसाब देखो: नौ करोड़ घर, सिर्फ़ इकतीस घंटे.",
+      "on_screen_text": "*9 CRORE* GHAR, 31 GHANTE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Night view of Earth city lights space station",
+        "nasa_id": "iss029e012564",
+        "fit": "cover",
+        "camera": "pan_right",
+        "look": "film"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Har ghar ke liye sirf ek millisecond!",
+      "speech": "[excited] हर घर के लिए सिर्फ़ एक millisecond!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "emoji",
+          "mood": "shock",
+          "text": "1 MILLISECOND!",
+          "say": "Chimney kab?",
+          "bg": "stars"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Speed? Lagbhag 1000 km per second, sound se 3000 guna!",
+      "speech": "Speed? लगभग हज़ार km per second, sound से तीन हज़ार गुना!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "SPEED (KM PER SECOND)",
+          "unit": "km/s",
+          "items": [
+            {
+              "label": "GOLI",
+              "value": 1
+            },
+            {
+              "label": "SPACE STATION",
+              "value": 7.7
+            },
+            {
+              "label": "TOOTTA TARA",
+              "value": 72
+            },
+            {
+              "label": "SANTA",
+              "value": 1050
+            }
+          ]
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Itna tez toh Swiggy wala bhi nahi chalta.",
+      "speech": "[playful] इतना तेज़ तो Swiggy वाला भी नहीं चलता.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "comet",
+            "mood": "cool",
+            "say": "Order delivered!"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "dizzy",
+            "say": "Abhi toh kiya!"
+          },
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Aur hawa ki ragad se reindeer meteor ki tarah jal jaate.",
+      "speech": "[serious] और हवा की रगड़ से reindeer meteor की तरह जल जाते.",
+      "on_screen_text": "REINDEER = *TOOTTA TARA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Perseid Meteor Shower",
+        "nasa_id": "NHQ202108110001",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "JAL GAYE",
+        "at": 0.5
+      },
+      "sfx": "boom"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Par asli pagalpan: itni speed pe Santa galaxy hi chhod deta!",
+      "speech": "[excited] पर असली पागलपन: इतनी speed पे Santa galaxy ही छोड़ देता!",
+      "on_screen_text": "GALAXY *BYE BYE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Milky Way time lapse",
+        "nasa_id": "iss044e045215",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "duotone"
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Kyunki galaxy se bhaagne ko lagbhag 500 km per second kaafi.",
+      "speech": "क्योंकि galaxy से भागने को लगभग पाँच सौ km per second काफ़ी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "12:01",
+          "query": "Milky Way time lapse",
+          "notes": [
+            {
+              "app": "MILKY WAY",
+              "title": "Santa has left the galaxy",
+              "body": "Escape speed ~500 km/s cross ho gayi"
+            },
+            {
+              "app": "REINDEER",
+              "title": "Rudolph is offline",
+              "body": "Last seen: jalte hue"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur tumhe laga, gift nahi aaya kyunki tum naughty the.",
+      "speech": "[sarcastic] और तुम्हें लगा, gift नहीं आया क्योंकि तुम naughty थे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "sad",
+              "say": "Main naughty tha?"
+            },
+            {
+              "who": "moon",
+              "mood": "laugh",
+              "say": "Nahi, physics hai"
+            }
+          ],
+          "bg": "comic"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Santa Ek Raat Mein Sabke Ghar Jaaye Toh Kya Hoga? 🎅",
+    "instagram_caption": "Agar Santa sach mein ek raat mein sabke ghar jaaye, toh kya hoga? 🎅\n\nPhysics ne hisaab lagaya, aur reindeer ke liye news achhi nahi hai. Twist: Santa ki problem chimney nahi, galaxy hai 💀\n\nUs dost ko bhejo jo aaj bhi Secret Santa mein 100 rupaye ka gift deta hai 😂",
+    "description": "Santa ek raat mein sabke ghar jaaye toh kitni speed chahiye? Ek mashhoor physics hisaab.\nLagbhag 9 crore ghar aur time zones milake ~31 ghante: har ghar ke liye ~1 millisecond, yaani ~1,000 km per second, sound se ~3,000 guna (yeh ek mazedaar estimate hai, assumptions pe based). Meteors 11-72 km/s pe hawa ki ragad se jal jaate hain.\nScientists ke estimate ke hisaab se Sooraj ke paas Milky Way se bhaagne ki speed lagbhag 450-620 km/s hai, toh itni speed pe Santa galaxy chhod deta.\nSources: Snopes, CSULB Physics, American Meteor Society, Gaia escape-velocity studies (arXiv, A&A).",
+    "pinned_comment": "Main bachpan mein Santa ke liye moze table pe rakhta tha, subah usme sirf mummy ka 'homework karo' wala note milta tha 😭 Tumne kya try kiya tha?",
+    "hashtags": [
+      "#santa",
+      "#christmas",
+      "#whatif",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No India-only Reels audio chart for this week was found. Option 1: 'Deck The Halls (Jazz)' - Global Genius (peak stage in SocialPilot's December 2026 Reels list) at ~30%, festive and cheeky, drop on the speed reveal (scene 5). Option 2: 'December Magic' - Peaceful Reveries (rising in the same list) for a lighter Christmas mood."
+  }
+}

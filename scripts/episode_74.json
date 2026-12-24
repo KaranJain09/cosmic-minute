@@ -1,0 +1,326 @@
+{
+  "episode_number": 74,
+  "series_title": "cosmic_lifeee",
+  "format": "sitcom",
+  "title": "Planets New Year Manate Toh Sabse Dukhi Kaun Hota?",
+  "slug": "planets-ka-new-year",
+  "topic": "Sitcom, tied to New Year's Eve (one week away): if planets celebrated New Year (one orbit = one year), who would be saddest? Mercury's year is about 88 Earth days, so about 4 New Years per Earth year. Jupiter's year is about 11.86 Earth years (~12). Neptune's year is about 165 Earth years: discovered 23 Sept 1846, it completed its first orbit since discovery only on 12 July 2011 (NASA/Hubble 'anniversary' images). Twist: Pluto (discovered 18 Feb 1930, ~248-year orbit) has not completed a single orbit since discovery; that happens around 23 March 2178. Popular wrong guess: Pluto, because it was 'kicked out' of the planets in 2006.",
+  "angle": "evergreen",
+  "sources": [
+    "https://science.nasa.gov/missions/hubble/neptune-completes-its-first-circuit-around-the-sun-since-its-discovery",
+    "https://www.space.com/12249-neptune-completes-orbit-discovery-1846.html",
+    "https://www.livescience.com/33390-pluto-first-complete-orbit.html",
+    "https://www.iflscience.com/on-march-23-2178-pluto-will-complete-its-first-full-orbit-since-its-discovery-82174",
+    "https://spaceplace.nasa.gov/years-on-other-planets/",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html"
+  ],
+  "trends": [
+    {
+      "what": "New Year's Eve / New Year resolutions (Dec 31 - Jan 1), one week away",
+      "source": "calendar"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Agar planets New Year manate, toh sabse dukhi kaun hota?",
+      "score": 22,
+      "note": "everyone guesses Pluto; real answer + twist both surprise"
+    },
+    {
+      "line": "Kis planet pe tumhara pehla birthday kabhi nahi aayega?",
+      "score": 20,
+      "note": "personal but answer is obvious-ish (Neptune/Pluto)"
+    },
+    {
+      "line": "Kis planet ne abhi tak ek bhi New Year nahi manaya?",
+      "score": 18,
+      "note": "gives the Pluto twist away"
+    },
+    {
+      "line": "Mercury pe saal mein kitni baar New Year aata hai?",
+      "score": 16,
+      "note": "trivia-quiz feel, low stakes"
+    },
+    {
+      "line": "Planets ki New Year party mein sabse late kaun aayega?",
+      "score": 19,
+      "note": "fun but 'late' is vague"
+    }
+  ],
+  "hook": "Agar planets New Year manate, toh sabse dukhi kaun hota?",
+  "title_card": "SABSE DUKHI KAUN?",
+  "hook_tag": "LAST WALA ROYEGA",
+  "answer_scene": 7,
+  "cliffhanger_question": "Tumhara 2026 wala New Year resolution kitne din chala tha? Sach bolna.",
+  "summary": "Sitcom: if planets celebrated New Year. Mercury parties 4 times a year (88-day year), Jupiter waits ~12 years, and the saddest is Neptune: a 165-year year, first New Year since discovery only in 2011 (answer mid-reel). Twist: Pluto, found in 1930, has not finished one orbit yet; its first New Year comes in 2178. Sting: and you can't keep one New Year resolution for three days.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 5,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Agar planets New Year manate, toh sabse dukhi kaun hota?",
+      "speech": "[curious] अगर planets New Year मनाते, तो सबसे दुखी कौन होता?",
+      "on_screen_text": "PLANETS KA *NEW YEAR*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Solar System Montage with Eight Planets",
+        "nasa_id": "PIA10969",
+        "fit": "cover",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Zyada log bolenge Pluto, kyunki use group se nikaal diya.",
+      "speech": "ज़्यादा लोग बोलेंगे Pluto, क्योंकि उसे group से निकाल दिया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Planets Gang",
+          "who": "earth",
+          "status": "Pluto was removed",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Party mein main bhi aaun?"
+            },
+            {
+              "from": "me",
+              "text": "Tu planet hai kya?"
+            },
+            {
+              "from": "them",
+              "text": "2006 se toxic group"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Lekin pehle Mercury ko dekho, iska saal sirf 88 din.",
+      "speech": "[excited] लेकिन पहले Mercury को देखो, इसका साल सिर्फ़ अठासी दिन.",
+      "on_screen_text": "*88 DIN* KA SAAL",
+      "visual": {
+        "backend": "nasa",
+        "query": "False Color View of Mercury",
+        "nasa_id": "GSFC_20171208_Archive_e001544",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "PARTY",
+        "at": 0.5
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Yaani har saal chaar New Year, saala party animal.",
+      "speech": "यानी हर साल चार New Year, साला party animal.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "sun",
+              "mood": "laugh",
+              "say": "Phir se party?"
+            },
+            {
+              "who": "mars",
+              "mood": "angry",
+              "say": "Hum toh 2 saal mein"
+            }
+          ],
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Jupiter ka ek saal, tumhare lagbhag 12 saal ke barabar.",
+      "speech": "Jupiter का एक साल, तुम्हारे लगभग बारह साल के बराबर.",
+      "on_screen_text": "1 SAAL = *12* SAAL",
+      "visual": {
+        "backend": "nasa",
+        "query": "Jupiter full disk",
+        "fit": "contain",
+        "camera": "pan_left",
+        "look": "duotone",
+        "nasa_id": "PIA01509"
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Jitne mein tum pehli se twelfth pass karte.",
+      "speech": "[playful] जितने में तुम पहली से twelfth pass करते.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "dizzy",
+          "text": "BOARD EXAM x2",
+          "say": "Phir se?",
+          "bg": "grid"
+        }
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 7,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Par asli dukhi Neptune hai, uska ek saal 165 saal!",
+      "speech": "पर असली दुखी Neptune है, उसका एक साल एक सौ पैंसठ साल!",
+      "on_screen_text": "*165* SAAL KA SAAL",
+      "visual": {
+        "backend": "nasa",
+        "query": "Neptune Voyager 2 full disk",
+        "nasa_id": "PIA01492",
+        "fit": "contain",
+        "camera": "still",
+        "style": {
+          "motion": "count"
+        }
+      },
+      "face": {
+        "mood": "sad",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.2
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Khoj ke baad pehla New Year? Seedha 2011 mein aaya.",
+      "speech": "खोज के बाद पहला New Year? सीधा दो हज़ार ग्यारह में आया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "NEPTUNE KA PEHLA NEW YEAR",
+          "ticker": "1846 mein mila, 12 July 2011 ko ek chakkar pura, party 165 saal late",
+          "nasa_id": "PIA01492",
+          "query": "Neptune Voyager 2"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Aur Pluto 1930 mein mila, chakkar aaj tak adhoora.",
+      "speech": "और Pluto उन्नीस सौ तीस में मिला, चक्कर आज तक अधूरा.",
+      "on_screen_text": "1930 SE *ADHOORA*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Pluto in True Color",
+        "nasa_id": "PIA19857",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "tv"
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Uska pehla New Year aayega saal 2178 mein.",
+      "speech": "उसका पहला New Year आएगा साल इक्कीस सौ अठहत्तर में.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 2178,
+          "label": "PLUTO KA PEHLA NEW YEAR"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur tumse ek resolution teen din nahi chalta.",
+      "speech": "[sarcastic] और तुमसे एक resolution तीन दिन नहीं चलता.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "earth",
+            "mood": "scared",
+            "say": "Gym kal se!"
+          },
+          "b": {
+            "who": "comet",
+            "mood": "smug",
+            "say": "Day 3, biryani"
+          },
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Planets New Year Manate Toh Sabse Dukhi Kaun Hota? 🎉",
+    "instagram_caption": "Agar planets New Year manate, toh sabse dukhi kaun hota? 🎉\n\nSab bolte hain Pluto. Galat bhi nahi, sahi bhi nahi. Ek planet saal mein chaar baar party karta hai, aur ek ka pehla New Year tumhare pote ke pote dekhenge 💀\n\nUs dost ko bhejo jiska har saal 'is baar gym pakka' wala resolution hota hai 😂",
+    "description": "Planets pe ek saal kitna lamba hota hai? Agar har planet apna New Year manata toh?\nMercury ka saal ~88 din (Earth ke ek saal mein ~4 New Year), Jupiter ka ~11.86 saal, Neptune ka ~165 saal: 1846 mein khoj ke baad Neptune ne pehla chakkar 12 July 2011 ko pura kiya.\nPluto 18 Feb 1930 ko mila, uska ek chakkar ~248 saal ka hai, toh pehla pura chakkar ~23 March 2178 ko hoga.\nSources: NASA Hubble, NASA Space Place, NASA planetary fact sheet, Space.com, Live Science, IFLScience.",
+    "pinned_comment": "Mera 2026 ka resolution tha 'roz 10,000 steps'. 4 January ko Swiggy wale bhaiya ko gate tak lene gaya, wahi last walk thi 😭 Tumhara kitne din chala?",
+    "hashtags": [
+      "#newyear",
+      "#neptune",
+      "#pluto",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found (only global lists like SocialPilot's Dec 2026 roundup). Option 1: 'These Words' - Natasha Bedingfield & Badger (peaking in SocialPilot's Dec 2-10, 2026 Reels list) at ~30%, party mood, drop on Neptune (scene 7). Option 2: any New Year countdown party instrumental trending in the Reels audio tab, for the 31st-night vibe."
+  }
+}

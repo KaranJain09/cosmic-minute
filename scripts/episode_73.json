@@ -1,0 +1,330 @@
+{
+  "episode_number": 73,
+  "series_title": "cosmic_lifeee",
+  "format": "news_personal",
+  "title": "Christmas Pe Kerala Ka Beta Space Ke Bahar Kyun Latka?",
+  "slug": "anil-menon-christmas-spacewalk",
+  "topic": "News: on Christmas Eve (Dec 24, 2026) NASA astronaut Anil Menon (born in Minneapolis; father from Ottapalam, Palakkad, Kerala; on the ISS since July 2026, Soyuz MS-29, Expedition 75) and Canadian astronaut Joshua Kutryk made an urgent spacewalk to replace an ammonia pump module that failed on Monday Dec 21 (~9:30 am Eastern) and shut down one of the station's two external ammonia cooling loops (the loops carry waste heat from electronics to radiators; ammonia is toxic). The spacewalk lasted 6 h 20 min; they freed two of four ammonia lines but a clamp on the third would not budge, so the failed pump is still in place. NASA is planning another spacewalk, tentatively Saturday Dec 26. The seven-person crew is safe and the other loop (Loop A) works normally.",
+  "angle": "news",
+  "sources": [
+    "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+    "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+    "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+    "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "https://curiosmos.com/iss-spacewalk-cooling-pump-stuck-clamp/",
+    "https://www.businesstoday.in/science/story/all-about-anil-menon-the-indian-origin-nasa-astronaut-who-has-reached-iss-station-543019-2026-07-15",
+    "https://www.onmanorama.com/news/kerala/2026/07/14/anil-menon-astronaut-iss0.html",
+    "https://ntrs.nasa.gov/api/citations/20220003097/downloads/ICES_2022_145_Coolant%20Leak%20from%20ISS%20EATCS_2_21_2022.pdf"
+  ],
+  "trends": [
+    {
+      "what": "Christmas Eve / Christmas holidays (Dec 24-25); the classic desi 'AC repair wala kal aayega' joke",
+      "source": "calendar"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Christmas pe Kerala ka ek beta space ke bahar kyun latka?",
+      "score": 22,
+      "note": "desi pride + holiday + 'latka' is funny; viewer can't guess"
+    },
+    {
+      "line": "Jab tum cake kha rahe the, ek Indian space mein kya kar raha tha?",
+      "score": 19,
+      "note": "personal but 13 words, too long"
+    },
+    {
+      "line": "Space station ka AC kharab ho jaaye toh kaun theek karta hai?",
+      "score": 20,
+      "note": "gives the AC angle away in second 1"
+    },
+    {
+      "line": "Christmas Eve pe NASA ne emergency kyun bulayi?",
+      "score": 17,
+      "note": "news-anchor tone, no desi hook"
+    },
+    {
+      "line": "Anil Menon kaun hai, aur aaj woh space ke bahar kyun tha?",
+      "score": 16,
+      "note": "name means nothing to most viewers"
+    }
+  ],
+  "hook": "Christmas pe Kerala ka ek beta space ke bahar kyun latka?",
+  "title_card": "KYUN LATKA?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tumhare ghar ka AC/geyser wala 'kal aaunga' bolke sabse zyada kitne din baad aaya tha?",
+  "summary": "News: on Christmas Eve 2026, Kerala-origin NASA astronaut Anil Menon and Canada's Joshua Kutryk did a 6 h 20 min spacewalk to replace the ISS cooling pump ('station ka AC') that died on Monday (answer mid-reel). Twist: a jammed clamp stopped the job, so the pump is still stuck and they may go out again Saturday; the crew is safe. Sting: even in space the AC wala says 'Saturday aaunga'.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 5,
+    "ending_sting": 5,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Christmas pe Kerala ka ek beta space ke bahar kyun latka?",
+      "speech": "[curious] Christmas पे Kerala का एक बेटा space के बाहर क्यों लटका?",
+      "on_screen_text": "CHRISTMAS PE *BAHAR?*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Anil Menon spacewalk",
+        "nasa_id": "iss075e0011109",
+        "fit": "cover",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Nahi, Santa ko dhoondhne nahi gaya tha.",
+      "speech": "[playful] नहीं, Santa को ढूँढने नहीं गया था.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "smug",
+          "text": "SANTA? NAH",
+          "say": "Duty hai boss",
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "NASA astronaut Anil Menon, jinke papa Kerala se hain.",
+      "speech": "[excited] NASA astronaut अनिल मेनन, जिनके पापा Kerala से हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "jsc2025e067768",
+              "query": "Anil Menon portrait",
+              "label": "ANIL MENON"
+            },
+            {
+              "nasa_id": "iss075e0103073",
+              "query": "Anil Menon space station",
+              "label": "ISS, JULY SE"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur Monday ko station ka ek cooling pump mar gaya.",
+      "speech": "[serious] और Monday को station का एक cooling pump मर गया.",
+      "on_screen_text": "COOLING PUMP *DEAD*",
+      "visual": {
+        "backend": "nasa",
+        "query": "International Space Station radiators truss",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "cam",
+        "nasa_id": "0203029"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Yeh station ka AC hai, machines ki garmi phenkta hai.",
+      "speech": "यह station का AC है, machines की गर्मी फेंकता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "TUMHARA AC",
+            "who": "emoji",
+            "mood": "cool"
+          },
+          "b": {
+            "label": "STATION KA AC",
+            "query": "International Space Station radiators truss",
+            "nasa_id": "0203032"
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Toh chhutti cancel, Anil aur ek Canadian chale AC theek karne!",
+      "speech": "[excited] तो छुट्टी cancel, अनिल और एक Canadian चले AC ठीक करने!",
+      "on_screen_text": "AC REPAIR, *SPACE MEIN*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Joshua Kutryk spacewalk tethered",
+        "nasa_id": "iss075e0253261",
+        "fit": "cover",
+        "camera": "zoom_out"
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Saade chhe ghante, zehreele ammonia waale pipe ke saath.",
+      "speech": "साढ़े छह घंटे, ज़हरीले ammonia वाले pipe के साथ.",
+      "on_screen_text": "*6 GHANTE* 20 MIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Anil Menon conducts a spacewalk",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "comic",
+        "nasa_id": "iss075e0011437"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "AMMONIA",
+        "at": 0.45
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Lekin ek clamp aisa jam hua, khula hi nahi.",
+      "speech": "लेकिन एक clamp ऐसा jam हुआ, खुला ही नहीं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "angry",
+          "then": "dizzy",
+          "text": "JAM!",
+          "say": "Khul ja na!",
+          "bg": "grid"
+        }
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "normal",
+      "narration": "Pump wahin atka, shayad Saturday phir bahar jaana padega.",
+      "speech": "Pump वहीं अटका, शायद Saturday फिर बाहर जाना पड़ेगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Houston",
+          "who": "earth",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Clamp khula?"
+            },
+            {
+              "from": "me",
+              "text": "Nahi yaar, full jam"
+            },
+            {
+              "from": "them",
+              "text": "Saturday phir chalein?"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Ghabrao mat, doosra loop chalu, saaton log safe hain.",
+      "speech": "[calm] घबराओ मत, दूसरा loop चालू, सातों लोग safe हैं.",
+      "on_screen_text": "7 LOG *SAFE*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Expedition 75 official crew portrait",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "film",
+        "nasa_id": "iss075-s-002"
+      }
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Space mein bhi AC wala wahi bolta hai: 'Saturday aaunga.'",
+      "speech": "[sarcastic] Space में भी AC वाला वही बोलता है: 'Saturday आऊँगा.'",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "angry",
+              "say": "AC kab aayega?"
+            },
+            {
+              "who": "astronaut",
+              "mood": "smug",
+              "say": "Kal pakka, boss"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Christmas Pe Kerala Ka Beta Space Ke Bahar Kyun Latka? 🚀",
+    "instagram_caption": "Christmas pe Kerala ka ek beta space station ke bahar kyun latka? 🚀\n\nTum cake kha rahe the, aur woh saade chhe ghante zehreele pipes se lad raha tha. Twist: kaam ab bhi adhoora hai, aur reason bilkul tumhare ghar jaisa hai 💀\n\nUs dost ko bhejo jiska AC wala 'kal aaunga' bolke aaj tak nahi aaya 😂",
+    "description": "Christmas Eve spacewalk: Kerala-origin NASA astronaut Anil Menon ne space station ka cooling pump badalne ke liye spacewalk kiya.\nISS ka ek ammonia cooling pump Monday, 21 Dec ko band ho gaya, jisse do mein se ek cooling loop ruk gaya. Yeh loop electronics ki garmi radiators tak le jaata hai.\n24 Dec ko Anil Menon aur Canada ke Joshua Kutryk 6 ghante 20 minute bahar rahe; chaar mein se do ammonia lines khuli, par teesri line ka clamp jam ho gaya. NASA agla spacewalk plan kar raha hai (tentatively Saturday). Saat logon ka crew safe hai, doosra loop normal chal raha hai.\nSources: CBS News, France 24, Phys.org, NASA, Business Today, Onmanorama.",
+    "pinned_comment": "Hamare ghar ka AC wala 2 saal pehle 'kal aaunga' bolke gaya tha, ab bhi wait kar rahe hain 😭 Tumhara record kitne din ka hai?",
+    "hashtags": [
+      "#anilmenon",
+      "#spacewalk",
+      "#iss",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi",
+      "#shorts"
+    ],
+    "music_suggestion": "No verified India-only Reels audio chart for this week was found (only global lists like SocialPilot's Dec 2026 roundup). Option 1: 'These Words' - Natasha Bedingfield & Badger (peaking in SocialPilot's Dec 2-10, 2026 Reels list) at ~30%, upbeat, drop on the answer (scene 6). Option 2: a festive jazz 'Deck The Halls' version (same list) for the Christmas mood."
+  }
+}

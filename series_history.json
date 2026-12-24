@@ -1092,6 +1092,34 @@
       "format": "what_if",
       "duration_sec": 34.4,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 73,
+      "title": "Christmas Pe Kerala Ka Beta Space Ke Bahar Kyun Latka?",
+      "topic": "News: on Christmas Eve (Dec 24, 2026) NASA astronaut Anil Menon (born in Minneapolis; father from Ottapalam, Palakkad, Kerala; on the ISS since July 2026, Soyuz MS-29, Expedition 75) and Canadian astronaut Joshua Kutryk made an urgent spacewalk to replace an ammonia pump module that failed on Monday Dec 21 (~9:30 am Eastern) and shut down one of the station's two external ammonia cooling loops (the loops carry waste heat from electronics to radiators; ammonia is toxic). The spacewalk lasted 6 h 20 min; they freed two of four ammonia lines but a clamp on the third would not budge, so the failed pump is still in place. NASA is planning another spacewalk, tentatively Saturday Dec 26. The seven-person crew is safe and the other loop (Loop A) works normally.",
+      "hook": "Christmas pe Kerala ka ek beta space ke bahar kyun latka?",
+      "cliffhanger_question": "Tumhare ghar ka AC/geyser wala 'kal aaunga' bolke sabse zyada kitne din baad aaya tha?",
+      "summary": "News: on Christmas Eve 2026, Kerala-origin NASA astronaut Anil Menon and Canada's Joshua Kutryk did a 6 h 20 min spacewalk to replace the ISS cooling pump ('station ka AC') that died on Monday (answer mid-reel). Twist: a jammed clamp stopped the job, so the pump is still stuck and they may go out again Saturday; the crew is safe. Sting: even in space the AC wala says 'Saturday aaunga'.",
+      "script_file": "scripts/episode_73.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-24T22:40:04+00:00",
+      "angle": "news",
+      "format": "news_personal"
+    },
+    {
+      "episode_number": 74,
+      "title": "Planets New Year Manate Toh Sabse Dukhi Kaun Hota?",
+      "topic": "Sitcom, tied to New Year's Eve (one week away): if planets celebrated New Year (one orbit = one year), who would be saddest? Mercury's year is about 88 Earth days, so about 4 New Years per Earth year. Jupiter's year is about 11.86 Earth years (~12). Neptune's year is about 165 Earth years: discovered 23 Sept 1846, it completed its first orbit since discovery only on 12 July 2011 (NASA/Hubble 'anniversary' images). Twist: Pluto (discovered 18 Feb 1930, ~248-year orbit) has not completed a single orbit since discovery; that happens around 23 March 2178. Popular wrong guess: Pluto, because it was 'kicked out' of the planets in 2006.",
+      "hook": "Agar planets New Year manate, toh sabse dukhi kaun hota?",
+      "cliffhanger_question": "Tumhara 2026 wala New Year resolution kitne din chala tha? Sach bolna.",
+      "summary": "Sitcom: if planets celebrated New Year. Mercury parties 4 times a year (88-day year), Jupiter waits ~12 years, and the saddest is Neptune: a 165-year year, first New Year since discovery only in 2011 (answer mid-reel). Twist: Pluto, found in 1930, has not finished one orbit yet; its first New Year comes in 2178. Sting: and you can't keep one New Year resolution for three days.",
+      "script_file": "scripts/episode_74.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-24T22:40:04+00:00",
+      "angle": "evergreen",
+      "format": "sitcom"
     }
   ]
 }

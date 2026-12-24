@@ -1101,11 +1101,13 @@
       "cliffhanger_question": "Tumhare ghar ka AC/geyser wala 'kal aaunga' bolke sabse zyada kitne din baad aaya tha?",
       "summary": "News: on Christmas Eve 2026, Kerala-origin NASA astronaut Anil Menon and Canada's Joshua Kutryk did a 6 h 20 min spacewalk to replace the ISS cooling pump ('station ka AC') that died on Monday (answer mid-reel). Twist: a jammed clamp stopped the job, so the pump is still stuck and they may go out again Saturday; the crew is safe. Sting: even in space the AC wala says 'Saturday aaunga'.",
       "script_file": "scripts/episode_73.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_073_anil-menon-christmas-spacewalk.mp4",
+      "status": "rendered",
       "created_at": "2026-12-24T22:40:04+00:00",
       "angle": "news",
-      "format": "news_personal"
+      "format": "news_personal",
+      "duration_sec": 34.27,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 74,
@@ -1115,11 +1117,13 @@
       "cliffhanger_question": "Tumhara 2026 wala New Year resolution kitne din chala tha? Sach bolna.",
       "summary": "Sitcom: if planets celebrated New Year. Mercury parties 4 times a year (88-day year), Jupiter waits ~12 years, and the saddest is Neptune: a 165-year year, first New Year since discovery only in 2011 (answer mid-reel). Twist: Pluto, found in 1930, has not finished one orbit yet; its first New Year comes in 2178. Sting: and you can't keep one New Year resolution for three days.",
       "script_file": "scripts/episode_74.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_074_planets-ka-new-year.mp4",
+      "status": "rendered",
       "created_at": "2026-12-24T22:40:04+00:00",
       "angle": "evergreen",
-      "format": "sitcom"
+      "format": "sitcom",
+      "duration_sec": 36.7,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

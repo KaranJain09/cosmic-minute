@@ -1133,11 +1133,13 @@
       "cliffhanger_question": "Titan pe pankh lagake udne ka mauka mile, par wapas aane ki guarantee nahi: jaoge?",
       "summary": "Survival: on Saturn's moon Titan you would NOT pop without a spacesuit (air 1.5x Earth's pressure), but no oxygen and -179 C would knock you out in seconds (answer mid-reel). Twist: with only a mask and warm clothes you could walk there, and with strapped-on wings scientists say you could even fly; NASA's Dragonfly drone launches in 2028. Sting: Titan has orange haze too, so Delhi walon ko ghar jaisa lagega.",
       "script_file": "scripts/episode_75.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_075_titan-bina-suit-survival.mp4",
+      "status": "rendered",
       "created_at": "2026-12-25T22:43:07+00:00",
       "angle": "evergreen",
-      "format": "survival"
+      "format": "survival",
+      "duration_sec": 31.53,
+      "voice_engine": "elevenlabs"
     },
     {
       "episode_number": 76,
@@ -1147,11 +1149,13 @@
       "cliffhanger_question": "5 millisecond jawaani ke badle haddiyon ka 20 saal budhapa: deal karoge?",
       "summary": "Myth buster: does space keep you young? NASA's Twins Study: Scott Kelly's telomeres got longer during 340 days on the ISS and relativity slowed his clock, so yes, he came back younger than twin Mark... by 5 milliseconds, less than a blink (answer mid-reel). Twist: the telomeres went back to normal within months, and bones lose 1-1.5% a month, six months = ~20 years of bone ageing. Sting: tell the rishta aunty you are 5 ms younger.",
       "script_file": "scripts/episode_76.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_076_space-mein-jawaani-myth.mp4",
+      "status": "rendered",
       "created_at": "2026-12-25T22:43:07+00:00",
       "angle": "evergreen",
-      "format": "myth_buster"
+      "format": "myth_buster",
+      "duration_sec": 30.33,
+      "voice_engine": "elevenlabs"
     }
   ]
 }

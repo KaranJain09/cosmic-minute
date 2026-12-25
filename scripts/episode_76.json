@@ -1,0 +1,337 @@
+{
+  "episode_number": 76,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "Space Mein Rehne Se Kya Sach Mein Jawaan Rehte Ho?",
+  "slug": "space-mein-jawaani-myth",
+  "topic": "Myth buster: the viral idea that living in space keeps you young. NASA's Twins Study: Scott Kelly spent 340 days on the ISS (March 2015 - March 2016) while his identical twin Mark stayed on Earth. Scott's telomeres (the caps on chromosomes that shorten with age) unexpectedly got longer in space, but returned to about preflight length within months of landing, and scientists say this does not mean he got younger. Relativity: the ISS's speed (~28,000 km/h) slows its clocks slightly more than weaker gravity speeds them up, so Scott came back only about 5 milliseconds younger than he would otherwise be (Mark: 'I used to be 6 minutes older, now 6 minutes and 5 milliseconds'). A blink lasts about 100+ ms. Meanwhile microgravity makes astronauts lose 1-1.5% of bone density per month; a six-month stay is like almost 20 years of age-related bone loss on Earth (CSA TBone study).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/",
+    "https://www.asc-csa.gc.ca/eng/sciences/tbone.asp",
+    "https://www.space.com/33411-astronaut-scott-kelly-relativity-twin-brother-ages.html",
+    "https://www.livescience.com/65214-nasa-twin-study-mark-scott-kelly.html",
+    "https://www.technologyreview.com/2019/04/11/136104/the-first-study-of-a-twin-in-space-looks-like-good-news-for-a-trip-to-mars/",
+    "https://www.scientificamerican.com/article/tests-on-astronaut-and-twin-brother-highlight-spaceflights-human-impact/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Space mein rehne se kya sach mein jawaan rehte ho?",
+      "score": 21,
+      "note": "everyone has heard a version; personal (umar, looks); yes/no guess in the head"
+    },
+    {
+      "line": "NASA ne judwa bhai space bheja, kaun budha nikla?",
+      "score": 20,
+      "note": "great story bait but 'twin' angle needs setup"
+    },
+    {
+      "line": "Anti-aging ka sabse mehnga ilaaj: space?",
+      "score": 17,
+      "note": "funny but not a clear question"
+    },
+    {
+      "line": "Ek saal space mein rahoge toh kitne jawaan hoge?",
+      "score": 19,
+      "note": "invites a number guess; slightly long"
+    },
+    {
+      "line": "Astronaut space se jawaan lautte hain ya budhe?",
+      "score": 18,
+      "note": "clear but flat"
+    }
+  ],
+  "hook": "Space mein rehne se kya sach mein jawaan rehte ho?",
+  "title_card": "SACH YA JHOOTH?",
+  "hook_tag": "TWIST LAST MEIN",
+  "answer_scene": 6,
+  "cliffhanger_question": "5 millisecond jawaani ke badle haddiyon ka 20 saal budhapa: deal karoge?",
+  "summary": "Myth buster: does space keep you young? NASA's Twins Study: Scott Kelly's telomeres got longer during 340 days on the ISS and relativity slowed his clock, so yes, he came back younger than twin Mark... by 5 milliseconds, less than a blink (answer mid-reel). Twist: the telomeres went back to normal within months, and bones lose 1-1.5% a month, six months = ~20 years of bone ageing. Sting: tell the rishta aunty you are 5 ms younger.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Space mein rehne se kya sach mein jawaan rehte ho?",
+      "speech": "[curious] Space में रहने से क्या सच में जवान रहते हो?",
+      "on_screen_text": "UMAR *RUK JAATI?*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Scott Kelly selfie Cupola Earth",
+        "nasa_id": "iss044e011632",
+        "fit": "cover",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "NASA ne yeh test kiya, judwa bhaiyon pe.",
+      "speech": "NASA ने यह test किया, जुड़वा भाइयों पे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "201503260005HQ",
+              "query": "Scott Kelly and identical twin brother Mark Kelly",
+              "label": "SCOTT + MARK"
+            },
+            {
+              "nasa_id": "jsc2011e026383",
+              "query": "Scott Kelly reunited with twin brother Mark",
+              "label": "SAME TO SAME"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Scott saal bhar space mein, Mark Earth pe.",
+      "speech": "[excited] Scott साल भर space में, Mark Earth पे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "SCOTT: 340 DIN SPACE",
+            "nasa_id": "iss043e198418",
+            "query": "Scott Kelly space station 2015"
+          },
+          "b": {
+            "label": "MARK: EARTH PE",
+            "nasa_id": "201503260024HQ",
+            "query": "Mark Kelly fist pumps twin brother through glass"
+          }
+        }
+      },
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Space mein Scott ke telomeres lambe ho gaye!",
+      "speech": "Space में Scott के telomeres लंबे हो गए!",
+      "on_screen_text": "*JAWAANI* WALA DNA SIGN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Scott Kelly Twins Study flu shot",
+        "nasa_id": "iss045e028258",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "tv"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "WAIT WHAT",
+        "at": 0.45
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Upar se speed pe time slow chalta hai.",
+      "speech": "[excited] ऊपर से speed पे time slow चलता है.",
+      "on_screen_text": "*28000* KM/H",
+      "visual": {
+        "backend": "nasa",
+        "query": "Star trails and city lights streak as the International Space Station orbits",
+        "nasa_id": "iss074e0319988",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "duotone",
+        "style": {
+          "motion": "count"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "excited",
+      "narration": "Toh Scott bhai se jawaan nikla, poore paanch millisecond!",
+      "speech": "[playful] तो Scott भाई से जवान निकला, पूरे पाँच millisecond!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "smug",
+          "then": "laugh",
+          "text": "5 MS JAWAAN",
+          "say": "Glow up!",
+          "bg": "rays"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Itne mein palak bhi nahi jhapakti.",
+      "speech": "इतने में पलक भी नहीं झपकती.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "MILLISECOND",
+          "unit": "ms",
+          "items": [
+            {
+              "label": "SCOTT KI JAWAANI",
+              "value": 5
+            },
+            {
+              "label": "EK PALAK",
+              "value": 100
+            }
+          ]
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Par telomeres? Earth pe kuch mahine mein wapas normal.",
+      "speech": "[serious] पर telomeres? Earth पे कुछ महीने में वापस normal.",
+      "on_screen_text": "JAWAANI *CANCEL*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Soyuz spacecraft lands Kazakhstan",
+        "nasa_id": "201103160001HQ",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "film"
+      },
+      "transition": "glitch",
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Ulta, haddiyan har mahine ek percent ghisti hain.",
+      "speech": "उल्टा, हड्डियाँ हर महीने एक percent घिसती हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "3:40",
+          "query": "astronaut jogs on treadmill space station",
+          "nasa_id": "iss074e0792349",
+          "notes": [
+            {
+              "app": "YOUR BONES",
+              "title": "Density -1% is mahine",
+              "body": "Phir se?"
+            },
+            {
+              "app": "YOUR BONES",
+              "title": "Density -1.5%",
+              "body": "Doodh pi lo yaar"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Chhe mahine mein bees saal jitna haddi budhapa!",
+      "speech": "छह महीने में बीस साल जितना हड्डी बुढ़ापा!",
+      "on_screen_text": "6 MAHINE = *20 SAAL*",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut exercises on the ARED space station",
+        "nasa_id": "iss034e026550",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "cam"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "BUDHAPA",
+        "at": 0.5
+      },
+      "sfx": "boom"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Rishta aunty umar poochhe, toh bolna: paanch millisecond kam.",
+      "speech": "[sarcastic] रिश्ता आंटी उमर पूछे, तो बोलना: पाँच millisecond कम.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "smug",
+              "say": "Umar kya hai beta?"
+            },
+            {
+              "who": "astronaut",
+              "mood": "cool",
+              "say": "5 ms kam, aunty"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Space Mein Rehne Se Kya Sach Mein Jawaan Rehte Ho? 👀",
+    "instagram_caption": "Space mein rehne se kya sach mein jawaan rehte ho? 👀\n\nNASA ne judwa bhaiyon pe test kiya, aur jawab haan bhi hai... par kitna jawaan, woh sunke hasi aa jayegi. Aur asli keemat? Haddiyan bharti hain 💀\n\nUs dost ko bhejo jo har mahine naya anti-aging serum try karta hai 😂",
+    "description": "Space aur jawaani: NASA Twins Study mein Scott Kelly 340 din space station pe rahe, judwa bhai Mark Earth pe.\nSpace mein Scott ke telomeres (umar ke saath chhote hone wale DNA caps) lambe hue, par landing ke kuch mahine mein wapas normal ho gaye. Relativity ki wajah se Scott sirf lagbhag 5 millisecond jawaan lautein.\nUlta, microgravity mein haddiyon ki density har mahine 1-1.5% ghatti hai: chhe mahine space = Earth pe lagbhag 20 saal ka bone loss (CSA TBone study).\nSources: NASA, Canadian Space Agency, Space.com, Live Science, MIT Technology Review, Scientific American.",
+    "pinned_comment": "Main toh 5 millisecond ke liye bhi chala jaata, haddiyan baad mein dekh lenge 😭 Tum 20 saal ki haddiyon ke badle 5 ms ki jawaani loge? Sach bolna",
+    "hashtags": [
+      "#scottkelly",
+      "#twinsstudy",
+      "#aging",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No India-only Reels audio chart for this week was found. Option 1: 'My Coffee Sounded Weird This Morning' audio gag beat (New Engen's December 2026 pick) style comedic build at ~30%, drop on the 5 ms answer (scene 6). Option 2: 'These Words' - Natasha Bedingfield (peaking in SocialPilot's December 2026 Reels list), upbeat."
+  }
+}

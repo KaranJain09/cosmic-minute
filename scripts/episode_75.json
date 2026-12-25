@@ -1,0 +1,330 @@
+{
+  "episode_number": 75,
+  "series_title": "cosmic_lifeee",
+  "format": "survival",
+  "title": "Saturn Ke Chaand Pe Bina Suit Kitni Der Jiyoge?",
+  "slug": "titan-bina-suit-survival",
+  "topic": "Survival: standing on Saturn's moon Titan without a spacesuit. Titan's surface pressure is about 1.5 times Earth's (like being ~5 m under water in a pool) and its air is denser than ours, so unlike on Mars or the Moon you would not swell up or have body fluids boil. But the air is mostly nitrogen with some methane and no oxygen, and the surface is about -179 C, so without a mask you would pass out within seconds and die soon after. With only an oxygen mask and heavily insulated clothes (no pressure suit) you could walk around: the only place in the solar system beyond Earth like that. With gravity about 1/7 of Earth's and dense air, scientists calculate a person with strapped-on wings could fly (Planetary Society; physics estimate, not a test). NASA's Dragonfly rotorcraft is set to launch in 2028 to fly on Titan. Titan is wrapped in a thick orange haze, tied to this week's dense fog in Delhi (flights cancelled Dec 23-24, 2026).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan",
+    "https://www.planetary.org/worlds/titan",
+    "https://science.nasa.gov/saturn/moons/titan",
+    "https://science.nasa.gov/wp-content/uploads/2026/09/dragonfly-factsheet-09102026a.pdf",
+    "https://isdc.nss.org/wp-content/uploads/2024/07/ISDC-2024-LIS-1001-DijouxLee-TitanSuit-FINAL.pdf",
+    "https://www.universetoday.com/articles/environmental-factors-for-humans-standing-on-titan",
+    "https://thefederal.com/category/business/delhi-fog-airlines-cancel-70-flights-267280"
+  ],
+  "trends": [
+    {
+      "what": "Dense fog in Delhi this week: dozens of flights cancelled at Delhi airport on Dec 23-24, 2026, plus the cold wave",
+      "source": "https://thefederal.com/category/business/delhi-fog-airlines-cancel-70-flights-267280"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Saturn ke chaand pe bina suit utre, kitni der jiyoge?",
+      "score": 21,
+      "note": "survival question, viewer guesses 'zero second'; 'Saturn ka chaand' is mysterious"
+    },
+    {
+      "line": "Solar system mein kahan bina space suit ke zinda bachoge?",
+      "score": 20,
+      "note": "good guess bait, but answer 'kahin nahi' kills curiosity"
+    },
+    {
+      "line": "Ek chaand jahan tum ud sakte ho, kaunsa?",
+      "score": 18,
+      "note": "gives the twist away in second 1"
+    },
+    {
+      "line": "Titan pe bina suit tum kitne second tikoge?",
+      "score": 16,
+      "note": "'Titan' means nothing to most viewers"
+    },
+    {
+      "line": "Delhi se bhi zyada dhundh wali jagah kahan hai?",
+      "score": 15,
+      "note": "funny but not a survival question, weak stakes"
+    }
+  ],
+  "hook": "Saturn ke chaand pe bina suit utre, kitni der jiyoge?",
+  "title_card": "KITNI DER?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 7,
+  "cliffhanger_question": "Titan pe pankh lagake udne ka mauka mile, par wapas aane ki guarantee nahi: jaoge?",
+  "summary": "Survival: on Saturn's moon Titan you would NOT pop without a spacesuit (air 1.5x Earth's pressure), but no oxygen and -179 C would knock you out in seconds (answer mid-reel). Twist: with only a mask and warm clothes you could walk there, and with strapped-on wings scientists say you could even fly; NASA's Dragonfly drone launches in 2028. Sting: Titan has orange haze too, so Delhi walon ko ghar jaisa lagega.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 5,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Saturn ke chaand pe bina suit utre, kitni der jiyoge?",
+      "speech": "[curious] Saturn के चाँद पे बिना suit उतरे, कितनी देर जियोगे?",
+      "on_screen_text": "*SATURN* KA CHAAND",
+      "visual": {
+        "backend": "nasa",
+        "query": "Titan Cassini natural color",
+        "nasa_id": "PIA14602",
+        "fit": "contain",
+        "camera": "zoom_in"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Log bolenge, turant phat jaoge.",
+      "speech": "लोग बोलेंगे, तुरंत फट जाओगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "scared",
+          "text": "PHAT JAAUNGA?",
+          "say": "Suit kahan hai?!",
+          "bg": "comic"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Par Titan pe hawa Earth se bhi ghani hai.",
+      "speech": "[excited] पर Titan पे हवा Earth से भी घनी है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "nasa_id": "PIA21902",
+          "query": "Titan haze layers Cassini",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "label": "TITAN KI HAWA"
+        }
+      },
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Toh na phatoge, na khoon ubalega.",
+      "speech": "तो ना फटोगे, ना खून उबलेगा.",
+      "on_screen_text": "PRESSURE *1.5x* EARTH",
+      "visual": {
+        "backend": "nasa",
+        "query": "Titan polar vortex color",
+        "nasa_id": "PIA14925",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "phone"
+      }
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Problem? Oxygen zero, thand minus ek sau unyaasi degree.",
+      "speech": "[serious] Problem? Oxygen zero, ठंड माइनस एक सौ उन्यासी degree.",
+      "on_screen_text": "OXYGEN *0%*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Titan south polar vortex",
+        "nasa_id": "PIA14919",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "cam"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "-179",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Iske aage Delhi ki sardi garmi lagegi.",
+      "speech": "[playful] इसके आगे Delhi की सर्दी गर्मी लगेगी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "6:02",
+          "query": "Titan Cassini natural color",
+          "nasa_id": "PIA06230",
+          "notes": [
+            {
+              "app": "IMD DELHI",
+              "title": "Cold wave alert",
+              "body": "Rajai se bahar mat niklo"
+            },
+            {
+              "app": "TITAN WEATHER",
+              "title": "Aaj: minus 179, oxygen 0%",
+              "body": "Rajai se kaam nahi chalega"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 7,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Bina mask, kuch second mein behosh, phir khel khatam.",
+      "speech": "बिना mask, कुछ second में बेहोश, फिर खेल खत्म.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "shock",
+          "then": "dizzy",
+          "text": "BEHOSH!",
+          "say": "Saans kahan hai?",
+          "bg": "stars"
+        }
+      },
+      "transition": "flash",
+      "sfx": "boom"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "curious",
+      "narration": "Par sirf mask aur jacket pehno, aur aaraam se ghoomo.",
+      "speech": "[curious] पर सिर्फ mask और jacket पहनो, और आराम से घूमो.",
+      "on_screen_text": "PRESSURE SUIT? *NAHI*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Titan's Rimmed Lakes artist's concept",
+        "nasa_id": "PIA23172",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "duotone"
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "excited",
+      "narration": "Aur scientists kehte hain, haathon pe pankh baandho, toh udoge!",
+      "speech": "[excited] और scientists कहते हैं, हाथों पे पंख बाँधो, तो उड़ोगे!",
+      "on_screen_text": "*PANKH* = FLIGHT",
+      "visual": {
+        "backend": "nasa",
+        "query": "Titan surface artist concept dust storm",
+        "nasa_id": "PIA22482",
+        "fit": "cover",
+        "camera": "pan_right",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "UDO!",
+        "at": 0.5
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Isiliye NASA 2028 mein wahan udne wala drone bhejega.",
+      "speech": "इसीलिए NASA दो हज़ार अट्ठाईस में वहाँ उड़ने वाला drone भेजेगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "nasa_id": "NHQ202603240069",
+              "query": "model of the Dragonfly rotorcraft",
+              "label": "NASA DRAGONFLY"
+            },
+            {
+              "nasa_id": "PIA06230",
+              "query": "Titan natural color",
+              "label": "LAUNCH 2028"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Wahan bhi orange dhundh hai. Delhi walo, ghar jaisa lagega.",
+      "speech": "[sarcastic] वहाँ भी orange धुंध है. Delhi वालो, घर जैसा लगेगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "query": "Titan haze Cassini",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "cool",
+              "say": "Dhundh? Ghar jaisa"
+            },
+            {
+              "who": "earth",
+              "mood": "laugh",
+              "say": "Flight cancel?"
+            }
+          ],
+          "bg": "photo"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Saturn Ke Chaand Pe Bina Suit Kitni Der Jiyoge? 🪐",
+    "instagram_caption": "Saturn ke chaand pe bina space suit utre, toh kitni der jiyoge? 🪐\n\nJawab sunke lagega game over, par twist yeh hai ki wahan tum ud bhi sakte ho. Aur mausam? Delhi walon ko ghar ki yaad aayegi 😂\n\nUs dost ko bhejo jo sardi mein bhi bolta hai 'mujhe thand nahi lagti' 🥶",
+    "description": "Titan, Saturn ka sabse bada chaand: akeli jagah jahan bina pressure suit ke khade ho sakte ho.\nTitan ki hawa ka pressure Earth se lagbhag dedh guna hai, isliye body phoolegi nahi. Par hawa mein oxygen nahi (zyadatar nitrogen + methane) aur temperature lagbhag -179 C hai, isliye bina mask kuch hi second mein behosh.\nGravity Earth ki lagbhag 1/7 aur hawa ghani: scientists (Planetary Society) ka calculation hai ki pankh lagakar insaan ud sakta hai. NASA ka Dragonfly rotorcraft 2028 mein launch hoga.\nSources: Planetary Society, NASA Science, NASA Dragonfly factsheet, ISDC 2024 Titan suit paper.",
+    "pinned_comment": "Maine socha tha Titan pe bhi turant phat jaate 💀 Pankh lagake udne ka chance mile, par wapas aane ki guarantee nahi... tum jaoge? Main toh pakka jaata 😂",
+    "hashtags": [
+      "#titan",
+      "#saturn",
+      "#survival",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No India-only Reels audio chart for this week was found. Option 1: 'Three Hand Jack' - Brian Withycombe (rising in SocialPilot's December 2026 Reels list) at ~30%, suspense build with the drop on the answer (scene 7). Option 2: 'December Magic' - Peaceful Reveries (fast-rising cozy instrumental, same list) for a calmer, wintry feel."
+  }
+}

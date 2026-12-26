@@ -1,0 +1,357 @@
+{
+  "episode_number": 77,
+  "series_title": "cosmic_lifeee",
+  "format": "price_tag",
+  "title": "Astronaut Ka Ek Spacesuit Kitne Ka Hota Hai?",
+  "slug": "spacesuit-ki-keemat",
+  "topic": "Price tag: what one NASA spacewalk suit (EMU, Extravehicular Mobility Unit) costs. The EMU's backpack (Primary Life Support System) carries oxygen, cooling, power and radio: a personal spaceship. First built around 1974, each suit reportedly cost about $15-22 million then; inflation-adjusted estimates for today are roughly $100-150 million (Starlust cites ~$150M), i.e. very roughly Rs 1,000 crore per suit (estimate, flagged as 'andaza' in narration), more than Chandrayaan-3's whole Rs 615 crore mission and far above this month's IPL 2027 auction record (Matheesha Pathirana, Rs 28 crore to Mumbai Indians). NASA's OIG calls the EMU a ~50-year-old design (1970s) that has far outlived its 15-year design life. This week (Dec 24 and Dec 27, 2026) Anil Menon and Joshua Kutryk used these suits on spacewalks to replace a failed ISS ammonia pump. Twist: under the suit astronauts wear an adult diaper, NASA's Maximum Absorbency Garment, because spacewalks last up to about 8 hours.",
+  "angle": "evergreen",
+  "sources": [
+    "https://starlust.org/how-much-does-a-spacesuit-cost/",
+    "https://en.wikipedia.org/wiki/Extravehicular_Mobility_Unit",
+    "https://oig.nasa.gov/news/managing-the-growing-safety-risks-of-nasas-50-year-old-spacesuit-design/",
+    "https://oig.nasa.gov/docs/IG-17-018.pdf",
+    "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html",
+    "https://khelnow.com/cricket/most-expensive-players-ipl-2027-auction-202612",
+    "https://www.space.com/astronauts-wear-diapers-on-spacewalks.html",
+    "https://airandspace.si.edu/collection-objects/underwear-disposable-absorbent-mag/nasm_A20100119000",
+    "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+    "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html"
+  ],
+  "trends": [
+    {
+      "what": "IPL 2027 auction (Dec 2026): Matheesha Pathirana becomes the most expensive IPL player ever at Rs 28 crore",
+      "source": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Astronaut ka ek spacesuit kitne ka hota hai? Guess karo.",
+      "score": 21,
+      "note": "everyone has a guess (lakhs? crore?), the real number is absurd"
+    },
+    {
+      "line": "Jo suit pehenke astronaut bahar nikalte hain, uski keemat kitni?",
+      "score": 19,
+      "note": "good, but longer and less punchy"
+    },
+    {
+      "line": "Pathirana 28 crore ka, NASA ka suit kitne ka?",
+      "score": 18,
+      "note": "topical but cricket in the hook may confuse non-fans"
+    },
+    {
+      "line": "Duniya ka sabse mehenga kapda kaunsa hai?",
+      "score": 17,
+      "note": "curious, but too vague and close to reel 71's 'sabse mehngi cheez'"
+    },
+    {
+      "line": "Space mein diaper kyun pehente hain astronauts?",
+      "score": 15,
+      "note": "funny, but wastes the twist"
+    }
+  ],
+  "hook": "Astronaut ka spacesuit kitne ka hota hai? Guess karo.",
+  "title_card": "KITNE KA?",
+  "hook_tag": "ANSWER BEECH MEIN",
+  "answer_scene": 7,
+  "cliffhanger_question": "Hazaar crore ka suit free mile, par 8 ghante diaper mein rehna padega: deal karoge?",
+  "summary": "Price tag: a NASA spacewalk suit, a 'mini spaceship' with oxygen, cooling and radio in the backpack, is estimated at about Rs 1,000 crore in today's money (answer mid-reel), more than the whole Chandrayaan-3 mission and miles above IPL's Rs 28 crore record. Twist: the design is ~50 years old, it was used this week for the ISS pump repair, and astronauts wear an adult diaper inside. Sting: 'Hazaar crore ka suit, andar diaper. Ameeri ho toh aisi.'",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Astronaut ka spacesuit kitne ka hota hai? Guess karo.",
+      "speech": "[curious] Astronaut का spacesuit कितने का होता है? Guess करो.",
+      "on_screen_text": "*SPACESUIT* KI PRICE",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk space station Earth",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "iss059e002710"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Ek iPhone jitna? Bill bhi nahi chhapega.",
+      "speech": "एक iPhone जितना? Bill भी नहीं छपेगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "spacesuit ki price",
+          "suggest": [
+            "spacesuit ki price EMI pe",
+            "spacesuit ki price Diwali sale mein",
+            "spacesuit ki price kidney mein kitni"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Mumbai ka flat? Chhota pad gaya.",
+      "speech": "[playful] Mumbai का flat? छोटा पड़ गया.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "smug",
+          "then": "shock",
+          "text": "2BHK? CUTE",
+          "say": "Aur zero lagao",
+          "bg": "comic"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "IPL ka naya record, Pathirana ke 28 crore?",
+      "speech": "IPL का नया record, Pathirana के अट्ठाईस करोड़?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "NASA Accounts",
+          "who": "astronaut",
+          "status": "online",
+          "messages": [
+            {
+              "from": "me",
+              "text": "Suit 28 crore ka hai?"
+            },
+            {
+              "from": "them",
+              "text": "Haha. Cute."
+            },
+            {
+              "from": "them",
+              "text": "Itna toh sirf AC ka hai"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Woh bhi chillar. Yeh suit ek chhota spaceship hai.",
+      "speech": "वो भी चिल्लर. ये suit एक छोटा spaceship है.",
+      "on_screen_text": "CHALTA FIRTA *SPACESHIP*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Extravehicular Mobility Unit spacesuit",
+        "fit": "cover",
+        "camera": "pan_up",
+        "look": "phone",
+        "nasa_id": "jsc2025e044433"
+      }
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Oxygen, AC, radio, sab backpack mein.",
+      "speech": "[curious] Oxygen, AC, radio, सब backpack में.",
+      "on_screen_text": "*OXYGEN* + AC + RADIO",
+      "visual": {
+        "backend": "nasa",
+        "query": "spacewalk astronaut Earth below",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "nasa_id": "iss061e065379"
+      }
+    },
+    {
+      "id": 7,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Andaza hai, aaj ke hisaab se lagbhag hazaar crore!",
+      "speech": "अंदाज़ा है, आज के हिसाब से लगभग हज़ार करोड़!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "CRORE RUPAYE",
+          "unit": "crore",
+          "items": [
+            {
+              "label": "MUMBAI FLAT",
+              "value": 3
+            },
+            {
+              "label": "PATHIRANA",
+              "value": 28
+            },
+            {
+              "label": "CHANDRAYAAN-3",
+              "value": 615
+            },
+            {
+              "label": "EK SPACESUIT",
+              "value": 1000
+            }
+          ]
+        }
+      },
+      "transition": "flash",
+      "sfx": "boom"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Poore Chandrayaan-3 mission se bhi mehenga.",
+      "speech": "[excited] पूरे Chandrayaan-3 mission से भी महंगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "moon",
+              "mood": "angry",
+              "say": "Main 615 crore ka?"
+            },
+            {
+              "who": "astronaut",
+              "mood": "cool",
+              "say": "Sorry ISRO"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Aur design? Pachaas saal purana.",
+      "speech": "[serious] और design? पचास साल पुराना.",
+      "on_screen_text": "DESIGN: *1970s*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Bruce McCandless EVA 1984",
+        "fit": "cover",
+        "camera": "pan_left",
+        "look": "tv",
+        "nasa_id": "S84-27562"
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Isi hafte ISS repair mein yahi suit chale.",
+      "speech": "इसी हफ्ते ISS repair में यही suit चले.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "spacewalk space station truss repair",
+        "fit": "cover",
+        "camera": "pan_right",
+        "look": "film",
+        "nasa_id": "iss061e058236"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "LIVE",
+        "at": 0.4
+      }
+    },
+    {
+      "id": 11,
+      "role": "twist",
+      "delivery": "curious",
+      "narration": "Par asli twist? Andar astronaut diaper pehenta hai.",
+      "speech": "[curious] पर असली twist? अंदर astronaut diaper पहनता है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "shock",
+          "then": "laugh",
+          "text": "PAMPERS?!",
+          "say": "8 ghante ka kaam",
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 12,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Hazaar crore ka suit, andar diaper. Ameeri ho toh aisi.",
+      "speech": "[sarcastic] हज़ार करोड़ का suit, अंदर diaper. अमीरी हो तो ऐसी.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut spacewalk selfie visor reflection",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "look": "duotone",
+        "nasa_id": "iss072e575164"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "RICH",
+        "at": 0.3
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Astronaut Ka Spacesuit Kitne Ka Hota Hai? Guess Karo 😳",
+    "instagram_caption": "Astronaut ka ek spacesuit kitne ka hota hai? Guess karo 😳\n\nHint: IPL ka 28 crore wala record iske aage chillar hai. Aur andar ka twist sunke hasi nahi rukegi 😂\n\nUs dost ko bhejo jo naye sneakers pe 10 hazaar uda ke bolta hai 'quality ke liye paisa lagta hai' 👟",
+    "description": "Astronaut spacesuit ki keemat: NASA ka EMU (Extravehicular Mobility Unit) ek chalta-phirta spaceship hai.\nBackpack (Primary Life Support System) mein oxygen, cooling, battery aur radio. 1974 ke aas-paas ek suit lagbhag 15-22 million dollar ka tha; aaj ke hisaab se andaza 100-150 million dollar (lagbhag hazaar crore rupaye se zyada), Chandrayaan-3 ke 615 crore se bhi zyada.\nNASA OIG ke mutabik design 1970s ka hai. Spacewalk 8 ghante tak chal sakta hai, isliye andar Maximum Absorbency Garment (adult diaper) pehente hain.\nSources: NASA OIG (IG-17-018, 50-year-old spacesuit design), Smithsonian Air and Space Museum, Space.com, Starlust, Business Standard (IPL 2027 auction).",
+    "pinned_comment": "Main toh sochta tha 50 lakh max hoga 💀 Sach batao, tumhara guess kitna tha? Jiska sabse paas tha woh asli NASA wala hai 😂",
+    "hashtags": [
+      "#spacesuit",
+      "#astronaut",
+      "#spacewalk",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No dated India-only Reels audio chart for this week was found. Option 1: a ticking 'cash register / money count' suspense instrumental from the Instagram audio library at ~30%, drop on the answer (scene 7). Option 2: 'Three Hand Jack' - Brian Withycombe (used on recent reels, rising in December Reels lists) for a cheeky build."
+  }
+}

@@ -1156,6 +1156,34 @@
       "format": "myth_buster",
       "duration_sec": 30.33,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 77,
+      "title": "Astronaut Ka Ek Spacesuit Kitne Ka Hota Hai?",
+      "topic": "Price tag: what one NASA spacewalk suit (EMU, Extravehicular Mobility Unit) costs. The EMU's backpack (Primary Life Support System) carries oxygen, cooling, power and radio: a personal spaceship. First built around 1974, each suit reportedly cost about $15-22 million then; inflation-adjusted estimates for today are roughly $100-150 million (Starlust cites ~$150M), i.e. very roughly Rs 1,000 crore per suit (estimate, flagged as 'andaza' in narration), more than Chandrayaan-3's whole Rs 615 crore mission and far above this month's IPL 2027 auction record (Matheesha Pathirana, Rs 28 crore to Mumbai Indians). NASA's OIG calls the EMU a ~50-year-old design (1970s) that has far outlived its 15-year design life. This week (Dec 24 and Dec 27, 2026) Anil Menon and Joshua Kutryk used these suits on spacewalks to replace a failed ISS ammonia pump. Twist: under the suit astronauts wear an adult diaper, NASA's Maximum Absorbency Garment, because spacewalks last up to about 8 hours.",
+      "hook": "Astronaut ka spacesuit kitne ka hota hai? Guess karo.",
+      "cliffhanger_question": "Hazaar crore ka suit free mile, par 8 ghante diaper mein rehna padega: deal karoge?",
+      "summary": "Price tag: a NASA spacewalk suit, a 'mini spaceship' with oxygen, cooling and radio in the backpack, is estimated at about Rs 1,000 crore in today's money (answer mid-reel), more than the whole Chandrayaan-3 mission and miles above IPL's Rs 28 crore record. Twist: the design is ~50 years old, it was used this week for the ISS pump repair, and astronauts wear an adult diaper inside. Sting: 'Hazaar crore ka suit, andar diaper. Ameeri ho toh aisi.'",
+      "script_file": "scripts/episode_77.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-26T22:34:00Z",
+      "angle": "evergreen",
+      "format": "price_tag"
+    },
+    {
+      "episode_number": 78,
+      "title": "Sardi Mein Sooraj Door Hai Ya Sabse Paas?",
+      "topic": "Event + guess: Earth reaches perihelion, its closest point to the Sun for the year, on 3 January 2027 at about 02:33 UTC (about 8:03 AM IST), at about 147.1 million km (0.9833 AU), about 5 million km closer than at aphelion in early July (~152.1 million km); the Sun delivers almost 7% more energy than in July. Most people guess the Sun is far away in winter. Proof it is not distance: Australia (southern hemisphere) is in summer right now; the Boxing Day Test (Australia v New Zealand, MCG, from 26 Dec 2026) is played in summer heat. The real cause is Earth's ~23.5 degree axial tilt: in December the northern hemisphere leans away from the Sun, so sunlight hits at a slant and days are short. Twist: near perihelion Earth moves fastest in its orbit (about 30.3 km/s vs about 29.3 km/s in July), so northern winter is the shortest season (~89 days vs ~93-94 for summer). Earlier reel 38 covered the solstice; this reel is about the perihelion date and the short-winter twist.",
+      "hook": "Sardi mein Sooraj humse door hai ya sabse paas?",
+      "cliffhanger_question": "Tumhare ghar mein sardi mein kaun sabse pehle rajai mein ghus jaata hai, aur kab se?",
+      "summary": "Guess: is the Sun far or near this winter? Most say far, but Australia is sweating through the Boxing Day Test right now, and on 3 January 2027 Earth is at its closest to the Sun for the year (answer mid-reel), ~5 million km closer than in July with ~7% stronger sunlight. The real cause of winter is Earth's 23.5 degree tilt. Twist: near the Sun Earth moves fastest, so winter is the shortest season (~89 days). Sting: the Sun came for a hug, Earth is the one showing attitude.",
+      "script_file": "scripts/episode_78.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-26T22:34:00Z",
+      "angle": "event",
+      "format": "guess"
     }
   ]
 }

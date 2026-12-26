@@ -1,0 +1,342 @@
+{
+  "episode_number": 78,
+  "series_title": "cosmic_lifeee",
+  "format": "guess",
+  "title": "Sardi Mein Sooraj Door Hai Ya Sabse Paas?",
+  "slug": "sardi-mein-sooraj-sabse-paas",
+  "topic": "Event + guess: Earth reaches perihelion, its closest point to the Sun for the year, on 3 January 2027 at about 02:33 UTC (about 8:03 AM IST), at about 147.1 million km (0.9833 AU), about 5 million km closer than at aphelion in early July (~152.1 million km); the Sun delivers almost 7% more energy than in July. Most people guess the Sun is far away in winter. Proof it is not distance: Australia (southern hemisphere) is in summer right now; the Boxing Day Test (Australia v New Zealand, MCG, from 26 Dec 2026) is played in summer heat. The real cause is Earth's ~23.5 degree axial tilt: in December the northern hemisphere leans away from the Sun, so sunlight hits at a slant and days are short. Twist: near perihelion Earth moves fastest in its orbit (about 30.3 km/s vs about 29.3 km/s in July), so northern winter is the shortest season (~89 days vs ~93-94 for summer). Earlier reel 38 covered the solstice; this reel is about the perihelion date and the short-winter twist.",
+  "angle": "event",
+  "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://www.farmersalmanac.com/aphelion-and-perihelion",
+    "https://www.sterngucker.de/en/perihelion-and-aphelion/",
+    "https://aa.usno.navy.mil/faq/seasons_orbit",
+    "https://www.earthdate.org/node/471",
+    "https://stardate.org/podcast/2024-01-02",
+    "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026",
+    "https://www.premier.vic.gov.au/melbourne-takes-centre-stage-iconic-test"
+  ],
+  "trends": [
+    {
+      "what": "Boxing Day Test, Australia v New Zealand at the MCG, starting 26 Dec 2026 (Australian summer), plus the north India cold wave",
+      "source": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026"
+    }
+  ],
+  "hook_options": [
+    {
+      "line": "Sardi mein Sooraj humse door hai ya sabse paas?",
+      "score": 22,
+      "note": "almost everyone guesses 'door', the answer flips a belief they hold; personal (cold right now)"
+    },
+    {
+      "line": "Itni thand kyun? Sooraj kahin door chala gaya kya?",
+      "score": 19,
+      "note": "relatable, but less of a clean guess"
+    },
+    {
+      "line": "3 January ko Sooraj ke saath kya hone wala hai?",
+      "score": 17,
+      "note": "mysterious, but feels like clickbait and low stakes"
+    },
+    {
+      "line": "Saal ka sabse chhota mausam kaunsa hai? Guess karo.",
+      "score": 16,
+      "note": "nice twist, but weaker stop power as the opener"
+    },
+    {
+      "line": "Australia mein December mein garmi kyun hoti hai?",
+      "score": 14,
+      "note": "geography-class vibe"
+    }
+  ],
+  "hook": "Sardi mein Sooraj humse door hai ya sabse paas?",
+  "title_card": "DOOR YA PAAS?",
+  "hook_tag": "90% LOG GALAT",
+  "answer_scene": 5,
+  "cliffhanger_question": "Tumhare ghar mein sardi mein kaun sabse pehle rajai mein ghus jaata hai, aur kab se?",
+  "summary": "Guess: is the Sun far or near this winter? Most say far, but Australia is sweating through the Boxing Day Test right now, and on 3 January 2027 Earth is at its closest to the Sun for the year (answer mid-reel), ~5 million km closer than in July with ~7% stronger sunlight. The real cause of winter is Earth's 23.5 degree tilt. Twist: near the Sun Earth moves fastest, so winter is the shortest season (~89 days). Sting: the Sun came for a hug, Earth is the one showing attitude.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Sardi mein Sooraj humse door hai ya sabse paas?",
+      "speech": "[curious] सर्दी में सूरज हमसे दूर है या सबसे पास?",
+      "on_screen_text": "*DOOR* YA *PAAS*",
+      "visual": {
+        "backend": "nasa",
+        "query": "Sun full disk SDO",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "nasa_id": "GSFC_20171208_Archive_e001770"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Sab bolenge door, tabhi toh thand.",
+      "speech": "सब बोलेंगे दूर, तभी तो ठंड.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "earth",
+          "mood": "scared",
+          "text": "THAND!",
+          "say": "Sooraj kahan gaya?",
+          "bg": "stars"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Par Australia mein abhi sunscreen laga ke Test khel rahe hain.",
+      "speech": "[excited] पर Australia में अभी sunscreen लगा के Test खेल रहे हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "INDIA: RAJAI",
+            "query": "Himalaya snow from space station",
+            "nasa_id": "iss074e0603570"
+          },
+          "b": {
+            "label": "AUSTRALIA: DHOOP",
+            "query": "Australia from space",
+            "nasa_id": "S35-501-07"
+          }
+        }
+      },
+      "sfx": "whistle_up"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Toh mausam ulta kaise?",
+      "speech": "[curious] तो मौसम उल्टा कैसे?",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "sun",
+              "mood": "smug",
+              "say": "Main wahi hoon"
+            },
+            {
+              "who": "earth",
+              "mood": "angry",
+              "say": "Toh thand kyun?"
+            }
+          ],
+          "bg": "rays"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Kyunki 3 January ko Earth Sooraj ke sabse paas hogi!",
+      "speech": "क्योंकि तीन January को Earth सूरज के सबसे पास होगी!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "3 JAN: SOORAJ SABSE PAAS",
+          "ticker": "Earth ka perihelion 3 January 2027, subah lagbhag 8 baje IST, doori 14.71 crore km, phir bhi rajai zindabad",
+          "query": "Sun SDO full disk",
+          "nasa_id": "GSFC_20171208_Archive_e001770"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "July se pachaas lakh kilometre paas, dhoop saat percent tez.",
+      "speech": "[excited] July से पचास लाख किलोमीटर पास, धूप सात percent तेज़.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "counter",
+          "value": 5000000,
+          "label": "KM ZYADA PAAS"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Thand ka asli villain? Earth ka tedha jhukaav.",
+      "speech": "[serious] ठंड का असली villain? Earth का टेढ़ा झुकाव.",
+      "on_screen_text": "*23.5°* KA JHUKAAV",
+      "visual": {
+        "backend": "nasa",
+        "query": "NASA Captures EPIC Earth Image",
+        "fit": "contain",
+        "camera": "still",
+        "nasa_id": "GSFC_20171208_Archive_e000678"
+      },
+      "face": {
+        "mood": "smug",
+        "x": 0.5,
+        "y": 0.52,
+        "size": 0.2
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Hum Sooraj se mooh pher ke khade hain.",
+      "speech": "हम सूरज से मुँह फेर के खड़े हैं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "7:15",
+          "query": "Eastern Hemisphere Blue Marble 2012",
+          "notes": [
+            {
+              "app": "IMD",
+              "title": "Cold wave alert",
+              "body": "Rajai mat chhodna"
+            },
+            {
+              "app": "SOORAJ",
+              "title": "Main toh paas hi hoon",
+              "body": "Tum hi mooh phere khade ho"
+            }
+          ],
+          "nasa_id": "GSFC_20171208_Archive_e001788"
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "excited",
+      "narration": "Aur twist? Paas aake Earth sabse tez bhaagti hai.",
+      "speech": "[excited] और twist? पास आके Earth सबसे तेज़ भागती है.",
+      "on_screen_text": "*30 KM* HAR SECOND",
+      "visual": {
+        "backend": "nasa",
+        "query": "Eastern Hemisphere Blue Marble 2012",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "comic",
+        "nasa_id": "GSFC_20171208_Archive_e001788"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "SPEED",
+        "at": 0.4
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 10,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Isliye sardi saal ka sabse chhota mausam hai.",
+      "speech": "[curious] इसलिए सर्दी साल का सबसे छोटा मौसम है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "MAUSAM KITNE DIN",
+          "unit": "din",
+          "items": [
+            {
+              "label": "SARDI",
+              "value": 89
+            },
+            {
+              "label": "GARMI",
+              "value": 93
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 11,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Sooraj gale lagne aaya, Earth bhaav kha rahi hai.",
+      "speech": "[sarcastic] सूरज गले लगने आया, Earth भाव खा रही है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "chase",
+          "a": {
+            "who": "sun",
+            "mood": "love",
+            "say": "Jaanu, paas aao"
+          },
+          "b": {
+            "who": "earth",
+            "mood": "cool",
+            "say": "Busy hoon"
+          },
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "boing"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Sardi Mein Sooraj Door Hai Ya Paas? Jawab Ulta Hai 🥶",
+    "instagram_caption": "Is sardi mein Sooraj humse door hai ya sabse paas? 🥶\n\nRajai wala logic sunne mein solid lagta hai... par Australia wale abhi sunscreen laga ke cricket khel rahe hain 😂 Aur end mein ek twist jo sardi ko thoda kam bura bana dega.\n\nUs dost ko bhejo jo November se March tak rajai se bahar nahi nikalta 🛌",
+    "description": "Sardi mein Sooraj door ya paas? 3 January 2027 ko Earth Sooraj ke sabse paas (perihelion) hogi: lagbhag 14.71 crore km, July se lagbhag 50 lakh km kam.\nPaas hone par dhoop lagbhag 7% zyada energy deti hai, phir bhi thand Earth ke 23.5 degree jhukaav ki wajah se padti hai: December mein northern hemisphere Sooraj se door jhuka hota hai, isliye Australia mein abhi garmi hai.\nPerihelion ke paas Earth sabse tez (lagbhag 30 km/s) chalti hai, isliye northern hemisphere ki sardi sabse chhota mausam hai (lagbhag 89 din).\nSources: EarthSky, US Naval Observatory, Farmers' Almanac, EarthDate, StarDate, cricket.com.au.",
+    "pinned_comment": "Main 22 saal tak yahi sochta raha ki sardi mein Sooraj door chala jaata hai 💀 Sach bolo, tum bhi? Aur school mein kisi ne theek se samjhaya tha ya nahi?",
+    "hashtags": [
+      "#perihelion",
+      "#sooraj",
+      "#sardi",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No dated India-only Reels audio chart for this week was found. Option 1: 'December Magic' - Peaceful Reveries (cozy wintry instrumental seen in December 2026 Reels lists) at ~30%, with a hit on the answer (scene 5). Option 2: a light 'suspense to reveal' quiz-show instrumental from the Instagram audio library."
+  }
+}

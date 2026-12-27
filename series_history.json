@@ -1197,11 +1197,13 @@
       "cliffhanger_question": "Tumhari life ki sabse lambi raat kaunsi thi? Exam se pehle wali ya result wali?",
       "summary": "Countdown of the longest nights: #3 the Moon (~2 weeks, the night Chandrayaan-3's Vikram never woke up from), #2 Mercury (~88 days), #1 Uranus poles (~42 years, because it spins on its side; answer mid-reel). Twist: Earth's North Pole is in months-long night right now. Sting: and you cry over a 7 AM alarm.",
       "script_file": "scripts/episode_79.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_079_sabse-lambi-raat-kahan.mp4",
+      "status": "rendered",
       "angle": "evergreen",
       "format": "countdown",
-      "created_at": "2026-12-27T22:40:45+00:00"
+      "created_at": "2026-12-27T22:40:45+00:00",
+      "duration_sec": 28.83,
+      "voice_engine": "edge"
     },
     {
       "episode_number": 80,
@@ -1211,11 +1213,13 @@
       "cliffhanger_question": "Earth rukti toh tum kis cheez ko pakad ke bachte? Galat jawab mat dena",
       "summary": "What if Earth stopped for one second? People think 'thoda chakkar', but in India you are already moving ~1,500 km/h, so you would fly east 'bina ticket' (answer mid-reel), along with houses and trees in tornado-beating winds while oceans flood cities. Twist: if it stayed stopped, oceans would run to the poles and a new megacontinent would rise at the equator. Relax: not happening for billions of years. Sting: Earth spins without a day off, and you are tired by Monday.",
       "script_file": "scripts/episode_80.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_080_earth-ruk-jaye-toh.mp4",
+      "status": "rendered",
       "angle": "evergreen",
       "format": "what_if",
-      "created_at": "2026-12-27T22:40:45+00:00"
+      "created_at": "2026-12-27T22:40:45+00:00",
+      "duration_sec": 29.9,
+      "voice_engine": "edge"
     }
   ]
 }

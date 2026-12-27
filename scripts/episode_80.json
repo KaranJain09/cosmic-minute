@@ -1,0 +1,313 @@
+{
+  "episode_number": 80,
+  "series_title": "cosmic_lifeee",
+  "format": "what_if",
+  "title": "Earth 1 Second Ke Liye Ruk Jaye Toh Kya Hoga?",
+  "slug": "earth-ruk-jaye-toh",
+  "topic": "What if Earth suddenly stopped spinning for even a second? The surface moves about 1,670 km/h at the equator (speed = equatorial speed x cos(latitude)); New Delhi (28.7 N) moves about 1,470 km/h, so 'about 1,500 km/h in India', faster than an airliner (~900 km/h). If the planet stopped but you did not, everything not anchored to bedrock (people, buildings, trees, soil) keeps moving east at that speed; the atmosphere also keeps moving, giving winds stronger than any tornado (NASA, as cited by Maptive/ScienceABC), and oceans keep moving and flood coasts. Twist: if Earth stayed stopped (Esri GIS model by Witold Fraczek of a gradual stop), the oceans would migrate toward the poles and a huge equatorial megacontinent would emerge between two polar oceans. Reassurance: NASA says there is almost no chance Earth stops spinning in the next few billion years. Earth has been spinning for about 4.5 billion years. Scenario is a thought experiment, flagged with 'agar' framing.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.sciencealert.com/what-would-happen-if-earth-suddenly-stopped-spinning",
+    "https://www.scienceabc.com/nature/what-would-happen-if-the-earth-stopped-rotating-spinning.html",
+    "https://www.maptive.com/what-would-happen-if-the-earth-stopped-rotating/",
+    "https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/",
+    "https://www.esri.com/news/arcuser/0610/nospin.html",
+    "https://www.vcalc.com/wiki/MichaelBartmess/Rotational Speed at Latitude",
+    "https://www.skyatnightmagazine.com/space-science/how-fast-does-earth-spin"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Earth ek second ke liye ruk jaye toh kya hoga?",
+      "score": 22,
+      "note": "classic 'people also ask' question, everyone guesses 'kuch nahi / chakkar', answer is violent and personal"
+    },
+    {
+      "line": "Tum abhi plane se tez ghoom rahe ho, pata hai?",
+      "score": 18,
+      "note": "good wow, but statement-ish, gives speed away"
+    },
+    {
+      "line": "Earth ne brake maara toh tum kahan ud ke jaoge?",
+      "score": 18,
+      "note": "fun, slightly confusing for a stranger"
+    },
+    {
+      "line": "Agar Earth ruk gayi toh Goa beach kahan jaayega?",
+      "score": 14,
+      "note": "unverifiable specifics"
+    },
+    {
+      "line": "Earth ko ek din chhutti mil jaye toh?",
+      "score": 15,
+      "note": "cute but vague stakes"
+    }
+  ],
+  "hook": "Earth ek second ke liye ruk jaye toh kya hoga?",
+  "title_card": "EARTH RUK GAYI?",
+  "hook_tag": "LAST WALA WORST",
+  "answer_scene": 5,
+  "cliffhanger_question": "Earth rukti toh tum kis cheez ko pakad ke bachte? Galat jawab mat dena",
+  "summary": "What if Earth stopped for one second? People think 'thoda chakkar', but in India you are already moving ~1,500 km/h, so you would fly east 'bina ticket' (answer mid-reel), along with houses and trees in tornado-beating winds while oceans flood cities. Twist: if it stayed stopped, oceans would run to the poles and a new megacontinent would rise at the equator. Relax: not happening for billions of years. Sting: Earth spins without a day off, and you are tired by Monday.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Earth ek second ke liye ruk jaye toh kya hoga?",
+      "speech": "[curious] Earth एक second के लिए रुक जाए तो क्या होगा?",
+      "on_screen_text": "*1 SECOND* KA BREAK",
+      "visual": {
+        "backend": "nasa",
+        "query": "Blue Marble 2012 Earth",
+        "nasa_id": "GSFC_20171208_Archive_e001386",
+        "fit": "contain",
+        "camera": "still",
+        "face": {
+          "mood": "shock",
+          "x": 0.5,
+          "y": 0.52,
+          "size": 0.2
+        }
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Zyada log sochte hain, bas thoda chakkar aayega.",
+      "speech": "ज़्यादा लोग सोचते हैं, बस थोड़ा चक्कर आएगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "search",
+          "query": "agar earth ruk jaye toh",
+          "suggest": [
+            "agar earth ruk jaye toh chakkar aayega?",
+            "agar earth ruk jaye toh chhutti milegi?",
+            "agar earth ruk jaye toh exam cancel?"
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Lekin Earth rukegi, tum nahi rukoge.",
+      "speech": "[serious] लेकिन Earth रुकेगी, तुम नहीं रुकोगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "scared",
+          "text": "UH OH",
+          "say": "Main kyun nahi?",
+          "bg": "stars"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "India mein tum pandrah sau km per ghanta ghoom rahe ho.",
+      "speech": "[excited] India में तुम पंद्रह सौ किलोमीटर per घंटा घूम रहे हो.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "KAUN KITNA TEZ",
+          "unit": "km/h",
+          "items": [
+            {
+              "label": "CAR",
+              "value": 100
+            },
+            {
+              "label": "BULLET TRAIN",
+              "value": 320
+            },
+            {
+              "label": "PLANE",
+              "value": 900
+            },
+            {
+              "label": "TUM (INDIA)",
+              "value": 1500
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Toh seedha east ki taraf udoge, woh bhi bina ticket!",
+      "speech": "[excited] तो सीधा east की तरफ़ उड़ोगे, वो भी बिना ticket!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "boom",
+          "a": {
+            "who": "earth",
+            "mood": "angry",
+            "say": "STOP!"
+          },
+          "b": {
+            "who": "astronaut",
+            "mood": "shock",
+            "then": "dizzy"
+          },
+          "text": "WHOOSH!",
+          "debris": {
+            "who": "emoji",
+            "mood": "laugh",
+            "say": "Byeee!"
+          },
+          "bg": "comic"
+        }
+      },
+      "transition": "flash",
+      "sfx": "boom"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Hawa bhi nahi rukegi, ghar-ped sab udega.",
+      "speech": "हवा भी नहीं रुकेगी, घर-पेड़ सब उड़ेगा.",
+      "on_screen_text": "*TORNADO* SE TEZ",
+      "visual": {
+        "backend": "nasa",
+        "query": "Hurricane Helene pictured from the space station",
+        "nasa_id": "iss072e001650",
+        "camera": "zoom_in",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "RIP GHAR",
+        "at": 0.45
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Aur samundar tsunami ban ke shehron pe chadh jaayenge.",
+      "speech": "और समंदर tsunami बन के शहरों पे चढ़ जाएँगे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "breaking",
+          "headline": "SAMUNDAR SHEHRON MEIN GHUSE",
+          "ticker": "Earth ne 1 second ka break liya, samundar ne nahi liya. Hawa 1,500 km/h. Office aaj bhi khula hai.",
+          "query": "Hurricane Milton category 4 from space station",
+          "nasa_id": "iss072e057797_alt"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Hamesha ruki rahi toh samundar poles bhaagenge, beech mein naya continent!",
+      "speech": "[serious] हमेशा रुकी रही तो समंदर poles भागेंगे, बीच में नया continent!",
+      "on_screen_text": "*MEGA* CONTINENT",
+      "visual": {
+        "backend": "nasa",
+        "query": "Blue Marble Eastern Hemisphere March 2014",
+        "nasa_id": "GSFC_20171208_Archive_e001016",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "cam"
+      },
+      "transition": "glitch",
+      "sfx": "ding"
+    },
+    {
+      "id": 9,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Tension mat lo, arbon saal tak aisa nahi hoga.",
+      "speech": "[calm] Tension मत लो, अरबों साल तक ऐसा नहीं होगा.",
+      "on_screen_text": "*ARBON SAAL* SAFE",
+      "visual": {
+        "backend": "nasa",
+        "query": "Earthset from Orion",
+        "nasa_id": "art002e021278",
+        "camera": "pan_left",
+        "look": "film"
+      }
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Bechari bina chhutti ghoom rahi, tum Monday se thak gaye.",
+      "speech": "[sarcastic] बेचारी बिना छुट्टी घूम रही, तुम Monday से थक गए.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "earth",
+              "mood": "dizzy",
+              "say": "450 crore saal, no leave"
+            },
+            {
+              "who": "astronaut",
+              "mood": "sad",
+              "say": "Monday hai yaar"
+            }
+          ],
+          "bg": "rays"
+        }
+      },
+      "sfx": "boing"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Earth 1 Second Ke Liye Ruk Jaye Toh Kya Hoga? 😳",
+    "instagram_caption": "Earth sirf 1 second ke liye ruk jaye toh kya hoga? 😳\n\nChakkar wala jawab soch rahe ho toh ruko... tum toh already plane se tez chal rahe ho 😂 Aur end wala twist naksha hi badal dega.\n\nUs dost ko bhejo jo bolta hai 'duniya ruk jaaye toh bhi main nahi uthunga' 🛌",
+    "description": "Agar Earth achanak ghoomna band kar de toh kya hoga? Equator pe zameen lagbhag 1,670 km/h se ghoomti hai, New Delhi mein lagbhag 1,470 km/h.\nEarth ruke aur hum nahi, toh jo bhi zameen se juda nahi hai (log, ghar, ped) east ki taraf udega; hawa bhi chalti rahegi, tornado se tez aandhi, aur samundar coasts pe chadh jayenge.\nEsri ke GIS model ke hisaab se agar Earth ruki hi rahe toh samundar poles ki taraf chale jayenge aur equator pe ek bada megacontinent nikal aayega. NASA ke mutabik agle kai arab saal tak aisa hone ka chance na ke barabar hai.\nSources: ScienceAlert, ScienceABC, Maptive, Astronomy, Esri ArcUser, BBC Sky at Night.",
+    "pinned_comment": "Maine socha tha bas thoda chakkar aayega, phir pata chala main plane se tez ud raha hoon 💀 Earth rukti toh tum kis cheez ko pakad ke bachte? Mera plan: fridge",
+    "hashtags": [
+      "#earth",
+      "#whatif",
+      "#earthrotation",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No dated India-only Reels audio chart for this week was found. Option 1: a suspense-build 'impact/trailer' instrumental from the Instagram library at ~30% with the drop on the answer (scene 5). Option 2: the 'Huss Huss Huss' locked-in meme audio (SocialBee/NewEngen, Dec 2026) under the first 4 seconds only, then a light comedic instrumental."
+  }
+}

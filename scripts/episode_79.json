@@ -1,0 +1,299 @@
+{
+  "episode_number": 79,
+  "series_title": "cosmic_lifeee",
+  "format": "countdown",
+  "title": "Solar System Mein Sabse Lambi Raat Kahan Hoti Hai?",
+  "slug": "sabse-lambi-raat-kahan",
+  "topic": "Countdown: the longest nights in the solar system. #3 the Moon: tidally locked, so a lunar night lasts about 14 Earth days (two weeks); in that night ISRO's Chandrayaan-3 Vikram lander (put to sleep 4 Sept 2023, rover Pragyan on 2 Sept) faced about -120 C cold and never answered ISRO's wake-up attempts from 22 Sept 2023. #2 Mercury: its solar day (sunrise to sunrise) is about 176 Earth days, so one night lasts about 88 Earth days (~3 months). #1 Uranus: tilted about 98 degrees, it orbits nearly on its side with an 84-year year, so each pole gets about 42 years of continuous sunlight then about 42 years of darkness. Twist: on Earth, the North Pole's polar night runs from about late September to March, so right now (late December 2026) it is in the middle of months of darkness (Utqiagvik, Alaska: sun set 18 Nov 2026, returns ~22 Jan 2027).",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.timeanddate.com/astronomy/planets/uranus",
+    "https://www.skyatnightmagazine.com/planets/uranus",
+    "https://www.universetoday.com/articles/length-of-day-on-mercury",
+    "https://space.worldatlas.com/space/which-planet-has-the-longest-night.html",
+    "https://www.skyatnightmagazine.com/space-science/how-long-day-on-the-moon",
+    "https://theprint.in/science/chandrayaan-3-lander-rover-put-on-sleep-mode-for-lunar-night-isro-hopes-they-wake-up-on-22-sept/1745709",
+    "https://www.tribuneindia.com/news/india/isro-makes-attempt-to-wake-up-chandrayaan-3s-lander-rover-no-signals-from-them-so-far-546808",
+    "https://www.theweathernetwork.com/en/news/weather/forecasts/where-the-sun-doesnt-rise-canadas-north-enters-polar-night",
+    "https://www.foxweather.com/weather-news/polar-night-begins-alaska-darkness-sun-utqiagvik-barrow"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Solar system mein sabse lambi raat kahan hoti hai?",
+      "score": 21,
+      "note": "clean guessable question, cold-wave nights make it personal, countdown promise keeps them"
+    },
+    {
+      "line": "Kahan raat itni lambi hai ki bachcha jawaan ho jaaye?",
+      "score": 20,
+      "note": "shocking, but gives away the Uranus punchline"
+    },
+    {
+      "line": "Tumhari sabse lambi raat kitni thi? Yahan 42 saal.",
+      "score": 17,
+      "note": "answers itself in second 1"
+    },
+    {
+      "line": "Vikram lander chaand pe kabhi kyun nahi utha?",
+      "score": 16,
+      "note": "desi but old news, narrower"
+    },
+    {
+      "line": "Kis planet pe alarm lagane ka koi fayda nahi?",
+      "score": 15,
+      "note": "cute but vague"
+    }
+  ],
+  "hook": "Solar system mein sabse lambi raat kahan hoti hai?",
+  "title_card": "SABSE LAMBI RAAT?",
+  "hook_tag": "NUMBER 1 PAGAL HAI",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tumhari life ki sabse lambi raat kaunsi thi? Exam se pehle wali ya result wali?",
+  "summary": "Countdown of the longest nights: #3 the Moon (~2 weeks, the night Chandrayaan-3's Vikram never woke up from), #2 Mercury (~88 days), #1 Uranus poles (~42 years, because it spins on its side; answer mid-reel). Twist: Earth's North Pole is in months-long night right now. Sting: and you cry over a 7 AM alarm.",
+  "review": {
+    "stop": 4,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 5,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Solar system mein sabse lambi raat kahan hoti hai?",
+      "speech": "[curious] Solar system में सबसे लंबी रात कहाँ होती है?",
+      "on_screen_text": "TOP *3*",
+      "visual": {
+        "backend": "nasa",
+        "query": "city lights of New Delhi starry night sky",
+        "fit": "cover",
+        "camera": "zoom_in",
+        "nasa_id": "iss073e0685684"
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Sardi wali raat? Woh toh bachchon ka khel hai.",
+      "speech": "सर्दी वाली रात? वो तो बच्चों का खेल है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "earth",
+          "mood": "smug",
+          "text": "RAJAI MODE",
+          "say": "Bas itni si?",
+          "bg": "stars"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Number 3: Chaand, jahan raat do hafte chalti hai.",
+      "speech": "[excited] नंबर तीन: चाँद, जहाँ रात दो हफ़्ते चलती है.",
+      "on_screen_text": "*#3* 14 DIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Moon terminator night side lunar surface",
+        "camera": "pan_left",
+        "look": "cam",
+        "nasa_id": "art002e009281"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Isi raat mein Vikram soya, phir kabhi nahi utha.",
+      "speech": "[serious] इसी रात में Vikram सोया, फिर कभी नहीं उठा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Vikram Lander",
+          "who": "moon",
+          "status": "last seen 2023",
+          "messages": [
+            {
+              "from": "them",
+              "text": "ISRO, neend aa rahi hai"
+            },
+            {
+              "from": "me",
+              "text": "So ja, 22 Sept ko uthna"
+            },
+            {
+              "from": "them",
+              "text": "Good night"
+            },
+            {
+              "from": "me",
+              "text": "Vikram? Utho na..."
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Number 2: Mercury, lagbhag teen mahine ki raat.",
+      "speech": "नंबर दो: Mercury, लगभग तीन महीने की रात.",
+      "on_screen_text": "*#2* 88 DIN",
+      "visual": {
+        "backend": "nasa",
+        "query": "Mercury first color image from orbit MESSENGER",
+        "fit": "cover",
+        "camera": "zoom_out",
+        "look": "comic",
+        "nasa_id": "GSFC_20171208_Archive_e001922"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "88 DIN",
+        "at": 0.4
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Number 1: Uranus, poles pe 42 saal ki raat!",
+      "speech": "[excited] नंबर एक: Uranus, poles पे बयालीस साल की रात!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "query": "Uranus Voyager 2",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "label": "#1 URANUS: 42 SAAL",
+          "nasa_id": "PIA18182"
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Kyunki yeh tumhari tarah lete lete ghoomta hai.",
+      "speech": "[sarcastic] क्योंकि यह तुम्हारी तरह लेटे लेटे घूमता है.",
+      "on_screen_text": "*98°* TEDHA",
+      "visual": {
+        "backend": "nasa",
+        "query": "Hubble bright clouds on Uranus rings",
+        "fit": "contain",
+        "camera": "zoom_in",
+        "look": "duotone",
+        "nasa_id": "PIA02963"
+      }
+    },
+    {
+      "id": 8,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Wahan paida bachcha pehla sunrise 42 saal mein dekhega.",
+      "speech": "वहाँ पैदा बच्चा पहला sunrise बयालीस साल में देखेगा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "shock",
+          "then": "dizzy",
+          "text": "42 SAAL?!",
+          "say": "Rishta bhi aa gaya",
+          "bg": "comic"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 9,
+      "role": "twist",
+      "delivery": "serious",
+      "narration": "Aur North Pole pe toh abhi bhi raat chal rahi hai.",
+      "speech": "[serious] और North Pole पे तो अभी भी रात चल रही है.",
+      "on_screen_text": "*MARCH* TAK ANDHERA",
+      "visual": {
+        "backend": "nasa",
+        "query": "Arctic sea ice from space winter",
+        "camera": "zoom_in",
+        "look": "film",
+        "nasa_id": "GSFC_20171208_Archive_e000758",
+        "fit": "contain"
+      },
+      "transition": "glitch"
+    },
+    {
+      "id": 10,
+      "role": "cta",
+      "delivery": "excited",
+      "narration": "Aur tum saat baje ke alarm pe ro rahe the.",
+      "speech": "[playful] और तुम सात बजे के alarm पे रो रहे थे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "sun",
+              "mood": "angry",
+              "say": "Utho, 7 baj gaye!"
+            },
+            {
+              "who": "earth",
+              "mood": "sad",
+              "say": "5 minute aur"
+            }
+          ],
+          "bg": "grid"
+        }
+      },
+      "sfx": "boing"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Solar System Mein Sabse Lambi Raat Kahan Hoti Hai? 😴",
+    "instagram_caption": "Solar system mein sabse lambi raat kahan hoti hai? 😴\n\nNumber 3 pe hamara Vikram lander hamesha ke liye so gaya... aur number 1 pe toh raat mein bachcha paida hoke shaadi ki umar tak andhere mein hi rahe 😂\n\nUs dost ko bhejo jo 'bas 5 minute aur' bolke 2 ghante sota hai 🛌",
+    "description": "Solar system ki sabse lambi raatein: Chaand (lagbhag 14 din), Mercury (lagbhag 88 din) aur Uranus ke poles (lagbhag 42 saal).\nChaand ki raat mein lagbhag -120 C thand padti hai; Chandrayaan-3 ka Vikram lander 4 Sept 2023 ko sleep mode mein gaya aur ISRO ke wake-up attempts ke baad bhi signal nahi aaya.\nUranus lagbhag 98 degree jhuka hai aur 84 saal mein Sooraj ka ek chakkar lagata hai, isliye har pole pe lagbhag 42 saal din aur 42 saal raat. Earth ke North Pole pe bhi September ke end se March tak raat rehti hai.\nSources: Time and Date, BBC Sky at Night, Universe Today, ThePrint, The Tribune, The Weather Network, Fox Weather.",
+    "pinned_comment": "Meri sabse lambi raat board exam ke result se pehle wali thi, ek minute bhi neend nahi aayi 💀 Tumhari kaunsi thi? Sach bolna",
+    "hashtags": [
+      "#uranus",
+      "#chandrayaan3",
+      "#lambiraat",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No dated India-only Reels audio chart for this week was found. Option 1: a calm lo-fi night / lullaby instrumental from the Instagram audio library at ~30%, with a hit on the Uranus reveal (scene 6). Option 2: 'Mast Magan' (Arijit Singh; listed as a top Indian Reels sound on Tracygram, undated) kept low for an emotional-to-funny feel."
+  }
+}

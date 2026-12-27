@@ -1188,6 +1188,34 @@
       "format": "guess",
       "duration_sec": 29.27,
       "voice_engine": "elevenlabs"
+    },
+    {
+      "episode_number": 79,
+      "title": "Solar System Mein Sabse Lambi Raat Kahan Hoti Hai?",
+      "topic": "Countdown: the longest nights in the solar system. #3 the Moon: tidally locked, so a lunar night lasts about 14 Earth days (two weeks); in that night ISRO's Chandrayaan-3 Vikram lander (put to sleep 4 Sept 2023, rover Pragyan on 2 Sept) faced about -120 C cold and never answered ISRO's wake-up attempts from 22 Sept 2023. #2 Mercury: its solar day (sunrise to sunrise) is about 176 Earth days, so one night lasts about 88 Earth days (~3 months). #1 Uranus: tilted about 98 degrees, it orbits nearly on its side with an 84-year year, so each pole gets about 42 years of continuous sunlight then about 42 years of darkness. Twist: on Earth, the North Pole's polar night runs from about late September to March, so right now (late December 2026) it is in the middle of months of darkness (Utqiagvik, Alaska: sun set 18 Nov 2026, returns ~22 Jan 2027).",
+      "hook": "Solar system mein sabse lambi raat kahan hoti hai?",
+      "cliffhanger_question": "Tumhari life ki sabse lambi raat kaunsi thi? Exam se pehle wali ya result wali?",
+      "summary": "Countdown of the longest nights: #3 the Moon (~2 weeks, the night Chandrayaan-3's Vikram never woke up from), #2 Mercury (~88 days), #1 Uranus poles (~42 years, because it spins on its side; answer mid-reel). Twist: Earth's North Pole is in months-long night right now. Sting: and you cry over a 7 AM alarm.",
+      "script_file": "scripts/episode_79.json",
+      "output_file": null,
+      "status": "scripted",
+      "angle": "evergreen",
+      "format": "countdown",
+      "created_at": "2026-12-27T22:40:45+00:00"
+    },
+    {
+      "episode_number": 80,
+      "title": "Earth 1 Second Ke Liye Ruk Jaye Toh Kya Hoga?",
+      "topic": "What if Earth suddenly stopped spinning for even a second? The surface moves about 1,670 km/h at the equator (speed = equatorial speed x cos(latitude)); New Delhi (28.7 N) moves about 1,470 km/h, so 'about 1,500 km/h in India', faster than an airliner (~900 km/h). If the planet stopped but you did not, everything not anchored to bedrock (people, buildings, trees, soil) keeps moving east at that speed; the atmosphere also keeps moving, giving winds stronger than any tornado (NASA, as cited by Maptive/ScienceABC), and oceans keep moving and flood coasts. Twist: if Earth stayed stopped (Esri GIS model by Witold Fraczek of a gradual stop), the oceans would migrate toward the poles and a huge equatorial megacontinent would emerge between two polar oceans. Reassurance: NASA says there is almost no chance Earth stops spinning in the next few billion years. Earth has been spinning for about 4.5 billion years. Scenario is a thought experiment, flagged with 'agar' framing.",
+      "hook": "Earth ek second ke liye ruk jaye toh kya hoga?",
+      "cliffhanger_question": "Earth rukti toh tum kis cheez ko pakad ke bachte? Galat jawab mat dena",
+      "summary": "What if Earth stopped for one second? People think 'thoda chakkar', but in India you are already moving ~1,500 km/h, so you would fly east 'bina ticket' (answer mid-reel), along with houses and trees in tornado-beating winds while oceans flood cities. Twist: if it stayed stopped, oceans would run to the poles and a new megacontinent would rise at the equator. Relax: not happening for billions of years. Sting: Earth spins without a day off, and you are tired by Monday.",
+      "script_file": "scripts/episode_80.json",
+      "output_file": null,
+      "status": "scripted",
+      "angle": "evergreen",
+      "format": "what_if",
+      "created_at": "2026-12-27T22:40:45+00:00"
     }
   ]
 }

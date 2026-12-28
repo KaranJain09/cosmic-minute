@@ -1229,11 +1229,13 @@
       "cliffhanger_question": "Tumne yeh pen-pencil wali story pehli baar kahan suni thi? Sach batao",
       "summary": "Myth: NASA spent crores on a space pen while Russia used a pencil. Truth: NASA used pencils too, but floating broken tips, conductive graphite and flammable wood were dangerous; Paul Fisher built the pen with his own money and NASA just bought it (answer mid-reel). Twist: in 1969 Russia bought the same American pen. Sting: Russia moved on to the pen, the motivational speaker is still stuck on the pencil.",
       "script_file": "scripts/episode_81.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_081_nasa-pen-russia-pencil.mp4",
+      "status": "rendered",
       "created_at": "2026-12-28T23:30:00Z",
       "angle": "evergreen",
-      "format": "myth_buster"
+      "format": "myth_buster",
+      "duration_sec": 30.63,
+      "voice_engine": "edge"
     },
     {
       "episode_number": 82,
@@ -1243,11 +1245,13 @@
       "cliffhanger_question": "Delhi ki thand ya Venus ki garmi, tum kahan zyada der tikoge?",
       "summary": "Survival: Venus without a suit. Delhi wale think 'garmi milegi', but the air presses like 900 m under the sea and it is about 465 C, hot enough to melt lead, so you'd be crushed and cooked in maybe under a second (answer mid-reel). Venus is even hotter than Mercury because its CO2 'razai' traps heat. Twist: the toughest Soviet titanium robot lasted only 127 minutes, and that is the record. Sting: when it's cold, take a razai, not a ticket to Venus.",
       "script_file": "scripts/episode_82.json",
-      "output_file": null,
-      "status": "scripted",
+      "output_file": "upload videos/ep_082_venus-pe-bina-suit.mp4",
+      "status": "rendered",
       "created_at": "2026-12-28T23:30:00Z",
       "angle": "evergreen",
-      "format": "survival"
+      "format": "survival",
+      "duration_sec": 31.67,
+      "voice_engine": "edge"
     }
   ]
 }

@@ -1220,6 +1220,34 @@
       "created_at": "2026-12-27T22:40:45+00:00",
       "duration_sec": 29.9,
       "voice_engine": "edge"
+    },
+    {
+      "episode_number": 81,
+      "title": "NASA Ne Pen Pe Crore Udaaye, Russia Ne Pencil Chalayi?",
+      "topic": "Myth buster: the famous motivational-speech / WhatsApp story that NASA spent millions (claims range from $165 million to billions) developing a pen that writes in zero gravity while the Soviets simply used a pencil. Facts: early NASA astronauts also used pencils, like the cosmonauts. Pencils were a problem in space: tips break off and float around, graphite dust conducts electricity and can short electronics, and pencils (wood, graphite) burn, a big worry after the Apollo 1 fire (Jan 1967). Paul C. Fisher of the Fisher Pen Company developed the pressurized-cartridge AG7 'anti-gravity' pen with his own private money (reported ~$1 million); NASA spent nothing on its development (PolitiFact: none of the funds came from NASA or Congress). After testing, NASA ordered 400 pens (1967-68; reported price $2.95-$6 each). Twist: in 1969 the Soviet Union also bought Fisher pens (100 pens and 1,000 ink cartridges) for its Soyuz missions.",
+      "hook": "NASA ne pen pe crore udaaye, Russia ne pencil chalayi?",
+      "cliffhanger_question": "Tumne yeh pen-pencil wali story pehli baar kahan suni thi? Sach batao",
+      "summary": "Myth: NASA spent crores on a space pen while Russia used a pencil. Truth: NASA used pencils too, but floating broken tips, conductive graphite and flammable wood were dangerous; Paul Fisher built the pen with his own money and NASA just bought it (answer mid-reel). Twist: in 1969 Russia bought the same American pen. Sting: Russia moved on to the pen, the motivational speaker is still stuck on the pencil.",
+      "script_file": "scripts/episode_81.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-28T23:30:00Z",
+      "angle": "evergreen",
+      "format": "myth_buster"
+    },
+    {
+      "episode_number": 82,
+      "title": "Venus Pe Bina Suit Utre Toh Kitni Der Bachoge?",
+      "topic": "Survival: landing on Venus without a spacesuit (tied to the North Indian cold wave and to Venus being the brilliant 'morning star' now: greatest western elongation 3 Jan 2027, ~47 degrees from the Sun, mag about -4.4, pre-dawn in the east/southeast). Surface pressure is about 90-93 times Earth's, like being about 900 m (~3,000 ft) under the ocean, deeper than many submarines can go. Surface temperature is about 465 C (NASA), hot enough to melt lead (327 C), day and night. A human would be crushed and cooked almost instantly ('shayad ek second bhi nahi' flagged as a guess). Venus is hotter than Mercury even though Mercury is closer to the Sun, because Venus's thick carbon dioxide atmosphere traps heat (runaway greenhouse) while Mercury has almost no atmosphere (Mercury's day side reaches about 430 C). Twist: the Soviet Venera 13 lander (landed 1 March 1982), built to last about 32 minutes, survived 127 minutes, still the record for any spacecraft on Venus (Guinness), measuring 457 C and 89 atm at its site.",
+      "hook": "Venus pe bina suit utre, toh kitni der zinda bachoge?",
+      "cliffhanger_question": "Delhi ki thand ya Venus ki garmi, tum kahan zyada der tikoge?",
+      "summary": "Survival: Venus without a suit. Delhi wale think 'garmi milegi', but the air presses like 900 m under the sea and it is about 465 C, hot enough to melt lead, so you'd be crushed and cooked in maybe under a second (answer mid-reel). Venus is even hotter than Mercury because its CO2 'razai' traps heat. Twist: the toughest Soviet titanium robot lasted only 127 minutes, and that is the record. Sting: when it's cold, take a razai, not a ticket to Venus.",
+      "script_file": "scripts/episode_82.json",
+      "output_file": null,
+      "status": "scripted",
+      "created_at": "2026-12-28T23:30:00Z",
+      "angle": "evergreen",
+      "format": "survival"
     }
   ]
 }

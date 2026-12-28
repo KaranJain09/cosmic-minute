@@ -1,0 +1,310 @@
+{
+  "episode_number": 82,
+  "series_title": "cosmic_lifeee",
+  "format": "survival",
+  "title": "Venus Pe Bina Suit Utre Toh Kitni Der Bachoge?",
+  "slug": "venus-pe-bina-suit",
+  "topic": "Survival: landing on Venus without a spacesuit (tied to the North Indian cold wave and to Venus being the brilliant 'morning star' now: greatest western elongation 3 Jan 2027, ~47 degrees from the Sun, mag about -4.4, pre-dawn in the east/southeast). Surface pressure is about 90-93 times Earth's, like being about 900 m (~3,000 ft) under the ocean, deeper than many submarines can go. Surface temperature is about 465 C (NASA), hot enough to melt lead (327 C), day and night. A human would be crushed and cooked almost instantly ('shayad ek second bhi nahi' flagged as a guess). Venus is hotter than Mercury even though Mercury is closer to the Sun, because Venus's thick carbon dioxide atmosphere traps heat (runaway greenhouse) while Mercury has almost no atmosphere (Mercury's day side reaches about 430 C). Twist: the Soviet Venera 13 lander (landed 1 March 1982), built to last about 32 minutes, survived 127 minutes, still the record for any spacecraft on Venus (Guinness), measuring 457 C and 89 atm at its site.",
+  "angle": "evergreen",
+  "sources": [
+    "https://science.nasa.gov/venus/facts",
+    "https://aeb.gsfc.nasa.gov/690/solar-system-tour/Venus.html",
+    "https://www.guinnessworldrecords.com/world-records/78367-longest-time-survived-on-venus-by-a-spacecraft",
+    "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-venus",
+    "https://en.wikipedia.org/wiki/Venera",
+    "https://www.space.com/44-venus-second-planet-from-the-sun-brightest-planet-in-solar-system",
+    "https://earthsky.org/astronomy-essentials/venus-before-sunrise-greatest-elongation/",
+    "https://starwalk.space/en/news/november-2019-mercury-greatest-elongation-west"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "Venus pe bina suit utre, toh kitni der zinda bachoge?",
+      "score": 22,
+      "note": "survival question, everyone guesses a number; Venus = 'pyaara' name, brutal answer"
+    },
+    {
+      "line": "Thand se bachne Venus chale gaye toh kya hoga?",
+      "score": 19,
+      "note": "desi cold-wave hook but vaguer stakes"
+    },
+    {
+      "line": "Subah wala sabse chamakta taara tumhe kitni der mein maarega?",
+      "score": 17,
+      "note": "creepy but confusing: Venus is not a star"
+    },
+    {
+      "line": "Solar system ki sabse garam jagah kaunsi hai?",
+      "score": 15,
+      "note": "quiz-like, many know 'Venus'"
+    },
+    {
+      "line": "Russia ka robot Venus pe kitni der zinda raha?",
+      "score": 16,
+      "note": "good twist, weak opener"
+    }
+  ],
+  "hook": "Venus pe bina suit utre, toh kitni der zinda bachoge?",
+  "title_card": "KITNE SECOND?",
+  "hook_tag": "ROBOT BHI HAARA",
+  "answer_scene": 5,
+  "cliffhanger_question": "Delhi ki thand ya Venus ki garmi, tum kahan zyada der tikoge?",
+  "summary": "Survival: Venus without a suit. Delhi wale think 'garmi milegi', but the air presses like 900 m under the sea and it is about 465 C, hot enough to melt lead, so you'd be crushed and cooked in maybe under a second (answer mid-reel). Venus is even hotter than Mercury because its CO2 'razai' traps heat. Twist: the toughest Soviet titanium robot lasted only 127 minutes, and that is the record. Sting: when it's cold, take a razai, not a ticket to Venus.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 4,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 5
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "Venus pe bina suit utre, toh kitni der zinda bachoge?",
+      "speech": "[curious] Venus पे बिना suit उतरे, तो कितनी देर ज़िंदा बचोगे?",
+      "on_screen_text": "*BINA SUIT* VENUS",
+      "visual": {
+        "backend": "nasa",
+        "query": "Global view of Venus Magellan",
+        "nasa_id": "S91-50688",
+        "fit": "contain",
+        "camera": "zoom_in"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "KITNI DER?",
+        "at": 0.35
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Delhi wale bolenge, chalo garmi toh milegi!",
+      "speech": "[playful] Delhi वाले बोलेंगे, चलो गर्मी तो मिलेगी!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "notify",
+          "time": "6:42",
+          "query": "Venus cloud tops Hubble",
+          "notes": [
+            {
+              "app": "WEATHER",
+              "title": "Delhi: 6 degree, kohra",
+              "body": "Razai mat chhodna"
+            },
+            {
+              "app": "SPACE TRAVELS",
+              "title": "Venus trip: garmi guaranteed",
+              "body": "Return ticket nahi milega"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Lekin wahan hawa ka pressure, samundar mein nau sau meter jaisa.",
+      "speech": "[serious] लेकिन वहाँ हवा का pressure, समंदर में नौ सौ meter जैसा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "anim",
+        "anim": {
+          "type": "bars",
+          "title": "PRESSURE (EARTH = 1)",
+          "unit": "x",
+          "items": [
+            {
+              "label": "EARTH",
+              "value": 1
+            },
+            {
+              "label": "PRESSURE COOKER",
+              "value": 2
+            },
+            {
+              "label": "VENUS",
+              "value": 92
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Aur garmi chaar sau painsath degree, seesa bhi pighal jaaye.",
+      "speech": "[excited] और गर्मी चार सौ पैंसठ degree, सीसा भी पिघल जाए.",
+      "on_screen_text": "*465°C* DIN-RAAT",
+      "visual": {
+        "backend": "nasa",
+        "query": "Magellan 3D perspective of Venus surface",
+        "nasa_id": "S91-50687",
+        "camera": "pan_right",
+        "look": "comic"
+      },
+      "sticker": {
+        "kind": "fire",
+        "text": "TANDOOR",
+        "at": 0.5
+      },
+      "sfx": "whistle"
+    },
+    {
+      "id": 5,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Toh tum? Shayad ek second bhi nahi, pichko aur pako.",
+      "speech": "[serious] तो तुम? शायद एक second भी नहीं, पिचको और पको.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "scared",
+          "then": "dizzy",
+          "text": "PICHKA + PAKA",
+          "say": "Mummy!",
+          "bg": "comic"
+        }
+      },
+      "transition": "flash",
+      "sfx": "boom"
+    },
+    {
+      "id": 6,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Mercury Sooraj ke paas hai, phir bhi Venus usse zyada garam.",
+      "speech": "Mercury सूरज के पास है, फिर भी Venus उससे ज़्यादा गरम.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "split",
+          "style": "vs",
+          "a": {
+            "label": "MERCURY: PAAS, 430°C",
+            "query": "False color view of Mercury",
+            "nasa_id": "GSFC_20171208_Archive_e001545"
+          },
+          "b": {
+            "label": "VENUS: DOOR, 465°C",
+            "query": "Venus computer simulated global view",
+            "nasa_id": "PIA00270"
+          }
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Kyunki CO2 ki moti razai garmi ko bahar nikalne nahi deti.",
+      "speech": "क्योंकि CO2 की मोटी रज़ाई गर्मी को बाहर निकलने नहीं देती.",
+      "on_screen_text": "*CO2* KI RAZAI",
+      "visual": {
+        "backend": "nasa",
+        "query": "Venus cloud tops viewed by Hubble",
+        "nasa_id": "PIA01544",
+        "fit": "contain",
+        "camera": "zoom_out",
+        "look": "film"
+      }
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "shock",
+      "narration": "Russia ka titanium robot bhi bas ek sau sattais minute tika.",
+      "speech": "[serious] Russia का titanium robot भी बस एक सौ सत्ताईस minute टिका.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "polaroids",
+          "photos": [
+            {
+              "query": "Venus global view northern hemisphere",
+              "nasa_id": "PIA00271",
+              "label": "VENERA 13, 1982"
+            },
+            {
+              "query": "Venus global view centered at 180 degrees",
+              "nasa_id": "PIA00478",
+              "label": "PLAN: 32 MIN"
+            },
+            {
+              "query": "Venus Golubkina crater",
+              "nasa_id": "PIA00210",
+              "label": "ASLI: 127 MIN"
+            }
+          ]
+        }
+      },
+      "transition": "glitch",
+      "sfx": "ding"
+    },
+    {
+      "id": 9,
+      "role": "cta",
+      "delivery": "normal",
+      "narration": "Aur woh record hai. Toh thand lage, razai lo, ticket nahi.",
+      "speech": "[sarcastic] और वो record है. तो ठंड लगे, रज़ाई लो, ticket नहीं.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "happy",
+              "say": "Razai > Venus"
+            },
+            {
+              "who": "sun",
+              "mood": "smug",
+              "say": "Garmi chahiye thi na?"
+            }
+          ],
+          "bg": "stars"
+        }
+      },
+      "sfx": "boing"
+    }
+  ],
+  "upload": {
+    "youtube_title": "Venus Pe Bina Suit Utre Toh Kitni Der Bachoge? 🥵",
+    "instagram_caption": "Venus pe bina suit utre, toh kitni der zinda bachoge? 🥵\n\nThand se bachne ka plan banaya tha... par end mein pata chala robot bhi wahan haar gaya 💀\n\nUs dost ko bhejo jo har sardi mein bolta hai 'yaar thodi garmi mil jaaye bas' 🧣",
+    "description": "Venus pe bina spacesuit utre toh kya hoga? Surface pe hawa ka pressure Earth se lagbhag 90 guna se zyada hai, jaise samundar mein 900 meter neeche, aur temperature lagbhag 465°C, itna ki seesa (lead) pighal jaaye.\nVenus Mercury se bhi garam hai, kyunki uska mota carbon dioxide atmosphere garmi ko phasa leta hai. Soviet Venera 13 lander (1 March 1982), jo sirf ~32 minute ke liye bana tha, 127 minute tika: aaj bhi record. Aur 3 January 2027 ko Venus subah ke aasmaan mein Sooraj se sabse door (greatest western elongation) hoga, sabse chamakdar 'morning star'.\nSources: NASA, Guinness World Records, The Planetary Society, Space.com, EarthSky, Star Walk.",
+    "pinned_comment": "Main toh Delhi ki 6 degree mein hi 2 razai ke andar se type kar raha hoon 😭 Tum batao, Delhi ki thand ya Venus ki garmi, kahan zyada der tikoge? Sach bolna",
+    "hashtags": [
+      "#venus",
+      "#survival",
+      "#planets",
+      "#space",
+      "#nasa",
+      "#astronomy",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No dated India-only Reels audio chart for this week was found. Option 1: a slow-build suspense/heartbeat instrumental from the Instagram library at ~30%, with the drop on the answer (scene 5). Option 2: the 'December Magic' wintry instrumental (rising on Instagram in December 2026 per SocialPilot) for the cold open, cutting to a dramatic trailer hit at scene 3."
+  }
+}

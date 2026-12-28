@@ -1,0 +1,283 @@
+{
+  "episode_number": 81,
+  "series_title": "cosmic_lifeee",
+  "format": "myth_buster",
+  "title": "NASA Ne Pen Pe Crore Udaaye, Russia Ne Pencil Chalayi?",
+  "slug": "nasa-pen-russia-pencil",
+  "topic": "Myth buster: the famous motivational-speech / WhatsApp story that NASA spent millions (claims range from $165 million to billions) developing a pen that writes in zero gravity while the Soviets simply used a pencil. Facts: early NASA astronauts also used pencils, like the cosmonauts. Pencils were a problem in space: tips break off and float around, graphite dust conducts electricity and can short electronics, and pencils (wood, graphite) burn, a big worry after the Apollo 1 fire (Jan 1967). Paul C. Fisher of the Fisher Pen Company developed the pressurized-cartridge AG7 'anti-gravity' pen with his own private money (reported ~$1 million); NASA spent nothing on its development (PolitiFact: none of the funds came from NASA or Congress). After testing, NASA ordered 400 pens (1967-68; reported price $2.95-$6 each). Twist: in 1969 the Soviet Union also bought Fisher pens (100 pens and 1,000 ink cartridges) for its Soyuz missions.",
+  "angle": "evergreen",
+  "sources": [
+    "https://www.scientificamerican.com/article/fact-or-fiction-nasa-spen/",
+    "https://politifact.com/?p=280665",
+    "https://airandspace.si.edu/stories/editorial/saga-writing-space",
+    "https://www.snopes.com/fact-check/the-write-stuff",
+    "https://en.wikipedia.org/wiki/Space_Pen",
+    "https://skyatnightmagazine.com/space-missions/astronauts-write-space-pen",
+    "https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/"
+  ],
+  "trends": [],
+  "hook_options": [
+    {
+      "line": "NASA ne pen pe crore udaaye, Russia ne pencil chalayi?",
+      "score": 22,
+      "note": "everyone has heard this story from a teacher/speaker/WhatsApp; instant 'haan suna hai' + doubt"
+    },
+    {
+      "line": "Motivational speakers ki favourite story jhooth hai?",
+      "score": 17,
+      "note": "vague for a stranger who doesn't know which story"
+    },
+    {
+      "line": "Space mein pencil kyun banned hai?",
+      "score": 16,
+      "note": "curious but gives the twist away early"
+    },
+    {
+      "line": "Crore ka pen ya do rupaye ki pencil, kaun jeeta?",
+      "score": 18,
+      "note": "fun, slightly confusing"
+    },
+    {
+      "line": "Russia sach mein NASA se smart nikla tha?",
+      "score": 15,
+      "note": "no concrete object in the question"
+    }
+  ],
+  "hook": "NASA ne pen pe crore udaaye, Russia ne pencil chalayi?",
+  "title_card": "SACH YA JHOOTH?",
+  "hook_tag": "TWIST LAST MEIN",
+  "answer_scene": 6,
+  "cliffhanger_question": "Tumne yeh pen-pencil wali story pehli baar kahan suni thi? Sach batao",
+  "summary": "Myth: NASA spent crores on a space pen while Russia used a pencil. Truth: NASA used pencils too, but floating broken tips, conductive graphite and flammable wood were dangerous; Paul Fisher built the pen with his own money and NASA just bought it (answer mid-reel). Twist: in 1969 Russia bought the same American pen. Sting: Russia moved on to the pen, the motivational speaker is still stuck on the pencil.",
+  "review": {
+    "stop": 5,
+    "curiosity_till_answer": 4,
+    "answer_surprise": 4,
+    "laughs": 4,
+    "share_trigger": 5,
+    "comment_trigger": 4,
+    "ending_sting": 4,
+    "visual_variety": 4
+  },
+  "voice": {},
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "delivery": "curious",
+      "narration": "NASA ne pen pe crore udaaye, Russia ne pencil chalayi?",
+      "speech": "[curious] NASA ने pen पे करोड़ उड़ाए, Russia ने pencil चलाई?",
+      "on_screen_text": "*CRORE* KA PEN?",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut signs mission patch pen",
+        "nasa_id": "s135e009493",
+        "camera": "zoom_in"
+      },
+      "sticker": {
+        "kind": "eyes",
+        "text": "SACH?",
+        "at": 0.3
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": 2,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "Har motivational speaker sunata hai, par asli kahani ulti hai.",
+      "speech": "हर motivational speaker सुनाता है, पर असली कहानी उल्टी है.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "chat",
+          "name": "Motivation Guru",
+          "who": "alien",
+          "status": "typing...",
+          "messages": [
+            {
+              "from": "them",
+              "text": "NASA ne crore lagaye, Russia ne pencil li. Simple socho!"
+            },
+            {
+              "from": "me",
+              "text": "Source kya hai sir?"
+            },
+            {
+              "from": "them",
+              "text": "Seminar ki fees 4999"
+            }
+          ]
+        }
+      },
+      "sfx": "pop"
+    },
+    {
+      "id": 3,
+      "role": "build",
+      "delivery": "curious",
+      "narration": "Pehle NASA bhi pencil chalata tha, par nok tootke udti thi.",
+      "speech": "पहले NASA भी pencil चलाता था, पर नोक टूटके उड़ती थी.",
+      "on_screen_text": "*1960s* NASA",
+      "visual": {
+        "backend": "nasa",
+        "query": "Apollo 7 Walter Cunningham flight tasks",
+        "nasa_id": "as07-04-1586",
+        "camera": "zoom_in",
+        "look": "tv"
+      }
+    },
+    {
+      "id": 4,
+      "role": "build",
+      "delivery": "excited",
+      "narration": "Graphite bijli chalata hai, machine mein ghusa toh short circuit.",
+      "speech": "[excited] Graphite बिजली चलाता है, machine में घुसा तो short circuit.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "astronaut",
+          "mood": "shock",
+          "then": "dizzy",
+          "text": "SHORT CIRCUIT",
+          "say": "Electrician bulao!",
+          "bg": "grid"
+        }
+      },
+      "sfx": "scratch"
+    },
+    {
+      "id": 5,
+      "role": "build",
+      "delivery": "serious",
+      "narration": "Upar se pencil jalti hai, aur spaceship mein aag sabse khatarnak.",
+      "speech": "[serious] ऊपर से pencil जलती है, और spaceship में आग सबसे ख़तरनाक.",
+      "on_screen_text": "*AAG* = GAME OVER",
+      "visual": {
+        "backend": "nasa",
+        "query": "Apollo 9 command module crew activities",
+        "nasa_id": "S69-26698",
+        "camera": "pan_left",
+        "look": "cam"
+      }
+    },
+    {
+      "id": 6,
+      "role": "reveal",
+      "delivery": "shock",
+      "narration": "Toh pen banaya kisne? Paul Fisher ne, apne paise se!",
+      "speech": "तो pen बनाया किसने? Paul Fisher ने, अपने पैसे से!",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "skit",
+        "skit": {
+          "type": "reveal",
+          "query": "astronaut signs mission decal pen",
+          "nasa_id": "s127e008642",
+          "focus": [
+            0.32,
+            0.2
+          ],
+          "label": "PRIVATE PAISA, NASA KA ZERO",
+          "frame": [
+            0.35,
+            0.5
+          ]
+        }
+      },
+      "transition": "flash",
+      "sfx": "ding"
+    },
+    {
+      "id": 7,
+      "role": "build",
+      "delivery": "normal",
+      "narration": "NASA ne research pe rupaya nahi lagaya, bas khareeda.",
+      "speech": "NASA ने research पे रुपया नहीं लगाया, बस ख़रीदा.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "talk",
+          "cast": [
+            {
+              "who": "astronaut",
+              "mood": "cool",
+              "say": "400 pen pack kar do"
+            },
+            {
+              "who": "alien",
+              "mood": "laugh",
+              "say": "Cash on delivery?"
+            }
+          ],
+          "bg": "diagonal"
+        }
+      },
+      "sfx": "boing"
+    },
+    {
+      "id": 8,
+      "role": "twist",
+      "delivery": "excited",
+      "narration": "Aur twist: baad mein Russia ne bhi wahi pen mangwaya!",
+      "speech": "[excited] और twist: बाद में Russia ने भी वही pen मंगवाया!",
+      "on_screen_text": "*1969*: RUSSIA BHI PEN PE",
+      "visual": {
+        "backend": "nasa",
+        "query": "astronaut and cosmonaut shake hands",
+        "nasa_id": "sts071-118-004",
+        "camera": "zoom_in",
+        "look": "duotone"
+      },
+      "sticker": {
+        "kind": "skull",
+        "text": "PLOT TWIST",
+        "at": 0.4
+      },
+      "transition": "glitch",
+      "sfx": "boom"
+    },
+    {
+      "id": 9,
+      "role": "cta",
+      "delivery": "normal",
+      "narration": "Russia bhi pen pe aa gaya, speaker abhi bhi pencil pe.",
+      "speech": "[sarcastic] Russia भी pen पे आ गया, speaker अभी भी pencil पे.",
+      "on_screen_text": null,
+      "visual": {
+        "backend": "cartoon",
+        "cartoon": {
+          "type": "reaction",
+          "who": "alien",
+          "mood": "smug",
+          "text": "PENCIL PE ATKA",
+          "say": "Next seminar kal",
+          "bg": "rays"
+        }
+      },
+      "sfx": "whistle"
+    }
+  ],
+  "upload": {
+    "youtube_title": "NASA Ne Pen Pe Crore Udaaye, Russia Ne Pencil Chalayi? 🤔",
+    "instagram_caption": "NASA ne pen pe crore udaaye aur Russia ne pencil chala li? ✏️\n\nYeh story har seminar mein sunai jaati hai... par asli file khuli toh end mein Russia hi palat gaya 😂\n\nUs dost ko bhejo jo har baat pe 'simple socho bro' bolta hai 🧠",
+    "description": "NASA space pen vs Russian pencil: kya NASA ne sach mein crore udaaye? Nahi.\nShuru mein NASA ke astronaut bhi pencil use karte the, lekin tooti nok hawa mein tairti thi, graphite bijli chalata hai aur electronics ko short kar sakta hai, aur pencil jalti hai (Apollo 1 aag, 1967, ke baad yeh bada darr tha).\nPaul C. Fisher ne AG7 'anti-gravity' pen apne private paison se banaya; NASA ne testing ke baad 400 pen khareede. 1969 mein Soviet Union ne bhi Soyuz missions ke liye 100 Fisher pen aur 1,000 cartridges mangwaye.\nSources: Scientific American, PolitiFact, Smithsonian Air & Space, Snopes, BBC Sky at Night.",
+    "pinned_comment": "Mere school mein yeh story 'smart thinking' ke naam pe 3 baar sunai gayi thi 💀 Tumne pehli baar kahan suni thi? Teacher, WhatsApp ya kisi seminar wale bhaiya se?",
+    "hashtags": [
+      "#spacepen",
+      "#nasa",
+      "#mythbuster",
+      "#space",
+      "#astronomy",
+      "#facts",
+      "#hindi",
+      "#spacefactshindi",
+      "#sciencehindi"
+    ],
+    "music_suggestion": "No dated India-only Reels audio chart for this week was found. Option 1: a sneaky 'investigation' pizzicato instrumental from the Instagram library at ~30%, with a stop-and-drop on the answer (scene 6). Option 2: a light comedic 'plot twist' sting audio from the trending tab for the Russia twist (scene 8)."
+  }
+}
